@@ -13,3 +13,4 @@
 
 - [x] Finalize confirmed SMTS Study Companion name.
 - [x] Remove white logo background and update matching app icons.
+- [ ] Save quiz scores, flashcard progress and checklist completion across sessions — awaiting choice of accountless device storage or signed-in cross-device storage.
