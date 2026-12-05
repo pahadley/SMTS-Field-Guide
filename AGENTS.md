@@ -29,6 +29,13 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
+## Application architecture
+
+- Keep clinical content in a static source-derived catalog and reuse it across educational modes; a single clinical source prevents inconsistent rules.
+- Keep study state local to each session and preferences on-device; the app requires free accountless access with no remote tracking.
+- Generate the offline worker with VitePWA and register only through the guarded offline module; development and editor previews must never cache the app shell.
+- Precache original guideline assets and fonts with the offline worker; source viewing and reading must not depend on external network requests after installation.
+
 ## Linting
 
 The `lint` script runs ESLint, then Oxlint with the strict rule set in

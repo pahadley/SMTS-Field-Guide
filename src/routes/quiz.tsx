@@ -1,0 +1,212 @@
+import { useState } from "react";
+import { createFileRoute } from "@tanstack/react-router";
+import { ArrowRight, RotateCcw, Check, X, Brain, Trophy, Rotate3D } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { SourceViewer } from "@/components/source-viewer";
+import { useStudy } from "@/components/study-context";
+import { questions } from "@/lib/guide";
+
+export const Route = createFileRoute("/quiz")({
+  head: () => ({
+    meta: [
+      { title: "Active Recall | TCCC Study Companion" },
+      {
+        name: "description",
+        content:
+          "Practice source-based TCCC flashcards and questions with exact guideline rationales.",
+      },
+      { property: "og:title", content: "Active Recall | TCCC Study Companion" },
+      {
+        property: "og:description",
+        content: "Test your knowledge of the 01 May 2026 TCCC guidelines.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
+  component: Quiz,
+});
+
+function Quiz() {
+  const [mode, setMode] = useState<"quiz" | "cards">("quiz");
+  const [index, setIndex] = useState(0);
+  const [selected, setSelected] = useState<number | null>(null);
+  const [score, setScore] = useState(0);
+  const [revealed, setRevealed] = useState(false);
+  const { pulse } = useStudy();
+  const question = questions[index];
+  function reset(): void {
+    setIndex(0);
+    setSelected(null);
+    setScore(0);
+    setRevealed(false);
+  }
+  function next(): void {
+    setIndex(index + 1);
+    setSelected(null);
+    setRevealed(false);
+    pulse();
+  }
+  return (
+    <>
+      <div className="page-heading">
+        <div className="eyebrow mb-2">Learn. Recall. Reinforce.</div>
+        <h1 className="display-title">
+          Active Recall<span className="text-primary">.</span>
+        </h1>
+        <p className="mt-3 text-muted-foreground">TCCC Guidelines · 01 May 2026</p>
+      </div>
+      <section className="mx-auto max-w-3xl">
+        <div className="mb-6 flex items-center justify-between gap-3">
+          <div className="phase-bar">
+            <Button
+              variant="ghost"
+              className="phase-button"
+              data-active={mode === "quiz"}
+              onClick={() => {
+                setMode("quiz");
+                reset();
+              }}
+            >
+              <Brain />
+              Self-Quiz
+            </Button>
+            <Button
+              variant="ghost"
+              className="phase-button"
+              data-active={mode === "cards"}
+              onClick={() => {
+                setMode("cards");
+                reset();
+              }}
+            >
+              <Rotate3D />
+              Flashcards
+            </Button>
+          </div>
+          <span className="text-xs text-muted-foreground">
+            Session score{" "}
+            <strong className="ml-2 text-primary">
+              {score} / {mode === "quiz" ? index + (selected === null ? 0 : 1) : index}
+            </strong>
+          </span>
+        </div>
+        {question === undefined ? (
+          <div className="study-panel py-12 text-center">
+            <Trophy className="mx-auto mb-5 size-10 text-primary" />
+            <h2 className="font-display text-4xl">Session complete.</h2>
+            <p className="my-5 text-muted-foreground">
+              {score} of {questions.length} {mode === "quiz" ? "correct answers" : "cards recalled"}
+            </p>
+            <Button onClick={reset}>
+              <RotateCcw />
+              Start again
+            </Button>
+          </div>
+        ) : (
+          <>
+            <div className="mb-3 flex justify-between text-xs text-muted-foreground">
+              <span className="eyebrow">{question.topic}</span>
+              <span>
+                {index + 1} / {questions.length}
+              </span>
+            </div>
+            <div className="study-panel flashcard">
+              <span className="eyebrow mb-5">
+                {mode === "cards" && revealed ? "From the guidelines" : "Question"}
+              </span>
+              <h2 className="text-xl font-medium leading-relaxed">
+                {mode === "cards" && revealed ? `“${question.quote}”` : question.prompt}
+              </h2>
+              {mode === "cards" ? (
+                <Button
+                  variant="outline"
+                  className="mt-8 self-start"
+                  onClick={() => {
+                    setRevealed(!revealed);
+                    pulse();
+                  }}
+                >
+                  <Rotate3D />
+                  {revealed ? "Show question" : "Reveal answer"}
+                </Button>
+              ) : null}
+            </div>
+            {mode === "quiz" ? (
+              <div className="mt-4 space-y-3">
+                {question.options.map((option, answerIndex) => (
+                  <Button
+                    key={option}
+                    variant="outline"
+                    className="answer-option"
+                    data-state={
+                      selected === null
+                        ? "idle"
+                        : answerIndex === question.answer
+                          ? "correct"
+                          : selected === answerIndex
+                            ? "incorrect"
+                            : "idle"
+                    }
+                    disabled={selected !== null}
+                    onClick={() => {
+                      setSelected(answerIndex);
+                      if (answerIndex === question.answer) {
+                        setScore(score + 1);
+                      }
+                      pulse();
+                    }}
+                  >
+                    <span className="flex size-6 shrink-0 items-center justify-center rounded border border-border text-xs">
+                      {String.fromCodePoint(65 + answerIndex)}
+                    </span>
+                    <span className="flex-1">{option}</span>
+                    {selected !== null && answerIndex === question.answer ? (
+                      <Check />
+                    ) : selected === answerIndex ? (
+                      <X />
+                    ) : null}
+                  </Button>
+                ))}
+              </div>
+            ) : null}
+            {mode === "quiz" && selected !== null ? (
+              <div className="mt-5 border-l-2 border-primary bg-card p-5">
+                <p className="mb-2 font-semibold">
+                  {selected === question.answer ? "Correct." : "Not quite."}
+                </p>
+                <blockquote className="text-sm leading-relaxed text-muted-foreground">
+                  “{question.quote}”
+                </blockquote>
+                <div className="mt-3">
+                  <SourceViewer pageNumbers={[question.page]} compact />
+                </div>
+                <Button className="mt-5" onClick={next}>
+                  {index === questions.length - 1 ? "Finish session" : "Next question"}
+                  <ArrowRight />
+                </Button>
+              </div>
+            ) : null}
+            {mode === "cards" && revealed ? (
+              <div className="mt-5 flex flex-wrap gap-3">
+                <Button variant="outline" onClick={next}>
+                  <X />
+                  Keep practicing
+                </Button>
+                <Button
+                  onClick={() => {
+                    setScore(score + 1);
+                    next();
+                  }}
+                >
+                  <Check />I recalled it
+                </Button>
+                <SourceViewer pageNumbers={[question.page]} compact />
+              </div>
+            ) : null}
+          </>
+        )}
+      </section>
+    </>
+  );
+}
