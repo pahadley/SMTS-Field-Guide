@@ -83,12 +83,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "SMTS Study company" },
+      { title: "SMTS Study Companion" },
       {
         name: "description",
         content: "Tactical Combat Casualty Care education based on the 01 May 2026 guidelines.",
       },
-      { property: "og:title", content: "SMTS Study company" },
+      { property: "og:title", content: "SMTS Study Companion" },
       {
         property: "og:description",
         content: "Tactical Combat Casualty Care education based on the 01 May 2026 guidelines.",
@@ -98,7 +98,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "theme-color", content: "#0F1115" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
-      { name: "apple-mobile-web-app-title", content: "SMTS Study company" },
+      { name: "apple-mobile-web-app-title", content: "SMTS Study Companion" },
     ],
     links: [
       {

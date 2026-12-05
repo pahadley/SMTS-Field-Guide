@@ -31,7 +31,7 @@ export default defineConfig({
         devOptions: { enabled: false },
         includeAssets: ["favicon.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png"],
         manifest: {
-          name: "SMTS Study company",
+          name: "SMTS Study Companion",
           short_name: "SMTS Study",
           description: "TCCC Guidelines · 01 May 2026",
           start_url: "/",

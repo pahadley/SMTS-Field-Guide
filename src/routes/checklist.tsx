@@ -12,12 +12,12 @@ import type { Phase } from "@/lib/guide";
 export const Route = createFileRoute("/checklist")({
   head: () => ({
     meta: [
-      { title: "Walkthrough | SMTS Study company" },
+      { title: "Walkthrough | SMTS Study Companion" },
       {
         name: "description",
         content: "Practice TCCC guideline steps with source-faithful interactive drill checklists.",
       },
-      { property: "og:title", content: "Walkthrough | SMTS Study company" },
+      { property: "og:title", content: "Walkthrough | SMTS Study Companion" },
       {
         property: "og:description",
         content: "Step through the original TCCC guidelines for educational practice.",

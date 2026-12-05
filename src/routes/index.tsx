@@ -22,13 +22,13 @@ import type { Phase } from "@/lib/guide";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Quick Reference | SMTS Study company" },
+      { title: "Quick Reference | SMTS Study Companion" },
       {
         name: "description",
         content:
           "Search the 01 May 2026 TCCC guidelines by phase of care, with original-source reference pages.",
       },
-      { property: "og:title", content: "Quick Reference | SMTS Study company" },
+      { property: "og:title", content: "Quick Reference | SMTS Study Companion" },
       {
         property: "og:description",
         content: "Tactical Combat Casualty Care guidelines, organized by phase of care.",

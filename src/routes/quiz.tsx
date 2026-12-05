@@ -9,13 +9,13 @@ import { questions } from "@/lib/guide";
 export const Route = createFileRoute("/quiz")({
   head: () => ({
     meta: [
-      { title: "Active Recall | SMTS Study company" },
+      { title: "Active Recall | SMTS Study Companion" },
       {
         name: "description",
         content:
           "Practice source-based TCCC flashcards and questions with exact guideline rationales.",
       },
-      { property: "og:title", content: "Active Recall | SMTS Study company" },
+      { property: "og:title", content: "Active Recall | SMTS Study Companion" },
       {
         property: "og:description",
         content: "Test your knowledge of the 01 May 2026 TCCC guidelines.",

@@ -10,3 +10,6 @@
 - [x] Rename branding and replace logo and app icons.
 - [x] Add source-backed explanations for correct and incorrect quiz options.
 - [x] Verify explanations and branding across desktop and phone views.
+
+- [x] Finalize confirmed SMTS Study Companion name.
+- [x] Remove white logo background and update matching app icons.

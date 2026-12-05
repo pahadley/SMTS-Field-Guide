@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import type { ReactElement, ReactNode } from "react";
 import { Link, useLocation } from "@tanstack/react-router";
 import { BookOpen, Brain, ListChecks, Vibrate, ShieldCheck } from "lucide-react";
-import logo from "@/assets/smts-logo.png.asset.json";
+import logo from "@/assets/smts-logo-transparent.png.asset.json";
 import { useStudy } from "./study-context";
 
 export function AppShell({ children }: { readonly children: ReactNode }): ReactElement {
@@ -25,7 +25,7 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
             <img src={logo.url} alt="Soldier Medic Training Site logo" className="brand-logo" />
             <div>
               <div className="brand-title font-display text-xl font-semibold leading-none">
-                SMTS <span className="text-primary">STUDY COMPANY</span>
+                SMTS <span className="text-primary">STUDY COMPANION</span>
               </div>
               <div className="eyebrow mt-1.5 hidden sm:block">
                 Prepared to learn. Ready to care.
