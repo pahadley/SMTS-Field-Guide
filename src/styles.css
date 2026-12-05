@@ -264,6 +264,11 @@
   line-height: 1.8;
   font-size: 14px;
 }
+.search-match {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: var(--radius-sm);
+}
 .clinical-copy p {
   margin: 12px 0;
 }

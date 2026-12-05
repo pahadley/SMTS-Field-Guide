@@ -1,10 +1,10 @@
-import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, RotateCcw, Check, X, Brain, Trophy, Rotate3D } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SourceViewer } from "@/components/source-viewer";
 import { useStudy } from "@/components/study-context";
 import { questions } from "@/lib/guide";
+import { advanceSession, emptySession } from "@/lib/study-progress";
 
 export const Route = createFileRoute("/quiz")({
   head: () => ({
@@ -28,23 +28,16 @@ export const Route = createFileRoute("/quiz")({
 });
 
 function Quiz() {
-  const [mode, setMode] = useState<"quiz" | "cards">("quiz");
-  const [index, setIndex] = useState(0);
-  const [selected, setSelected] = useState<number | null>(null);
-  const [score, setScore] = useState(0);
-  const [revealed, setRevealed] = useState(false);
-  const { pulse } = useStudy();
+  const { pulse, progress, progressReady, saveProgress } = useStudy();
+  const { mode } = progress;
+  const session = progress[mode];
+  const { index, selected, score, revealed } = session;
   const question = questions[index];
   function reset(): void {
-    setIndex(0);
-    setSelected(null);
-    setScore(0);
-    setRevealed(false);
+    saveProgress({ ...progress, [mode]: emptySession() });
   }
-  function next(): void {
-    setIndex(index + 1);
-    setSelected(null);
-    setRevealed(false);
+  function next(nextScore: number = score): void {
+    saveProgress(advanceSession(progress, nextScore, questions.length, new Date().toISOString()));
     pulse();
   }
   return (
@@ -57,6 +50,7 @@ function Quiz() {
         <p className="mt-3 text-muted-foreground">TCCC Guidelines · 01 May 2026</p>
       </div>
       <section className="mx-auto max-w-3xl">
+        <fieldset disabled={!progressReady} className="min-w-0">
         <div className="mb-6 flex items-center justify-between gap-3">
           <div className="phase-bar">
             <Button
@@ -64,8 +58,7 @@ function Quiz() {
               className="phase-button"
               data-active={mode === "quiz"}
               onClick={() => {
-                setMode("quiz");
-                reset();
+                saveProgress({ ...progress, mode: "quiz" });
               }}
             >
               <Brain />
@@ -76,8 +69,7 @@ function Quiz() {
               className="phase-button"
               data-active={mode === "cards"}
               onClick={() => {
-                setMode("cards");
-                reset();
+                saveProgress({ ...progress, mode: "cards" });
               }}
             >
               <Rotate3D />
@@ -123,7 +115,7 @@ function Quiz() {
                   variant="outline"
                   className="mt-8 self-start"
                   onClick={() => {
-                    setRevealed(!revealed);
+                    saveProgress({ ...progress, cards: { ...session, revealed: !revealed } });
                     pulse();
                   }}
                 >
@@ -150,10 +142,8 @@ function Quiz() {
                     }
                     disabled={selected !== null}
                     onClick={() => {
-                      setSelected(answerIndex);
-                      if (answerIndex === question.answer) {
-                        setScore(score + 1);
-                      }
+                      if (selected !== null) { return; }
+                      saveProgress({ ...progress, quiz: { ...session, selected: answerIndex, score: score + (answerIndex === question.answer ? 1 : 0) } });
                       pulse();
                     }}
                   >
@@ -194,7 +184,7 @@ function Quiz() {
                     </li>)}
                   </ul>
                 </div>
-                <Button className="mt-5" onClick={next}>
+                <Button className="mt-5" onClick={() => { next(); }}>
                   {index === questions.length - 1 ? "Finish session" : "Next question"}
                   <ArrowRight />
                 </Button>
@@ -202,14 +192,13 @@ function Quiz() {
             ) : null}
             {mode === "cards" && revealed ? (
               <div className="mt-5 flex flex-wrap gap-3">
-                <Button variant="outline" onClick={next}>
+                <Button variant="outline" onClick={() => { next(); }}>
                   <X />
                   Keep practicing
                 </Button>
                 <Button
                   onClick={() => {
-                    setScore(score + 1);
-                    next();
+                    next(score + 1);
                   }}
                 >
                   <Check />I recalled it
@@ -219,6 +208,16 @@ function Quiz() {
             ) : null}
           </>
         )}
+        </fieldset>
+        {progress.results.length > 0 ? <div className="mt-8 border-t border-border pt-5">
+          <h2 className="eyebrow mb-3">Previous sessions</h2>
+          <ul className="space-y-2">
+            {progress.results.toReversed().map((result, resultIndex) => <li key={`${result.completedAt}-${resultIndex}`} className="flex flex-wrap justify-between gap-2 text-sm">
+              <span className="text-muted-foreground">{result.mode === "quiz" ? "Self-Quiz" : "Flashcards"} · {result.completedAt.slice(0, 10)}</span>
+              <strong className="text-primary">{result.score} / {result.total}</strong>
+            </li>)}
+          </ul>
+        </div> : null}
       </section>
     </>
   );

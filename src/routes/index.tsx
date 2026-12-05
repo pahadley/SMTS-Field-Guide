@@ -18,6 +18,8 @@ import { SourceViewer } from "@/components/source-viewer";
 import { useStudy } from "@/components/study-context";
 import { filterProtocols } from "@/lib/guide";
 import type { Phase } from "@/lib/guide";
+import { SearchText } from "@/components/search-text";
+import { rehypeSearchHighlight, sectionExpanded } from "@/lib/search-highlight";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -44,6 +46,7 @@ function Index() {
   const [phase, setPhase] = useState<Phase>("field");
   const [search, setSearch] = useState("");
   const [open, setOpen] = useState<string | null>(null);
+  const [closedSearchSections, setClosedSearchSections] = useState<ReadonlyArray<string>>([]);
   const { pulse } = useStudy();
   const protocols = filterProtocols(phase, search);
   return (
@@ -77,6 +80,7 @@ function Index() {
               value={search}
               onChange={(event) => {
                 setSearch(event.target.value);
+                setClosedSearchSections([]);
               }}
             />
             {search.length > 0 ? (
@@ -100,6 +104,7 @@ function Index() {
               onChange={(next) => {
                 setPhase(next);
                 setOpen(null);
+                setClosedSearchSections([]);
                 pulse();
               }}
             />
@@ -118,26 +123,32 @@ function Index() {
             </span>
           </div>
           <div className="protocol-grid">
-            {protocols.map((protocol) => (
+            {protocols.map((protocol) => {
+              const expanded = sectionExpanded(search, protocol.id, open, closedSearchSections);
+              return (
               <article
                 key={protocol.id}
                 className="protocol-card"
                 data-tone={protocol.tone}
-                data-open={open === protocol.id}
+                data-open={expanded}
               >
                 <Button
                   variant="ghost"
                   className="protocol-toggle"
-                  aria-expanded={open === protocol.id}
+                  aria-expanded={expanded}
                   onClick={() => {
-                    setOpen(open === protocol.id ? null : protocol.id);
+                    if (search.trim().length > 0) {
+                      setClosedSearchSections(expanded ? [...closedSearchSections, protocol.id] : closedSearchSections.filter((id) => id !== protocol.id));
+                    } else {
+                      setOpen(expanded ? null : protocol.id);
+                    }
                     pulse();
                   }}
                 >
                   <span className="step-badge">{protocol.badge}</span>
                   <span className="ml-3 min-w-0 flex-1">
                     <span className="block text-[15px] font-semibold leading-snug">
-                      {protocol.title}
+                      <SearchText text={protocol.title} query={search} />
                     </span>
                     <span className="mt-2 block text-xs font-normal text-muted-foreground">
                       TCCC ·{" "}
@@ -148,16 +159,16 @@ function Index() {
                   </span>
                   <ChevronDown
                     className={
-                      open === protocol.id
+                      expanded
                         ? "ml-2 rotate-180 text-muted-foreground"
                         : "ml-2 text-muted-foreground"
                     }
                   />
                 </Button>
-                {open === protocol.id ? (
+                {expanded ? (
                   <div className="protocol-body">
                     <div className="clinical-copy">
-                      <ReactMarkdown>{protocol.body}</ReactMarkdown>
+                      <ReactMarkdown rehypePlugins={[[rehypeSearchHighlight, { query: search }]]}>{protocol.body}</ReactMarkdown>
                     </div>
                     <div className="mt-4 border-t border-border pt-3">
                       <SourceViewer pageNumbers={protocol.pages} compact />
@@ -165,7 +176,7 @@ function Index() {
                   </div>
                 ) : null}
               </article>
-            ))}
+            ); })}
           </div>
           {protocols.length === 0 ? (
             <div className="py-16 text-center text-muted-foreground">

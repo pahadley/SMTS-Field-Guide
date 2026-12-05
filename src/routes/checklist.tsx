@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import ReactMarkdown from "react-markdown";
 import { RotateCcw, ListChecks } from "lucide-react";
@@ -7,7 +6,6 @@ import { PhaseTabs } from "@/components/phase-tabs";
 import { SourceViewer } from "@/components/source-viewer";
 import { useStudy } from "@/components/study-context";
 import { filterProtocols, checklistItems } from "@/lib/guide";
-import type { Phase } from "@/lib/guide";
 
 export const Route = createFileRoute("/checklist")({
   head: () => ({
@@ -30,13 +28,16 @@ export const Route = createFileRoute("/checklist")({
 });
 
 function Checklist() {
-  const [phase, setPhase] = useState<Phase>("fire");
-  const [protocolId, setProtocolId] = useState("care-under-fire");
-  const [checked, setChecked] = useState<ReadonlyArray<number>>([]);
-  const { pulse, haptics } = useStudy();
+  const { pulse, haptics, progress, progressReady, saveProgress } = useStudy();
+  const { phase, protocolId } = progress;
   const protocols = filterProtocols(phase, "");
   const protocol = protocols.find((item) => item.id === protocolId) ?? protocols[0];
   const steps = protocol === undefined ? [] : checklistItems(protocol);
+  const checked = (progress.checklists[protocol?.id ?? ""] ?? []).filter((index) => index < steps.length);
+  function setChecked(next: Array<number>): void {
+    if (protocol === undefined) { return; }
+    saveProgress({ ...progress, checklists: { ...progress.checklists, [protocol.id]: next } });
+  }
   return (
     <>
       <div className="page-heading">
@@ -49,12 +50,11 @@ function Checklist() {
         </p>
       </div>
       <section className="mx-auto max-w-3xl">
+        <fieldset disabled={!progressReady} className="min-w-0">
         <PhaseTabs
           value={phase}
           onChange={(next) => {
-            setPhase(next);
-            setProtocolId("");
-            setChecked([]);
+            saveProgress({ ...progress, phase: next, protocolId: "" });
             pulse();
           }}
         />
@@ -65,8 +65,7 @@ function Checklist() {
           id="protocol"
           value={protocol?.id ?? ""}
           onChange={(event) => {
-            setProtocolId(event.target.value);
-            setChecked([]);
+            saveProgress({ ...progress, protocolId: event.target.value });
           }}
           className="mt-2 h-12 w-full rounded-md border border-border bg-card px-4"
         >
@@ -128,6 +127,7 @@ function Checklist() {
         <div className="mt-4">
           {protocol === undefined ? null : <SourceViewer pageNumbers={protocol.pages} compact />}
         </div>
+        </fieldset>
       </section>
     </>
   );
