@@ -12,6 +12,7 @@ import { VitePWA } from "vite-plugin-pwa";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
+import type { Plugin } from "vite";
 
 const assets = readdirSync("src/assets")
   .filter((file) => file.endsWith(".asset.json"))
@@ -20,9 +21,28 @@ const assets = readdirSync("src/assets")
     return { url: asset.url, revision: null };
   });
 
+const githubPages = process.env["GITHUB_PAGES"] === "true";
+const base = githubPages ? process.env["PAGES_BASE_PATH"] ?? "/" : "/";
+if (!base.startsWith("/") || !base.endsWith("/") || base.startsWith("//")) {
+  throw new Error("PAGES_BASE_PATH must be an absolute path ending in /");
+}
+const pagesAssetPaths: Plugin = {
+  name: "pages-asset-paths",
+  enforce: "pre",
+  transform(code: string, id: string): string | undefined {
+    if (id.endsWith(".json") && code.includes("/__l5e/assets-v1/")) {
+      return code.replaceAll("/__l5e/assets-v1/", `${base}__l5e/assets-v1/`);
+    }
+    return undefined;
+  },
+};
+
 export default defineConfig({
+  nitro: githubPages ? { preset: "node-server" } : true,
   vite: {
+    base,
     plugins: [
+      ...(githubPages ? [pagesAssetPaths] : []),
       VitePWA({
         outDir: "dist/client",
         filename: "sw.js",
@@ -34,20 +54,20 @@ export default defineConfig({
           name: "SMTS Study Companion",
           short_name: "SMTS Study",
           description: "TCCC Guidelines · 01 May 2026",
-          start_url: "/",
-          scope: "/",
-          id: "/",
+          start_url: base,
+          scope: base,
+          id: base,
           display: "standalone",
           background_color: "#0F1115",
           theme_color: "#0F1115",
           icons: [
-            { src: "/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
-            { src: "/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
+            { src: `${base}icon-192.png`, sizes: "192x192", type: "image/png", purpose: "any" },
+            { src: `${base}icon-512.png`, sizes: "512x512", type: "image/png", purpose: "any" },
           ],
         },
         workbox: {
           navigateFallback: null,
-          additionalManifestEntries: assets,
+          additionalManifestEntries: assets.map((asset) => ({ revision: asset.revision, url: `${base}${asset.url.slice(1)}` })),
           globPatterns: ["**/*.{js,css,png,ico,webmanifest}"],
           runtimeCaching: [
             {
@@ -66,6 +86,9 @@ export default defineConfig({
     ],
   },
   tanstackStart: {
+    router: { basepath: base },
+    pages: githubPages ? [{ path: "/" }, { path: "/quiz" }, { path: "/checklist" }] : [],
+    prerender: { enabled: githubPages, autoStaticPathsDiscovery: false },
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },

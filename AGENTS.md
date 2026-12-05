@@ -31,6 +31,8 @@ use the editor.
 
 ## Application architecture
 
+- Enable prerendered static output only for GITHUB_PAGES builds, derive URL scope from Pages configuration, and materialize immutable asset pointers during CI; this preserves Lovable hosting while making Pages self-contained.
+
 - Keep clinical content in a static source-derived catalog and reuse it across educational modes; a single clinical source prevents inconsistent rules.
 - Persist study progress through the shared provider in versioned, validated browser storage; separate quiz and flashcard sessions and key checklist completion by protocol so navigation never loses progress.
 - Highlight search matches in rendered Markdown text nodes, never source strings or HTML; this preserves clinical wording and formatting without treating queries as markup.

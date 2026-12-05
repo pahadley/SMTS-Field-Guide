@@ -1,6 +1,16 @@
-# Pixel-Perfect Replica
+# SMTS Study Companion
 
-Implement exactly the screenshot and nothing else
+Accountless TCCC study reference with on-device progress and offline support.
+
+## GitHub Pages deployment
+
+In the GitHub repository, open **Settings → Pages** and select **GitHub Actions** as the source. Push to `main` (or run **Deploy to GitHub Pages** manually under Actions). The workflow checks lint and tests, downloads the original guideline assets, prerenders all three pages, and deploys only `dist/client`.
+
+The workflow obtains the base path from GitHub Pages, supporting repository sites, user/organization sites and configured custom domains. Normal Lovable builds remain unchanged. No deployment token or private key is required: the workflow uses GitHub's scoped Pages permissions.
+
+Original assets are downloaded from the current Lovable preview during CI and included in the deployed site; visitors do not depend on Lovable for fonts, logos or guideline pages. If that preview origin changes, update the default in `tools/prepare-pages.ts` or provide `PAGES_ASSET_ORIGIN`. A missing asset fails the deployment rather than publishing a broken source viewer.
+
+GitHub Pages is static hosting: future server functions or protected server-rendered pages would require a different host. Progress is saved per browser origin, so existing Lovable progress does not automatically transfer to the GitHub Pages address.
 
 This project was built with [Lovable](https://lovable.dev).
 

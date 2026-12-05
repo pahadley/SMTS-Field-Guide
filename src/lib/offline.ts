@@ -1,4 +1,5 @@
 import { registerSW } from "virtual:pwa-register";
+import { appUrl } from "./app-url";
 
 export function prepareOffline(): void {
   const host = window.location.hostname.toLowerCase();
@@ -23,7 +24,7 @@ export function prepareOffline(): void {
         registrations
           .filter((registration) =>
             [registration.active, registration.waiting, registration.installing].some(
-              (worker) => worker !== null && new URL(worker.scriptURL).pathname === "/sw.js",
+              (worker) => worker !== null && new URL(worker.scriptURL).pathname === appUrl("sw.js"),
             ),
           )
           .map((registration) => registration.unregister()),
@@ -40,7 +41,7 @@ export function prepareOffline(): void {
       const seedPage = async (): Promise<void> => {
         try {
           const cache = await caches.open(`workbox-runtime-${registration.scope}`);
-          await cache.addAll(["/", "/quiz", "/checklist"]);
+          await cache.addAll([appUrl(""), appUrl("quiz"), appUrl("quiz/"), appUrl("checklist"), appUrl("checklist/")]);
         } catch {
           /* The app remains usable if an offline cache is unavailable. */
         }

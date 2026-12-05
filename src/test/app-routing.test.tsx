@@ -1,5 +1,5 @@
 import { QueryClient } from "@tanstack/react-query";
-import { createRouter, rootRouteId } from "@tanstack/react-router";
+import { createRouter, createMemoryHistory, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
@@ -13,5 +13,13 @@ describe("App routing", () => {
     const matches = router.matchRoutes("/");
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
+  });
+  it("matches all three pages under a GitHub repository path", () => {
+    for (const path of ["/", "/quiz", "/checklist"]) {
+      const history = createMemoryHistory({ initialEntries: [`/smts-study${path}`] });
+      const router = createRouter({ routeTree, history, basepath: "/smts-study/", context: { queryClient: new QueryClient() } });
+      expect(router.matchRoutes(router.latestLocation.pathname).at(-1)?.routeId).toBe(path);
+      expect(router.buildLocation({ to: path }).publicHref).toBe(`/smts-study${path}`);
+    }
   });
 });

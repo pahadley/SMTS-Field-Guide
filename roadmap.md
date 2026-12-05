@@ -15,3 +15,5 @@
 - [x] Remove white logo background and update matching app icons.
 - [x] Save quiz scores, flashcard progress and checklist completion across sessions in this browser; verify reload and return visits.
 - [x] Automatically open matching search sections and highlight matching text.
+- [x] Configure static GitHub Pages output, bundled guideline assets, and automatic deployment from main.
+- [ ] Verify the first GitHub Pages deployment — requires selecting GitHub Actions in the repository’s Pages settings and running the workflow.

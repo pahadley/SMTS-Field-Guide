@@ -64,11 +64,11 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
             <BookOpen className="size-5" />
             Quick Reference
           </Link>
-          <Link to="/quiz" className="mode-link" data-active={pathname === "/quiz"}>
+          <Link to="/quiz" className="mode-link" data-active={pathname.replace(/\/$/u, "").endsWith("/quiz")}>
             <Brain className="size-5" />
             Active Recall
           </Link>
-          <Link to="/checklist" className="mode-link" data-active={pathname === "/checklist"}>
+          <Link to="/checklist" className="mode-link" data-active={pathname.replace(/\/$/u, "").endsWith("/checklist")}>
             <ListChecks className="size-5" />
             Walkthrough
           </Link>
