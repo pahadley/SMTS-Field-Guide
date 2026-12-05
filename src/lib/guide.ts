@@ -38,6 +38,7 @@ export interface Question {
   readonly answer: number;
   readonly quote: string;
   readonly page: number;
+  readonly explanations: ReadonlyArray<string>;
 }
 
 export const questions: ReadonlyArray<Question> = [
@@ -52,6 +53,11 @@ export const questions: ReadonlyArray<Question> = [
     answer: 0,
     quote: "Airway management is generally best deferred until the Tactical Field Care phase.",
     page: 1,
+    explanations: [
+      "Correct: the Care Under Fire/Threat plan explicitly defers airway management to Tactical Field Care.",
+      "Incorrect for this question: the rule names Tactical Field Care, not Prolonged Casualty Care, as the phase to which airway management is generally deferred.",
+      "Incorrect for this question: the rule names Tactical Field Care, not Tactical Evacuation Care, as the phase to which airway management is generally deferred.",
+    ],
   },
   {
     topic: "Massive hemorrhage",
@@ -62,6 +68,11 @@ export const questions: ReadonlyArray<Question> = [
     quote:
       "For compressible (external) hemorrhage not amenable to limb tourniquet use or as an adjunct to tourniquet removal, use Combat Gauze as the CoTCCC hemostatic dressing of choice.",
     page: 2,
+    explanations: [
+      "Incorrect as the dressing of choice: Celox Gauze is listed as an alternative hemostatic adjunct. Combat Gauze is the named dressing of choice.",
+      "Correct: the guideline names Combat Gauze as the CoTCCC hemostatic dressing of choice for this indication.",
+      "Incorrect as the dressing of choice: ChitoGauze is listed as an alternative hemostatic adjunct. Combat Gauze is the named dressing of choice.",
+    ],
   },
   {
     topic: "Airway management",
@@ -76,6 +87,11 @@ export const questions: ReadonlyArray<Question> = [
     quote:
       "Place unconscious casualty in the recovery position, head tilted back; chin away from chest.",
     page: 3,
+    explanations: [
+      "Incorrect for this unconscious casualty: sitting up and/or leaning forward is included in the guidance for a conscious casualty. The unconscious casualty rule specifies the recovery position.",
+      "Incorrect for this airway-positioning question: the unconscious casualty rule specifies the recovery position, head tilted back and chin away from chest, not the supine position.",
+      "Correct: this is the position explicitly specified for an unconscious casualty in the Airway Management section.",
+    ],
   },
   {
     topic: "IV/IO access",
@@ -86,6 +102,11 @@ export const questions: ReadonlyArray<Question> = [
     quote:
       "If vascular access is needed but not quickly obtainable via the IV route, use the IO route.",
     page: 6,
+    explanations: [
+      "Correct: the IV/IO Access rule specifies the IO route when needed vascular access is not quickly obtainable via IV.",
+      "Incorrect for vascular access: the IV/IO Access rule specifies IO, not IN, when the IV route is not quickly obtainable.",
+      "Incorrect for vascular access: the IV/IO Access rule specifies IO, not PO, when the IV route is not quickly obtainable.",
+    ],
   },
   {
     topic: "Penetrating eye trauma",
@@ -94,6 +115,11 @@ export const questions: ReadonlyArray<Question> = [
     answer: 1,
     quote: "Cover the eye with a rigid eye shield (NOT a pressure patch).",
     page: 10,
+    explanations: [
+      "Incorrect: the penetrating eye trauma rule explicitly says NOT to use a pressure patch.",
+      "Correct: the penetrating eye trauma rule specifies a rigid eye shield.",
+      "Incorrect for penetrating eye trauma: the rule specifies a rigid eye shield, not a moist, sterile dressing.",
+    ],
   },
   {
     topic: "Documentation",
@@ -108,5 +134,10 @@ export const questions: ReadonlyArray<Question> = [
     quote:
       "Document clinical assessments, treatments rendered, and changes in the casualty’s status on a TCCC Card (DD Form 1380).",
     page: 14,
+    explanations: [
+      "Correct: the Documentation of Care section names the TCCC Card (DD Form 1380) for clinical assessments, treatments, and changes in casualty status.",
+      "Incorrect as the documentation location: the rule names the TCCC Card (DD Form 1380), not the Combat Wound Medication Pack.",
+      "Incorrect as the documentation location: the rule names the TCCC Card (DD Form 1380), not the Hypothermia Prevention Kit.",
+    ],
   },
 ];

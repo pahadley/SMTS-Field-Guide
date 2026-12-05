@@ -3,6 +3,10 @@
 - [x] Build active recall and session scoring.
 - [x] Build checklists and haptic controls.
 - [x] Configure installability and guarded offline support.
-- [x] Apply TCCC Study Companion name throughout.
+- [x] Apply current app name throughout.
 - [x] Validate clinical rules, interaction flows, mobile layout and lint.
 - [ ] Verify installed offline operation — requires a published app; worker generation is not available in the editor preview.
+
+- [x] Rename branding and replace logo and app icons.
+- [x] Add source-backed explanations for correct and incorrect quiz options.
+- [x] Verify explanations and branding across desktop and phone views.

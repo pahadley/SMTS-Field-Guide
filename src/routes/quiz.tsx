@@ -9,13 +9,13 @@ import { questions } from "@/lib/guide";
 export const Route = createFileRoute("/quiz")({
   head: () => ({
     meta: [
-      { title: "Active Recall | TCCC Study Companion" },
+      { title: "Active Recall | SMTS Study company" },
       {
         name: "description",
         content:
           "Practice source-based TCCC flashcards and questions with exact guideline rationales.",
       },
-      { property: "og:title", content: "Active Recall | TCCC Study Companion" },
+      { property: "og:title", content: "Active Recall | SMTS Study company" },
       {
         property: "og:description",
         content: "Test your knowledge of the 01 May 2026 TCCC guidelines.",
@@ -175,11 +175,24 @@ function Quiz() {
                 <p className="mb-2 font-semibold">
                   {selected === question.answer ? "Correct." : "Not quite."}
                 </p>
+                <h3 className="mb-2 text-sm font-semibold text-olive">Why the correct answer is right</h3>
+                <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{question.explanations[question.answer]}</p>
+                <p className="eyebrow mb-2">TCCC Guidelines · 01 May 2026 · Page {question.page}</p>
                 <blockquote className="text-sm leading-relaxed text-muted-foreground">
                   “{question.quote}”
                 </blockquote>
                 <div className="mt-3">
                   <SourceViewer pageNumbers={[question.page]} compact />
+                </div>
+                <div className="mt-5 border-t border-border pt-5">
+                  <h3 className="mb-3 text-sm font-semibold">Why the other answers are incorrect</h3>
+                  <ul className="space-y-4">
+                    {question.options.map((option, optionIndex) => optionIndex === question.answer ? null : <li key={option}>
+                      <p className="mb-1 text-sm font-medium">{String.fromCodePoint(65 + optionIndex)}. {option}</p>
+                      <p className="text-sm leading-relaxed text-muted-foreground">{question.explanations[optionIndex]}</p>
+                      <p className="mt-1 text-xs text-muted-foreground">TCCC Guidelines · Page {question.page}</p>
+                    </li>)}
+                  </ul>
                 </div>
                 <Button className="mt-5" onClick={next}>
                   {index === questions.length - 1 ? "Finish session" : "Next question"}

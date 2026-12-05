@@ -29,6 +29,19 @@ describe("Source-faithful clinical rules", () => {
     expect(results.map((item) => item.id)).toEqual(["field-6"]);
     expect(filterProtocols("fire", "tranexamic")).toHaveLength(0);
   });
+  it("provides a correct-answer explanation and a distinct rationale for every distractor", () => {
+    for (const question of questions) {
+      expect(question.explanations).toHaveLength(question.options.length);
+      expect(question.explanations[question.answer]?.startsWith("Correct:")).toBe(true);
+      question.options.forEach((_option, index) => {
+        if (index !== question.answer) {
+          expect(question.explanations[index]?.startsWith("Incorrect")).toBe(true);
+          expect(question.explanations[index]).not.toBe(question.explanations[question.answer]);
+        }
+      });
+      expect(question.page).toBeGreaterThan(0);
+    }
+  });
   it("keeps conditional statements intact in walkthroughs", () => {
     const protocol = guide.find((item) => item.id === "care-under-fire");
     expect(protocol).toBeDefined();

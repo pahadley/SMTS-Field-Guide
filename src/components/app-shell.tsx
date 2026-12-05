@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import type { ReactElement, ReactNode } from "react";
 import { Link, useLocation } from "@tanstack/react-router";
 import { BookOpen, Brain, ListChecks, Vibrate, ShieldCheck } from "lucide-react";
-import logo from "@/assets/tccc-logo.jpg.asset.json";
+import logo from "@/assets/smts-logo.png.asset.json";
 import { useStudy } from "./study-context";
 
 export function AppShell({ children }: { readonly children: ReactNode }): ReactElement {
@@ -22,10 +22,10 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
       <header className="app-header">
         <div className="shell-width flex h-20 items-center justify-between gap-4">
           <Link to="/" className="flex min-w-0 items-center gap-3">
-            <img src={logo.url} alt="TCCC" className="brand-logo" />
+            <img src={logo.url} alt="Soldier Medic Training Site logo" className="brand-logo" />
             <div>
               <div className="brand-title font-display text-xl font-semibold leading-none">
-                TCCC <span className="text-primary">STUDY COMPANION</span>
+                SMTS <span className="text-primary">STUDY COMPANY</span>
               </div>
               <div className="eyebrow mt-1.5 hidden sm:block">
                 Prepared to learn. Ready to care.
