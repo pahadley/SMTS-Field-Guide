@@ -28,7 +28,7 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
                 SMTS <span className="text-primary">STUDY COMPANION</span>
               </div>
               <div className="eyebrow mt-1.5 hidden sm:block">
-                Prepared to learn. Ready to care.
+                From the Line. For the Line.
               </div>
             </div>
           </Link>
