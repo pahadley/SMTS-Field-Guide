@@ -9,6 +9,9 @@ export const getRouter = () => {
   const router = createRouter({
     routeTree,
     basepath: import.meta.env.BASE_URL,
+    // Prerender and GitHub Pages use directory URLs (/quiz/); redirecting to
+    // /quiz would bounce between the two forms during prerendering.
+    trailingSlash: "always",
     context: { queryClient },
     scrollRestoration: true,
     // Lets Query own freshness; set caching defaults on the QueryClient, not the router.

@@ -38,13 +38,21 @@ const pagesAssetPaths: Plugin = {
 };
 
 export default defineConfig({
-  nitro: githubPages ? { preset: "node-server" } : true,
+  // Prerender imports a fetch-compatible server entry. The node-server preset
+  // starts a listener and exports {}, leaving failed prerender requests hanging.
+  // Only .output/public is deployed; the Cloudflare worker itself is not.
+  nitro: githubPages
+    ? {
+        preset: "cloudflare-module",
+        cloudflare: { nodeCompat: true, deployConfig: true },
+      }
+    : true,
   vite: {
     base,
     plugins: [
       ...(githubPages ? [pagesAssetPaths] : []),
       VitePWA({
-        outDir: "dist/client",
+        outDir: githubPages ? ".output/public" : "dist/client",
         filename: "sw.js",
         registerType: "autoUpdate",
         injectRegister: null,

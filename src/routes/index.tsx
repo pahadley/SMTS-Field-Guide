@@ -208,7 +208,7 @@ function Index() {
             </p>
             <div className="my-6 border-t border-border" />
             <Button asChild className="w-full justify-between">
-              <Link to="/quiz">
+              <Link to="/quiz/">
                 Start a study session <ArrowUpRight />
               </Link>
             </Button>
@@ -217,7 +217,7 @@ function Index() {
               variant="ghost"
               className="mt-2 w-full justify-between text-muted-foreground"
             >
-              <Link to="/checklist">
+              <Link to="/checklist/">
                 Practice a walkthrough <ListChecks />
               </Link>
             </Button>

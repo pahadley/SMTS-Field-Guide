@@ -16,4 +16,6 @@
 - [x] Save quiz scores, flashcard progress and checklist completion across sessions in this browser; verify reload and return visits.
 - [x] Automatically open matching search sections and highlight matching text.
 - [x] Configure static GitHub Pages output, bundled guideline assets, and automatic deployment from main.
-- [ ] Verify the first GitHub Pages deployment — requires selecting GitHub Actions in the repository’s Pages settings and running the workflow.
+- [ ] Verify the first GitHub Pages deployment — the exact repository-path build and browser checks pass locally; rerun the workflow and confirm the live site after it completes.
+- [x] Replace the incompatible static-prerender server preset and add a workflow timeout so failures cannot hang for an hour.
+- [x] Replace GitHub Actions deprecated Node.js 20 runtimes and recheck the deployment workflow.

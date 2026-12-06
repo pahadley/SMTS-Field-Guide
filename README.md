@@ -4,7 +4,7 @@ Accountless TCCC study reference with on-device progress and offline support.
 
 ## GitHub Pages deployment
 
-In the GitHub repository, open **Settings → Pages** and select **GitHub Actions** as the source. Push to `main` (or run **Deploy to GitHub Pages** manually under Actions). The workflow checks lint and tests, downloads the original guideline assets, prerenders all three pages, and deploys only `dist/client`.
+In the GitHub repository, open **Settings → Pages** and select **GitHub Actions** as the source. Push to `main` (or run **Deploy to GitHub Pages** manually under Actions). The workflow checks lint and tests, downloads the original guideline assets, prerenders all three pages, and deploys only `.output/public`.
 
 The workflow obtains the base path from GitHub Pages, supporting repository sites, user/organization sites and configured custom domains. Normal Lovable builds remain unchanged. No deployment token or private key is required: the workflow uses GitHub's scoped Pages permissions.
 
