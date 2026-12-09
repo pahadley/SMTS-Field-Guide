@@ -182,6 +182,9 @@
   padding: 8px 0 10px;
 }
 .search-field {
+  gap: 8px;
+}
+.search-field {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -276,6 +279,10 @@
   background: var(--primary);
   color: var(--primary-foreground);
   border-radius: var(--radius-sm);
+}
+.search-match-active {
+  outline: 2px solid var(--foreground);
+  outline-offset: 1px;
 }
 .clinical-copy p {
   margin: 12px 0;

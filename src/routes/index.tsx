@@ -10,6 +10,7 @@ import {
   ShieldCheck,
   Crosshair,
   X,
+  ChevronUp,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PhaseTabs } from "@/components/phase-tabs";
@@ -51,14 +52,35 @@ function Index() {
   const phase = phases[source.id];
   const protocols = filterSource(source, phase, search);
   const resultsRef = useRef<HTMLDivElement>(null);
+  const [matchIndex, setMatchIndex] = useState(0);
+  const [matchCount, setMatchCount] = useState(0);
+
+  function goToMatch(step: number): void {
+    const marks = Array.from(resultsRef.current?.querySelectorAll("mark.search-match") ?? []);
+    if (marks.length === 0) { return; }
+    const next = (matchIndex + step + marks.length) % marks.length;
+    marks.forEach((mark) => { mark.classList.remove("search-match-active"); });
+    const target = marks[next];
+    if (target === undefined) { return; }
+    target.classList.add("search-match-active");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ block: "start", behavior: reducedMotion ? "auto" : "smooth" });
+    setMatchIndex(next);
+    setMatchCount(marks.length);
+  }
 
   useEffect(() => {
     const term = search.trim();
+    if (term.length === 0) { setMatchCount(0); }
     const timer = term.length === 0
       ? 0
       : window.setTimeout(() => {
-          const match = resultsRef.current?.querySelector("mark.search-match") ?? null;
+          const marks = resultsRef.current?.querySelectorAll("mark.search-match");
+          setMatchIndex(0);
+          setMatchCount(marks?.length ?? 0);
+          const match = marks?.item(0) ?? null;
           if (match === null) { return; }
+          match.classList.add("search-match-active");
           const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
           match.scrollIntoView({ block: "start", behavior: reducedMotion ? "auto" : "smooth" });
         }, 250);
@@ -99,7 +121,26 @@ function Index() {
                 setSearch(event.target.value);
                 setClosedSearchSections([]);
               }}
+              onKeyDown={(event) => {
+                if (event.key === "Enter") {
+                  event.preventDefault();
+                  goToMatch(event.shiftKey ? -1 : 1);
+                }
+              }}
             />
+            {search.trim().length > 0 ? (
+              <>
+                <span className="shrink-0 text-xs tabular-nums text-muted-foreground" aria-live="polite">
+                  {matchCount === 0 ? "0/0" : `${String(matchIndex + 1)}/${String(matchCount)}`}
+                </span>
+                <Button variant="ghost" size="icon" aria-label="Previous match" disabled={matchCount === 0} onClick={() => { goToMatch(-1); }}>
+                  <ChevronUp />
+                </Button>
+                <Button variant="ghost" size="icon" aria-label="Next match" disabled={matchCount === 0} onClick={() => { goToMatch(1); }}>
+                  <ChevronDown />
+                </Button>
+              </>
+            ) : null}
             {search.length > 0 ? (
               <Button
                 variant="ghost"
