@@ -4,10 +4,11 @@ import { Link, useLocation } from "@tanstack/react-router";
 import { BookOpen, Brain, ListChecks, Vibrate, ShieldCheck } from "lucide-react";
 import logo from "@/assets/smts-logo-transparent.png.asset.json";
 import { useStudy } from "./study-context";
+import { sources, sourceIds } from "@/lib/sources";
 
 export function AppShell({ children }: { readonly children: ReactNode }): ReactElement {
   const { pathname } = useLocation();
-  const { haptics, toggleHaptics } = useStudy();
+  const { haptics, toggleHaptics, source, setSource, progressReady, pulse } = useStudy();
   useEffect(() => {
     async function initializeOffline(): Promise<void> {
       if ("serviceWorker" in navigator) {
@@ -51,11 +52,33 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
         </div>
       </header>
       <main className="shell-width">
+        <div className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] items-center gap-3 sm:flex">
+          <span className="eyebrow">Source of truth</span>
+          <div className="phase-bar" role="group" aria-label="Guideline source">
+            {sourceIds.map((id) => (
+              <button
+                key={id}
+                type="button"
+                className="phase-button flex-col gap-0.5 leading-tight"
+                disabled={!progressReady}
+                data-active={source.id === id}
+                aria-pressed={source.id === id}
+                onClick={() => {
+                  setSource(id);
+                  pulse();
+                }}
+              >
+                <span className="font-semibold">{sources[id].short}</span>
+                <span className="text-xs text-muted-foreground">{sources[id].edition}</span>
+              </button>
+            ))}
+          </div>
+        </div>
         {children}
         <footer className="page-footer">
           <ShieldCheck className="mx-auto mb-2 size-4" />
           Educational reference tool only. Always verify against institutional protocols and
-          clinical judgment.<div className="mt-2">TCCC Guidelines · 01 May 2026</div>
+          clinical judgment.<div className="mt-2">{source.name} · {source.edition}</div>
         </footer>
       </main>
       <nav className="mode-nav" aria-label="Study modes">

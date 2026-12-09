@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import ReactMarkdown from "react-markdown";
 import {
   Search,
   ChevronDown,
@@ -16,10 +15,11 @@ import { Button } from "@/components/ui/button";
 import { PhaseTabs } from "@/components/phase-tabs";
 import { SourceViewer } from "@/components/source-viewer";
 import { useStudy } from "@/components/study-context";
-import { filterProtocols } from "@/lib/guide";
-import type { Phase } from "@/lib/guide";
+import { filterSource } from "@/lib/sources";
+import type { SourceId } from "@/lib/sources";
+import { ClinicalMarkdown } from "@/components/clinical-markdown";
 import { SearchText } from "@/components/search-text";
-import { rehypeSearchHighlight, sectionExpanded } from "@/lib/search-highlight";
+import { sectionExpanded } from "@/lib/search-highlight";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -28,7 +28,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Search the 01 May 2026 TCCC guidelines by phase of care, with original-source reference pages.",
+          "Search the TCCC and Prolonged Casualty Care guidelines, with original-source reference pages.",
       },
       { property: "og:title", content: "Quick Reference | SMTS Study Companion" },
       {
@@ -43,12 +43,13 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  const [phase, setPhase] = useState<Phase>("field");
+  const [phases, setPhases] = useState<Readonly<Record<SourceId, string>>>({ tccc: "field", pcc: "foundations" });
   const [search, setSearch] = useState("");
   const [open, setOpen] = useState<string | null>(null);
   const [closedSearchSections, setClosedSearchSections] = useState<ReadonlyArray<string>>([]);
-  const { pulse } = useStudy();
-  const protocols = filterProtocols(phase, search);
+  const { pulse, source } = useStudy();
+  const phase = phases[source.id];
+  const protocols = filterSource(source, phase, search);
   return (
     <>
       <div className="page-heading flex items-end justify-between gap-4">
@@ -59,15 +60,15 @@ function Index() {
             <h1 className="display-title">
               Quick Reference<span className="text-primary">.</span>
             </h1>
-            <p className="mt-3 text-sm text-muted-foreground">Tactical Combat Casualty Care</p>
+            <p className="mt-3 text-sm text-muted-foreground">{source.id === "tccc" ? "Tactical Combat Casualty Care" : "Prolonged Casualty Care"}</p>
           </div>
         </div>
         <div className="hidden text-right sm:block">
           <div className="mb-1 flex items-center justify-end gap-2 text-xs text-olive">
             <span className="size-1.5 rounded-full bg-olive" />
-            2026 GUIDELINES
+            {source.short} GUIDELINES
           </div>
-          <p className="text-xs text-muted-foreground">01 May 2026 edition</p>
+          <p className="text-xs text-muted-foreground">{source.edition} edition</p>
         </div>
       </div>
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_280px]">
@@ -100,9 +101,10 @@ function Index() {
           </div>
           <div className="mt-4">
             <PhaseTabs
+              phases={source.phases}
               value={phase}
               onChange={(next) => {
-                setPhase(next);
+                setPhases({ ...phases, [source.id]: next });
                 setOpen(null);
                 setClosedSearchSections([]);
                 pulse();
@@ -112,11 +114,7 @@ function Index() {
           <div className="mb-4 mt-7 flex items-center justify-between">
             <h2 className="eyebrow flex items-center gap-2">
               <Crosshair className="size-3.5" />
-              {phase === "field"
-                ? "Tactical Field Care"
-                : phase === "fire"
-                  ? "Care Under Fire / Threat"
-                  : "Tactical Evacuation Care"}
+              {phase === "fire" ? "Care Under Fire / Threat" : phase === "evac" ? "Tactical Evacuation Care" : (source.phases.find((item) => item.id === phase)?.label ?? "")}
             </h2>
             <span className="text-xs text-muted-foreground">
               {protocols.length} {protocols.length === 1 ? "section" : "sections"}
@@ -151,7 +149,7 @@ function Index() {
                       <SearchText text={protocol.title} query={search} />
                     </span>
                     <span className="mt-2 block text-xs font-normal text-muted-foreground">
-                      TCCC ·{" "}
+                      {source.short} ·{" "}
                       {protocol.pages.length === 1
                         ? `Page ${protocol.pages[0]}`
                         : `Pages ${protocol.pages[0]}–${protocol.pages.at(-1)}`}
@@ -168,7 +166,7 @@ function Index() {
                 {expanded ? (
                   <div className="protocol-body">
                     <div className="clinical-copy">
-                      <ReactMarkdown rehypePlugins={[[rehypeSearchHighlight, { query: search }]]}>{protocol.body}</ReactMarkdown>
+                      <ClinicalMarkdown source={source} body={protocol.body} query={search} />
                     </div>
                     <div className="mt-4 border-t border-border pt-3">
                       <SourceViewer pageNumbers={protocol.pages} compact />
@@ -181,7 +179,7 @@ function Index() {
           {protocols.length === 0 ? (
             <div className="py-16 text-center text-muted-foreground">
               <Search className="mx-auto mb-3 size-6" />
-              <p>No matching sections in this phase.</p>
+              <p>No matching sections in this group.</p>
               <Button
                 variant="link"
                 onClick={() => {
@@ -228,9 +226,9 @@ function Index() {
               <h3 className="text-sm font-semibold">The source of truth</h3>
             </div>
             <p className="mb-3 text-xs leading-relaxed text-muted-foreground">
-              Committee on Tactical Combat Casualty Care
+              {source.id === "tccc" ? "Committee on Tactical Combat Casualty Care" : "Joint Trauma System Clinical Practice Guideline"}
               <br />
-              Guidelines · 01 May 2026
+              {source.name} · {source.edition}
             </p>
             <SourceViewer />
           </div>

@@ -19,3 +19,4 @@
 - [x] Verify the first GitHub Pages deployment — run 2 succeeded for commit 1f6401c; live site, all three pages, refresh, assets and offline worker confirmed in a phone-sized browser.
 - [x] Replace the incompatible static-prerender server preset and add a workflow timeout so failures cannot hang for an hour.
 - [x] Replace GitHub Actions deprecated Node.js 20 runtimes and recheck the deployment workflow.
+- [x] Add the Prolonged Casualty Care CPG (21 Dec 2021) as a second source with reference, quiz, flashcards and walkthroughs.

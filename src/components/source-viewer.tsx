@@ -9,8 +9,7 @@ import {
   DialogDescription,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import pages from "@/lib/source-pages.json";
-import pdf from "@/assets/tccc-guidelines.pdf.asset.json";
+import { useStudy } from "@/components/study-context";
 
 export function SourceViewer({
   pageNumbers = [1],
@@ -19,6 +18,8 @@ export function SourceViewer({
   readonly pageNumbers?: ReadonlyArray<number>;
   readonly compact?: boolean;
 }): ReactElement {
+  const { source } = useStudy();
+  const { pages } = source;
   const [page, setPage] = useState(pageNumbers[0] ?? 1);
   const [zoom, setZoom] = useState(false);
   return (
@@ -31,8 +32,8 @@ export function SourceViewer({
         </Button>
       </DialogTrigger>
       <DialogContent className="max-h-[90dvh] max-w-4xl overflow-y-auto border-border bg-card p-5">
-        <DialogTitle>Original TCCC Guidelines</DialogTitle>
-        <DialogDescription>01 May 2026 · Page {page} of 17</DialogDescription>
+        <DialogTitle>Original {source.name}</DialogTitle>
+        <DialogDescription>{source.edition} · Page {page} of {pages.length}</DialogDescription>
         <div className="flex flex-wrap items-center gap-2">
           <select
             aria-label="Source page"
@@ -60,7 +61,7 @@ export function SourceViewer({
             {zoom ? <ZoomOut /> : <ZoomIn />}
           </Button>
           <Button asChild variant="ghost">
-            <a href={pdf.url} target="_blank" rel="noreferrer">
+            <a href={source.pdfUrl} target="_blank" rel="noreferrer">
               PDF <ExternalLink />
             </a>
           </Button>
@@ -68,7 +69,7 @@ export function SourceViewer({
         <div className="overflow-auto">
           <img
             src={pages[page - 1]}
-            alt={`Original TCCC guideline page ${page}`}
+            alt={`Original ${source.short} guideline page ${page}`}
             className={zoom ? "max-w-none w-[1400px]" : "source-image"}
           />
         </div>

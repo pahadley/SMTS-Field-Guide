@@ -3,7 +3,6 @@ import { ArrowRight, RotateCcw, Check, X, Brain, Trophy, Rotate3D } from "lucide
 import { Button } from "@/components/ui/button";
 import { SourceViewer } from "@/components/source-viewer";
 import { useStudy } from "@/components/study-context";
-import { questions } from "@/lib/guide";
 import { advanceSession, emptySession } from "@/lib/study-progress";
 
 export const Route = createFileRoute("/quiz")({
@@ -13,12 +12,12 @@ export const Route = createFileRoute("/quiz")({
       {
         name: "description",
         content:
-          "Practice source-based TCCC flashcards and questions with exact guideline rationales.",
+          "Practice source-based TCCC and PCC flashcards and questions with exact guideline rationales.",
       },
       { property: "og:title", content: "Active Recall | SMTS Study Companion" },
       {
         property: "og:description",
-        content: "Test your knowledge of the 01 May 2026 TCCC guidelines.",
+        content: "Test your knowledge of the TCCC and Prolonged Casualty Care guidelines.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -28,16 +27,17 @@ export const Route = createFileRoute("/quiz")({
 });
 
 function Quiz() {
-  const { pulse, progress, progressReady, saveProgress } = useStudy();
-  const { mode } = progress;
-  const session = progress[mode];
+  const { pulse, progressReady, source, workspace, saveWorkspace } = useStudy();
+  const { questions } = source;
+  const { mode } = workspace;
+  const session = workspace[mode];
   const { index, selected, score, revealed } = session;
   const question = questions[index];
   function reset(): void {
-    saveProgress({ ...progress, [mode]: emptySession() });
+    saveWorkspace({ ...workspace, [mode]: emptySession() });
   }
   function next(nextScore: number = score): void {
-    saveProgress(advanceSession(progress, nextScore, questions.length, new Date().toISOString()));
+    saveWorkspace(advanceSession(workspace, nextScore, questions.length, new Date().toISOString()));
     pulse();
   }
   return (
@@ -47,7 +47,7 @@ function Quiz() {
         <h1 className="display-title">
           Active Recall<span className="text-primary">.</span>
         </h1>
-        <p className="mt-3 text-muted-foreground">TCCC Guidelines · 01 May 2026</p>
+        <p className="mt-3 text-muted-foreground">{source.name} · {source.edition}</p>
       </div>
       <section className="mx-auto max-w-3xl">
         <fieldset disabled={!progressReady} className="min-w-0">
@@ -58,7 +58,7 @@ function Quiz() {
               className="phase-button"
               data-active={mode === "quiz"}
               onClick={() => {
-                saveProgress({ ...progress, mode: "quiz" });
+                saveWorkspace({ ...workspace, mode: "quiz" });
               }}
             >
               <Brain />
@@ -69,7 +69,7 @@ function Quiz() {
               className="phase-button"
               data-active={mode === "cards"}
               onClick={() => {
-                saveProgress({ ...progress, mode: "cards" });
+                saveWorkspace({ ...workspace, mode: "cards" });
               }}
             >
               <Rotate3D />
@@ -115,7 +115,7 @@ function Quiz() {
                   variant="outline"
                   className="mt-8 self-start"
                   onClick={() => {
-                    saveProgress({ ...progress, cards: { ...session, revealed: !revealed } });
+                    saveWorkspace({ ...workspace, cards: { ...session, revealed: !revealed } });
                     pulse();
                   }}
                 >
@@ -143,7 +143,7 @@ function Quiz() {
                     disabled={selected !== null}
                     onClick={() => {
                       if (selected !== null) { return; }
-                      saveProgress({ ...progress, quiz: { ...session, selected: answerIndex, score: score + (answerIndex === question.answer ? 1 : 0) } });
+                      saveWorkspace({ ...workspace, quiz: { ...session, selected: answerIndex, score: score + (answerIndex === question.answer ? 1 : 0) } });
                       pulse();
                     }}
                   >
@@ -167,7 +167,7 @@ function Quiz() {
                 </p>
                 <h3 className="mb-2 text-sm font-semibold text-olive">Why the correct answer is right</h3>
                 <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{question.explanations[question.answer]}</p>
-                <p className="eyebrow mb-2">TCCC Guidelines · 01 May 2026 · Page {question.page}</p>
+                <p className="eyebrow mb-2">{source.short} Guidelines · {source.edition} · Page {question.page}</p>
                 <blockquote className="text-sm leading-relaxed text-muted-foreground">
                   “{question.quote}”
                 </blockquote>
@@ -180,7 +180,7 @@ function Quiz() {
                     {question.options.map((option, optionIndex) => optionIndex === question.answer ? null : <li key={option}>
                       <p className="mb-1 text-sm font-medium">{String.fromCodePoint(65 + optionIndex)}. {option}</p>
                       <p className="text-sm leading-relaxed text-muted-foreground">{question.explanations[optionIndex]}</p>
-                      <p className="mt-1 text-xs text-muted-foreground">TCCC Guidelines · Page {question.page}</p>
+                      <p className="mt-1 text-xs text-muted-foreground">{source.short} Guidelines · Page {question.page}</p>
                     </li>)}
                   </ul>
                 </div>
@@ -209,10 +209,10 @@ function Quiz() {
           </>
         )}
         </fieldset>
-        {progress.results.length > 0 ? <div className="mt-8 border-t border-border pt-5">
+        {workspace.results.length > 0 ? <div className="mt-8 border-t border-border pt-5">
           <h2 className="eyebrow mb-3">Previous sessions</h2>
           <ul className="space-y-2">
-            {progress.results.toReversed().map((result, resultIndex) => <li key={`${result.completedAt}-${resultIndex}`} className="flex flex-wrap justify-between gap-2 text-sm">
+            {workspace.results.toReversed().map((result, resultIndex) => <li key={`${result.completedAt}-${resultIndex}`} className="flex flex-wrap justify-between gap-2 text-sm">
               <span className="text-muted-foreground">{result.mode === "quiz" ? "Self-Quiz" : "Flashcards"} · {result.completedAt.slice(0, 10)}</span>
               <strong className="text-primary">{result.score} / {result.total}</strong>
             </li>)}

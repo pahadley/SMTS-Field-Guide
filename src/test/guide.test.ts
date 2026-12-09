@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { guide, questions, filterProtocols, checklistItems } from "@/lib/guide";
+import { pccGuide, pccQuestions } from "@/lib/pcc-guide";
 
 describe("Source-faithful clinical rules", () => {
   it("retains the field-care tourniquet location from the PDF", () => {
@@ -56,5 +57,25 @@ describe("Source-faithful clinical rules", () => {
         (step) => step.includes("if tactically feasible") && step.includes("high and tight"),
       ),
     ).toBe(true);
+  });
+});
+
+describe("Prolonged Casualty Care source", () => {
+  const pccSource = pccGuide.map((item) => item.body).join("\n");
+  it("uses original PCC wording for every question rationale", () => {
+    for (const question of pccQuestions) {
+      expect(pccSource).toContain(question.quote);
+      expect(question.explanations).toHaveLength(question.options.length);
+      expect(question.explanations[question.answer]?.startsWith("Correct:")).toBe(true);
+    }
+  });
+  it("retains the PCC tourniquet conversion window", () => {
+    expect(guide.length).toBeGreaterThan(0);
+    expect(pccGuide.find((item) => item.id === "pcc-hemorrhage")?.body).toContain("Consider tourniquet conversion (> 2 hours but before 6 hours).");
+  });
+  it("shows PCC dosing tables as original page images instead of rebuilt text", () => {
+    const pain = pccGuide.find((item) => item.id === "pcc-pain");
+    expect(pain?.body).toContain("](source-page:34)");
+    expect(pain === undefined ? [] : checklistItems(pain).filter((step) => step.startsWith("!["))).toHaveLength(0);
   });
 });

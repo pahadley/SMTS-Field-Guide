@@ -61,7 +61,7 @@ export default defineConfig({
         manifest: {
           name: "SMTS Study Companion",
           short_name: "SMTS Study",
-          description: "TCCC Guidelines · 01 May 2026",
+          description: "TCCC (01 May 2026) and Prolonged Casualty Care (21 Dec 2021) guidelines",
           start_url: base,
           scope: base,
           id: base,

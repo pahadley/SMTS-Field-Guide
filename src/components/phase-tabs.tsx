@@ -1,34 +1,39 @@
 import type { ReactElement } from "react";
 import { Shield, Crosshair, Plane } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { phases } from "@/lib/guide";
-import type { Phase } from "@/lib/guide";
+
+const icons = [Crosshair, Shield, Plane];
 
 export function PhaseTabs({
+  phases,
   value,
   onChange,
 }: {
-  readonly value: Phase;
-  readonly onChange: (phase: Phase) => void;
+  readonly phases: ReadonlyArray<{ id: string; label: string; short: string }>;
+  readonly value: string;
+  readonly onChange: (phase: string) => void;
 }): ReactElement {
   return (
-    <div className="phase-bar" aria-label="Phase of care">
-      {phases.map((phase) => (
-        <Button
-          key={phase.id}
-          variant="ghost"
-          className="phase-button"
-          data-active={value === phase.id}
-          aria-pressed={value === phase.id}
-          onClick={() => {
-            onChange(phase.id);
-          }}
-        >
-          {phase.id === "fire" ? <Crosshair /> : phase.id === "field" ? <Shield /> : <Plane />}
-          <span className="hidden sm:inline">{phase.label}</span>
-          <span className="sm:hidden">{phase.short}</span>
-        </Button>
-      ))}
+    <div className="phase-bar" aria-label="Section group">
+      {phases.map((phase, index) => {
+        const Icon = icons[index] ?? Shield;
+        return (
+          <Button
+            key={phase.id}
+            variant="ghost"
+            className="phase-button"
+            data-active={value === phase.id}
+            aria-pressed={value === phase.id}
+            onClick={() => {
+              onChange(phase.id);
+            }}
+          >
+            <Icon />
+            <span className="hidden sm:inline">{phase.label}</span>
+            <span className="sm:hidden">{phase.short}</span>
+          </Button>
+        );
+      })}
     </div>
   );
 }

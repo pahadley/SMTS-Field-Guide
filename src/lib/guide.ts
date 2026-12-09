@@ -28,7 +28,7 @@ export function filterProtocols(phase: Phase, search: string): ReadonlyArray<Pro
 export function checklistItems(protocol: Protocol): ReadonlyArray<string> {
   return protocol.body
     .split(/\n\s*\n/u)
-    .filter((line) => line.trim().length > 0 && !line.startsWith("#"));
+    .filter((line) => line.trim().length > 0 && !line.startsWith("#") && !line.startsWith("!["));
 }
 
 export interface Question {

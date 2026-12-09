@@ -5,7 +5,8 @@ import { Button } from "@/components/ui/button";
 import { PhaseTabs } from "@/components/phase-tabs";
 import { SourceViewer } from "@/components/source-viewer";
 import { useStudy } from "@/components/study-context";
-import { filterProtocols, checklistItems } from "@/lib/guide";
+import { checklistItems } from "@/lib/guide";
+import { filterSource } from "@/lib/sources";
 
 export const Route = createFileRoute("/checklist")({
   head: () => ({
@@ -28,9 +29,9 @@ export const Route = createFileRoute("/checklist")({
 });
 
 function Checklist() {
-  const { pulse, haptics, progress, progressReady, saveProgress } = useStudy();
-  const { phase, protocolId } = progress;
-  const protocols = filterProtocols(phase, "");
+  const { pulse, haptics, progress, progressReady, saveProgress, source, workspace, saveWorkspace } = useStudy();
+  const { phase, protocolId } = workspace;
+  const protocols = filterSource(source, phase, "");
   const protocol = protocols.find((item) => item.id === protocolId) ?? protocols[0];
   const steps = protocol === undefined ? [] : checklistItems(protocol);
   const checked = (progress.checklists[protocol?.id ?? ""] ?? []).filter((index) => index < steps.length);
@@ -46,15 +47,16 @@ function Checklist() {
           Walkthrough<span className="text-primary">.</span>
         </h1>
         <p className="mt-3 text-muted-foreground">
-          Educational drill · TCCC Guidelines, 01 May 2026
+          Educational drill · {source.name}, {source.edition}
         </p>
       </div>
       <section className="mx-auto max-w-3xl">
         <fieldset disabled={!progressReady} className="min-w-0">
         <PhaseTabs
+          phases={source.phases}
           value={phase}
           onChange={(next) => {
-            saveProgress({ ...progress, phase: next, protocolId: "" });
+            saveWorkspace({ ...workspace, phase: next, protocolId: "" });
             pulse();
           }}
         />
@@ -65,7 +67,7 @@ function Checklist() {
           id="protocol"
           value={protocol?.id ?? ""}
           onChange={(event) => {
-            saveProgress({ ...progress, protocolId: event.target.value });
+            saveWorkspace({ ...workspace, protocolId: event.target.value });
           }}
           className="mt-2 h-12 w-full rounded-md border border-border bg-card px-4"
         >
