@@ -53,13 +53,13 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
       </header>
       <main className="shell-width">
         <div className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] items-center gap-3 sm:flex">
-          <span className="eyebrow">Source of truth</span>
+          <span className="eyebrow">Guideline</span>
           <div className="phase-bar" role="group" aria-label="Guideline source">
             {sourceIds.map((id) => (
               <button
                 key={id}
                 type="button"
-                className="phase-button flex-col gap-0.5 leading-tight"
+                className="phase-button"
                 disabled={!progressReady}
                 data-active={source.id === id}
                 aria-pressed={source.id === id}
@@ -69,7 +69,6 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
                 }}
               >
                 <span className="font-semibold">{sources[id].short}</span>
-                <span className="text-xs text-muted-foreground">{sources[id].edition}</span>
               </button>
             ))}
           </div>
