@@ -1,5 +1,9 @@
 import "@testing-library/jest-dom/vitest";
 
+Object.defineProperty(globalThis, "APP_UPDATED_ON", {
+  value: "01 Jan 2026",
+});
+
 Object.defineProperty(window, "scrollTo", {
   writable: true,
   value: () => {},

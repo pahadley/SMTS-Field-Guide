@@ -373,6 +373,13 @@
   line-height: 1.8;
   color: var(--muted-foreground);
 }
+.footer-updated {
+  margin-top: 8px;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
 .source-image {
   width: 100%;
   display: block;

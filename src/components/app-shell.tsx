@@ -5,6 +5,7 @@ import { BookOpen, Brain, ListChecks, Vibrate, ShieldCheck } from "lucide-react"
 import logo from "@/assets/smts-logo-transparent.png.asset.json";
 import { useStudy } from "./study-context";
 import { sources, sourceIds } from "@/lib/sources";
+import { appUpdatedOn } from "@/lib/app-updated";
 
 export function AppShell({ children }: { readonly children: ReactNode }): ReactElement {
   const { pathname } = useLocation();
@@ -78,6 +79,9 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
           <ShieldCheck className="mx-auto mb-2 size-4" />
           Educational reference tool only. Always verify against institutional protocols and
           clinical judgment.<div className="mt-2">{source.name} · {source.edition}</div>
+          {appUpdatedOn.length > 0 ? (
+            <div className="footer-updated">Last updated {appUpdatedOn}</div>
+          ) : null}
         </footer>
       </main>
       <nav className="mode-nav" aria-label="Study modes">

@@ -23,6 +23,15 @@ const assets = readdirSync("src/assets")
 
 const githubPages = process.env["GITHUB_PAGES"] === "true";
 const base = githubPages ? process.env["PAGES_BASE_PATH"] ?? "/" : "/";
+
+// Baked into the bundle at build time so the footer date is identical on the
+// server and in the browser, and refreshes on every deploy.
+const updatedOn = new Intl.DateTimeFormat("en-GB", {
+  day: "2-digit",
+  month: "short",
+  year: "numeric",
+  timeZone: "UTC",
+}).format(new Date());
 if (!base.startsWith("/") || !base.endsWith("/") || base.startsWith("//")) {
   throw new Error("PAGES_BASE_PATH must be an absolute path ending in /");
 }
@@ -49,6 +58,7 @@ export default defineConfig({
     : true,
   vite: {
     base,
+    define: { APP_UPDATED_ON: JSON.stringify(updatedOn) },
     plugins: [
       ...(githubPages ? [pagesAssetPaths] : []),
       VitePWA({
