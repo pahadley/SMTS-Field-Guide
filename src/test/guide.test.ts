@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { guide, questions, filterProtocols, checklistItems } from "@/lib/guide";
 import { pccGuide, pccQuestions } from "@/lib/pcc-guide";
+import { filterSource, sources } from "@/lib/sources";
 
 describe("Source-faithful clinical rules", () => {
   it("retains the field-care tourniquet location from the PDF", () => {
@@ -73,9 +74,34 @@ describe("Prolonged Casualty Care source", () => {
     expect(guide.length).toBeGreaterThan(0);
     expect(pccGuide.find((item) => item.id === "pcc-hemorrhage")?.body).toContain("Consider tourniquet conversion (> 2 hours but before 6 hours).");
   });
-  it("shows PCC dosing tables as original page images instead of rebuilt text", () => {
+  it("retains original PCC dosing table images alongside the searchable CMC transcription", () => {
     const pain = pccGuide.find((item) => item.id === "pcc-pain");
     expect(pain?.body).toContain("](source-page:34)");
+    for (const page of [33, 34, 35, 36]) {
+      expect(pain?.body).toContain(`](source-page:${page})`);
+    }
     expect(pain === undefined ? [] : checklistItems(pain).filter((step) => step.startsWith("!["))).toHaveLength(0);
+  });
+  it("makes every CMC workbook medication and dose searchable", () => {
+    const pain = pccGuide.find((item) => item.id === "pcc-pain");
+    expect(pain).toBeDefined();
+    if (pain === undefined) {
+      throw new Error("Missing PCC pain protocol");
+    }
+    const sourceText = [
+      "Acetaminophen", "1 gram every 6 hours", "4,000mg/day",
+      "Meloxicam", "15 mg daily",
+      "OTFC (Oral Transmucosal Fentanyl Citrate)", "800 mcg every 30 min",
+      "Ketamine", "30 mg (or 0.3 mg/kg) slow IV or IO push every 20 min",
+      "1-2 mg/kg slow IV push initial dose", "300 mg IM (or 2-3 mg/kg IM) initial dose",
+      "Ondansetron (Zofran)", "4 mg IV, may repeat 1 time in 2 hours if N/V returns",
+      "Naloxone (Narcan)", "0.4-2 mg IV/IM/IO", "May repeat every 2-3 minutes (MAX dose 10 mg)",
+      "Fentanyl", "50 mcg IV (0.5-1 mcg/kg) or 100 mcg IN, may repeat every 1-2 hours",
+    ];
+    for (const text of sourceText) {
+      expect(pain.body).toContain(text);
+    }
+    expect(filterSource(sources.pcc, "paws", "800 mcg").map((item) => item.id)).toEqual(["pcc-pain"]);
+    expect(filterSource(sources.pcc, "paws", "4,000mg/day").map((item) => item.id)).toEqual(["pcc-pain"]);
   });
 });

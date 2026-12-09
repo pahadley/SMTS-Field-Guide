@@ -20,3 +20,4 @@
 - [x] Replace the incompatible static-prerender server preset and add a workflow timeout so failures cannot hang for an hour.
 - [x] Replace GitHub Actions deprecated Node.js 20 runtimes and recheck the deployment workflow.
 - [x] Add the Prolonged Casualty Care CPG (21 Dec 2021) as a second source with reference, quiz, flashcards and walkthroughs.
+- [x] Add the uploaded CMC pain medication workbook as searchable text while retaining original PCC pages 33–36 for verification.

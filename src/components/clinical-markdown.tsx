@@ -25,10 +25,10 @@ export function ClinicalMarkdown({
       urlTransform={(url) => sourcePageUrl(source, url)}
       components={{
         img: ({ src, alt }) => (
-          <figure className="my-4 overflow-hidden rounded-md border border-border bg-white">
+          <span className="my-4 block overflow-hidden rounded-md border border-border bg-background">
             <img src={src} alt={alt ?? ""} loading="lazy" className="w-full" />
-            <figcaption className="bg-card px-3 py-2 text-xs text-muted-foreground">{alt}</figcaption>
-          </figure>
+            <span className="block bg-card px-3 py-2 text-xs text-muted-foreground">{alt}</span>
+          </span>
         ),
       }}
     >

@@ -34,7 +34,7 @@ use the editor.
 - Enable prerendered static output only for GITHUB_PAGES builds, derive URL scope from Pages configuration, and materialize immutable asset pointers during CI; this preserves Lovable hosting while making Pages self-contained.
 
 - Register each guideline document as a StudySource in src/lib/sources.ts with its own catalog, questions, page images and PDF; per-source study state lives in versioned progress workspaces so sources never share sessions.
-- Show source dosing tables and figures as original page images (source-page:N markers) rather than rebuilt text; table extraction scrambles doses.
+- Retain original source dosing-table and figure page images (source-page:N markers) alongside verified structured transcriptions; never rebuild doses from raw PDF text extraction.
 - Keep clinical content in a static source-derived catalog and reuse it across educational modes; a single clinical source prevents inconsistent rules.
 - Persist study progress through the shared provider in versioned, validated browser storage; separate quiz and flashcard sessions and key checklist completion by protocol so navigation never loses progress.
 - Highlight search matches in rendered Markdown text nodes, never source strings or HTML; this preserves clinical wording and formatting without treating queries as markup.
