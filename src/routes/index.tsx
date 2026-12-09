@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   Search,
@@ -50,6 +50,21 @@ function Index() {
   const { pulse, source } = useStudy();
   const phase = phases[source.id];
   const protocols = filterSource(source, phase, search);
+  const resultsRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const term = search.trim();
+    const timer = term.length === 0
+      ? 0
+      : window.setTimeout(() => {
+          const match = resultsRef.current?.querySelector("mark.search-match") ?? null;
+          if (match === null) { return; }
+          const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          match.scrollIntoView({ block: "start", behavior: reducedMotion ? "auto" : "smooth" });
+        }, 250);
+    return () => { window.clearTimeout(timer); };
+  }, [search, phase, source.id]);
+
   return (
     <>
       <div className="page-heading flex items-end justify-between gap-4">
@@ -73,6 +88,7 @@ function Index() {
       </div>
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_280px]">
         <section>
+          <div className="search-sticky">
           <div className="search-field">
             <Search className="size-5 shrink-0 text-muted-foreground" />
             <input
@@ -99,6 +115,7 @@ function Index() {
               <span className="hidden text-xs text-muted-foreground sm:block">SEARCH</span>
             )}
           </div>
+          </div>
           <div className="mt-4">
             <PhaseTabs
               phases={source.phases}
@@ -120,7 +137,7 @@ function Index() {
               {protocols.length} {protocols.length === 1 ? "section" : "sections"}
             </span>
           </div>
-          <div className="protocol-grid">
+          <div className="protocol-grid" ref={resultsRef}>
             {protocols.map((protocol) => {
               const expanded = sectionExpanded(search, protocol.id, open, closedSearchSections);
               return (
