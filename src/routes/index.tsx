@@ -131,7 +131,7 @@ function Index() {
           <div className="mb-4 mt-7 flex items-center justify-between">
             <h2 className="eyebrow flex items-center gap-2">
               <Crosshair className="size-3.5" />
-              {phase === "fire" ? "Care Under Fire / Threat" : phase === "evac" ? "Tactical Evacuation Care" : (source.phases.find((item) => item.id === phase)?.label ?? "")}
+              {search.trim().length > 0 ? "All sections" : phase === "fire" ? "Care Under Fire / Threat" : phase === "evac" ? "Tactical Evacuation Care" : (source.phases.find((item) => item.id === phase)?.label ?? "")}
             </h2>
             <span className="text-xs text-muted-foreground">
               {protocols.length} {protocols.length === 1 ? "section" : "sections"}

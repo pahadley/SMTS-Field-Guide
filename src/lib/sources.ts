@@ -53,6 +53,6 @@ export const sourceIds: ReadonlyArray<SourceId> = ["tccc", "pcc"];
 export function filterSource(source: StudySource, phase: string, search: string): ReadonlyArray<Protocol> {
   const term = search.trim().toLowerCase();
   return source.protocols.filter(
-    (item) => item.phase === phase && `${item.title} ${item.body}`.toLowerCase().includes(term),
+    (item) => (term.length > 0 || item.phase === phase) && `${item.title} ${item.body}`.toLowerCase().includes(term),
   );
 }

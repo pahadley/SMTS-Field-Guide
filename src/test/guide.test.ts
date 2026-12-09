@@ -103,5 +103,6 @@ describe("Prolonged Casualty Care source", () => {
     }
     expect(filterSource(sources.pcc, "paws", "800 mcg").map((item) => item.id)).toEqual(["pcc-pain"]);
     expect(filterSource(sources.pcc, "paws", "4,000mg/day").map((item) => item.id)).toEqual(["pcc-pain"]);
+    expect(filterSource(sources.pcc, "foundations", "800 mcg").map((item) => item.id)).toEqual(["pcc-pain"]);
   });
 });
