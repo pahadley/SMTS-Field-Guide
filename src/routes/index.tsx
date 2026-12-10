@@ -273,8 +273,8 @@ function Index() {
               variant="ghost"
               className="mt-2 w-full justify-between text-muted-foreground"
             >
-              <Link to="/checklist/">
-                Practice a walkthrough <ListChecks />
+              <Link to="/skills/">
+                Open skill cards <ListChecks />
               </Link>
             </Button>
           </div>

@@ -21,7 +21,7 @@ const assets = readdirSync("src/assets")
     return { url: asset.url, revision: null };
   });
 
-const cmcDataFiles = readdirSync("src/data/cmc").filter((file) => /^module-\d{2}\.json$/u.test(file));
+const skillDataFiles = readdirSync("src/data/skills").filter((file) => file.endsWith(".json"));
 
 const githubPages = process.env["GITHUB_PAGES"] === "true";
 const base = githubPages ? process.env["PAGES_BASE_PATH"] ?? "/" : "/";
@@ -48,14 +48,14 @@ const pagesAssetPaths: Plugin = {
   },
 };
 
-const cmcDataAssets: Plugin = {
-  name: "cmc-data-assets",
+const skillDataAssets: Plugin = {
+  name: "skill-data-assets",
   generateBundle(): void {
-    for (const file of cmcDataFiles) {
+    for (const file of skillDataFiles) {
       this.emitFile({
         type: "asset",
-        fileName: `cmc-data/${file}`,
-        source: readFileSync(join("src/data/cmc", file), "utf8"),
+        fileName: `skill-data/${file}`,
+        source: readFileSync(join("src/data/skills", file), "utf8"),
       });
     }
   },
@@ -75,7 +75,7 @@ export default defineConfig({
     base,
     define: { APP_UPDATED_ON: JSON.stringify(updatedOn) },
     plugins: [
-      cmcDataAssets,
+      skillDataAssets,
       ...(githubPages ? [pagesAssetPaths] : []),
       VitePWA({
         outDir: githubPages ? ".output/public" : "dist/client",
@@ -87,7 +87,7 @@ export default defineConfig({
         manifest: {
           name: "SMTS Study Companion",
           short_name: "SMTS Study",
-          description: "Offline TCCC, Prolonged Casualty Care, and Combat Medic/Corpsman curriculum study",
+          description: "Offline TCCC, Prolonged Casualty Care, and TCCC-CMC skill card study",
           start_url: base,
           scope: base,
           id: base,
@@ -102,7 +102,7 @@ export default defineConfig({
         workbox: {
           navigateFallback: null,
           additionalManifestEntries: assets.map((asset) => ({ revision: asset.revision, url: `${base}${asset.url.slice(1)}` })),
-          globPatterns: ["**/*.{js,css,json,png,ico,webmanifest}"],
+          globPatterns: ["**/*.{js,css,json,png,webp,ico,webmanifest}"],
           runtimeCaching: [
             {
               urlPattern: ({ request, url }) =>
@@ -121,7 +121,7 @@ export default defineConfig({
   },
   tanstackStart: {
     router: { basepath: base },
-    pages: githubPages ? [{ path: "/" }, { path: "/quiz" }, { path: "/checklist" }, { path: "/cmc" }, { path: "/cmc/exam" }, { path: "/cmc/1" }] : [],
+    pages: githubPages ? [{ path: "/" }, { path: "/quiz" }, { path: "/skills" }, { path: "/skills/TCCC-CMC-SC-01" }] : [],
     prerender: { enabled: githubPages, autoStaticPathsDiscovery: false },
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this

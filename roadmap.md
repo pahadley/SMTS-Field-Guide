@@ -26,3 +26,7 @@
 - [x] Add the modular 24-slot CMC curriculum with four clinical blocks and Module 1 sourced from CMC_MOD1.pdf.
 - [x] Build the CMC module hub, study guide, differential-feedback quizzes, comprehensive exam, bookmarks and on-device progress.
 - [x] Precache CMC JSON data and verify lint, tests, static Pages routes and phone-sized study flows.
+
+- [x] Remove CMC Modules and Walkthrough; navigation is Skill Cards, TCCC | PCC, Quizzes.
+- [x] Add Skill Cards (search, MARCH-PAWS filter, scroll/swipe steps, zoom) with SC-01 from the uploaded card.
+- [ ] Add the remaining 54 skill cards — waiting on their PDFs.

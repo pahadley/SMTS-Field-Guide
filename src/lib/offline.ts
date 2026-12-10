@@ -41,7 +41,7 @@ export function prepareOffline(): void {
       const seedPage = async (): Promise<void> => {
         try {
           const cache = await caches.open(`workbox-runtime-${registration.scope}`);
-          await cache.addAll([appUrl(""), appUrl("quiz"), appUrl("quiz/"), appUrl("checklist"), appUrl("checklist/")]);
+          await cache.addAll([appUrl(""), appUrl("quiz"), appUrl("quiz/"), appUrl("skills"), appUrl("skills/")]);
         } catch {
           /* The app remains usable if an offline cache is unavailable. */
         }

@@ -13,7 +13,6 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { StudyProvider } from "@/components/study-context";
-import { CmcStudyProvider } from "@/components/cmc-study-context";
 import { AppShell } from "@/components/app-shell";
 import { appUrl } from "@/lib/app-url";
 
@@ -88,12 +87,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "SMTS Study Companion" },
       {
         name: "description",
-        content: "Offline TCCC, Prolonged Casualty Care, and Combat Medic/Corpsman curriculum study.",
+        content: "Offline TCCC, Prolonged Casualty Care, and TCCC-CMC skill card study.",
       },
       { property: "og:title", content: "SMTS Study Companion" },
       {
         property: "og:description",
-        content: "Offline TCCC, Prolonged Casualty Care, and Combat Medic/Corpsman curriculum study.",
+        content: "Offline TCCC, Prolonged Casualty Care, and TCCC-CMC skill card study.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -139,11 +138,9 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <StudyProvider>
-        <CmcStudyProvider>
           <AppShell>
             <Outlet />
           </AppShell>
-        </CmcStudyProvider>
       </StudyProvider>
     </QueryClientProvider>
   );
