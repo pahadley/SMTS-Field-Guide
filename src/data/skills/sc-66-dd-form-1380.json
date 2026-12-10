@@ -1,0 +1,69 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-66",
+    "marchCategory": "E",
+    "marchLabel": "Evacuation & Documentation",
+    "title": "DD Form 1380 Casualty Card",
+    "indication": "Documenting care on the TCCC Casualty Card",
+    "equipment": [
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "A",
+        "title": "Casualty details",
+        "instruction": "Fill in casualty’s personal info and unit details along with the date (DD-MMM-YY) and the time of injury. Use a 24-hour clock indicating local (L) or Zulu (Z) time (e.g., “1300Z”). Battle Roster # is per specific unit SOP or consists of the initials of casualty’s first and last name, followed by last four numbers of casualty’s Social Security number as found on dog tags (e.g., John Doe 123-12-1234 = #JD1234). Urgent (evac <1 hr): Evac within one hour to prevent loss of life, limb, or eyesight. Priority (evac <4 hrs): Evac within 4 hours to prevent condition from worsening and becoming urgent. Routine (evac <24 hrs): For all other situations, but still accomplished within 24 hrs.",
+        "image": "/__l5e/assets-v1/5995e339-af2c-4dc5-a354-28293305624f/skill-dd1380-step-A.webp"
+      },
+      {
+        "step": "B",
+        "title": "Details of injury",
+        "instruction": "Mechanism of injury: Mark an “X” on the mechanism of injury (or cause of injury e.g., artillery, blunt, burn, fall, grenade, gunshot wound (GSW), improvised explosive device (IED), landmine, motor vehicle crash/collision (MVC), rocket-propelled grenade (RPG), other (specify)). Injury: Mark all that apply. Mark injury sites on the body picture using an “X”. For burn injuries, circle the burn percentage(s) on the figure. If multiple mechanisms of injury and multiple injuries, draw a line between the mechanism of injury and the anatomical site of the injury. If a tourniquet is applied to an arm or leg, write type of tourniquet used and the time of tourniquet application in the box that corresponds to the tourniquet location.",
+        "image": "/__l5e/assets-v1/529cee9c-0836-4c59-b1a5-257935e405dc/skill-dd1380-step-B.webp"
+      },
+      {
+        "step": "C",
+        "title": "Signs & symptoms",
+        "instruction": "Make a record of vital signs (pulse rate and location, blood pressure, respiratory rate, oxygen saturation) indicating time of reading above. Record level of consciousness (AVPU: Alert, responds to Verbal stimulus, responds to Pain stimulus, Unresponsive), and level of pain (on numeric rating scale of 0 to 10, with 0 being no pain and 10 being the worst pain) with time.",
+        "image": "/__l5e/assets-v1/fdb94a0e-cee0-49f5-b8f9-03a230839e5b/skill-dd1380-step-C.webp"
+      },
+      {
+        "step": "D",
+        "title": "Battle roster #",
+        "instruction": "Battle Roster # is per specific unit SOP or consists of the initials of casualty’s first and last name, followed by last four numbers of casualty’s Social Security number as found on dog tags (e.g., John Doe 123-12-1234 = #JD1234).",
+        "image": "/__l5e/assets-v1/4a4341f2-02ad-405e-a04c-f8dc3e48511f/skill-dd1380-step-D.webp"
+      },
+      {
+        "step": "E",
+        "title": "Treatments",
+        "instruction": "C (Circulation – Massive Hemorrhage): Mark an “X” for all Circulation hemorrhage control interventions. A (Airway): Mark an “X” for all Airway interventions and write type of device(s) used. B (Breathing): Mark an “X” for all Breathing interventions and write type of device(s) used. C (Fluid and Blood Products): Circulation resuscitation interventions. Write name, volume, route, and time of any fluids given.",
+        "image": "/__l5e/assets-v1/43d1912f-ec90-4e72-b8b3-0cffb0c85fcf/skill-dd1380-step-E.webp"
+      },
+      {
+        "step": "F",
+        "title": "Medications",
+        "instruction": "Document any medications given. Write name, dose, route, and time of any analgesics, antibiotics, or other medications given. Mark an “X” for any eye shield, limb splinting, or hypothermia treatments. Hypothermia type would be either active or passive.",
+        "image": "/__l5e/assets-v1/8de86230-3e60-43a5-a752-85fc0154641b/skill-dd1380-step-F.webp"
+      },
+      {
+        "step": "G",
+        "title": "Notes",
+        "instruction": "Use this space to record any other pertinent information and/or clarifications. If more space is needed for documentation, attach another DD Form 1380 to the original. Label the second DD Form 1380 #2. It will show the soldier’s name and unit.",
+        "image": "/__l5e/assets-v1/1fe98a46-8dd9-40bf-84be-27609078df5c/skill-dd1380-step-G.webp"
+      },
+      {
+        "step": "H",
+        "title": "Responder details",
+        "instruction": "Fill in responder’s personal details including last four numbers of their Social Security number.",
+        "warning": "FOR TRAINING USE ONLY: The medication updates shown on this training form reflect current TCCC Guideline updates and do not replace the officially published DD Form 1380.",
+        "image": "/__l5e/assets-v1/0063660c-6bc7-4c43-b863-f82427ec03d8/skill-dd1380-step-H.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-66, 30 MAY 2026",
+    "sourceImage": "/__l5e/assets-v1/b6a9625d-451b-49bd-89c8-2ef9ebdc329d/skill-dd1380-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/b6a9625d-451b-49bd-89c8-2ef9ebdc329d/skill-dd1380-page-1.jpg",
+      "/__l5e/assets-v1/5c77b39b-2195-4ba7-a2c9-a48ee9589009/skill-dd1380-page-2.jpg"
+    ]
+  }
+]

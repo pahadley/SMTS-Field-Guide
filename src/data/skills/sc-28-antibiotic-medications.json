@@ -1,0 +1,57 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-28-ABX",
+    "marchCategory": "Ab",
+    "marchLabel": "Antibiotics",
+    "title": "Antibiotic Medications",
+    "indication": "TCCC pharmacology reference – open combat wounds",
+    "equipment": [
+      "Cefadroxil",
+      "Cephalexin",
+      "Ceftriaxone",
+      "Ertapenem",
+      "Moxifloxacin"
+    ],
+    "steps": [
+      {
+        "step": "1",
+        "title": "Cefadroxil",
+        "instruction": "First-generation cephalosporin (Beta-Lactam) antibiotic. Used by Combat Medics / Corpsman (CMC). Recommended for all open combat wounds if able to take PO meds. DOSAGE(S): 1 GRAM q day. ROUTE(S): PO. CONTRAINDICATIONS: Hypersensitivity to cephalosporins or cefadroxil. POTENTIAL SIDE EFFECTS: CNS: Headache, dizziness, weakness, paresthesia, fever, chills, confusion, fatigue, hallucinations, seizures (with high doses). GI: Nausea, vomiting, diarrhea, anorexia, abdominal pain, Clostridium difficile associated diarrhea (CDAD). GU: Vaginitis, pruritus, candidiasis. HEMA: Thrombocytopenia, anemia, neutropenia, eosinophilia, hemolytic anemia. INTEG: Rash, urticaria, dermatitis, injection site reactions. SYST: Anaphylaxis, serum sickness, superinfection, Stevens-Johnson syndrome. DRUG INTERACTIONS: Probenecin, Warfarin, Metformin, Estrogen based contraceptives. ONSET / PEAK / DURATION: Variable / 1hrs - 3hrs / 24hrs. TACTICAL CONSIDERATIONS: Minimal to no impact. Preferred PO antibiotic option.",
+        "image": "/__l5e/assets-v1/364c0564-438f-40d3-b801-4f09d2108de3/skill-abx-step-1.webp"
+      },
+      {
+        "step": "2",
+        "title": "Cephalexin",
+        "instruction": "First-generation cephalosporin (Beta-Lactam) antibiotic. Used by Combat Medics / Corpsman (CMC). Recommended for all open combat wounds if able to take PO meds. DOSAGE(S): 500mg q 6 hours. ROUTE(S): PO. CONTRAINDICATIONS: Hypersensitivity to cephalosporins or cephalexin. POTENTIAL SIDE EFFECTS: CNS: Headache, dizziness, seizures. GI: Nausea, vomiting, diarrhea, anorexia, abdominal pain, CDAD; cholestasis. GU: Renal failure. HEMA: Thrombocytopenia, agranulocytosis, neutropenia, lymphocytosis, eosinophilia, pancytopenia, hemolytic anemia. INTEG: Rash, urticaria, dermatitis, injection site reaction. MS: Arthralgia. SYST: Anaphylaxis, serum sickness, Stevens-Johnson syndrome, toxic epidermal necrolysis. DRUG INTERACTIONS: Aminoglycosides, Estrogen based contraceptives, live-virus vaccines, Metformin, Multivitamins containing zinc, Probenecin, Warfarin. ONSET / PEAK / DURATION: Variable / 1.5hrs - 4hrs / 6hrs. TACTICAL CONSIDERATIONS: Minimal to no impact. Preferred PO antibiotic option.",
+        "image": "/__l5e/assets-v1/3cd4c9d7-083a-48b5-89fe-c73c4c8c6d80/skill-abx-step-2.webp"
+      },
+      {
+        "step": "3",
+        "title": "Ceftriaxone",
+        "instruction": "Third-generation cephalosporin (Beta-Lactam) antibiotic. Used by Combat Medics / Corpsman (CMC). Recommended for all open combat wounds if unable to take PO meds. DOSAGE(S): 2 GRAMS q day. ROUTE(S): IV, IO, IM. CONTRAINDICATIONS: Hypersensitivity to cephalosporins or ceftriaxone. POTENTIAL SIDE EFFECTS: CNS: Headache, dizziness, seizures. GI: Nausea, vomiting, diarrhea, anorexia, abdominal pain, CDAD; cholestasis. GU: Renal failure. HEMA: Thrombocytopenia, agranulocytosis, neutropenia, lymphocytosis, eosinophilia, pancytopenia, hemolytic anemia. INTEG: Rash, urticaria, dermatitis, injection site reaction. MS: Arthralgia (cefditoren). SYST: Anaphylaxis, serum sickness, Stevens-Johnson syndrome, toxic epidermal necrolysis. DRUG INTERACTIONS: Probenecin, Warfarin, Metformin, Estrogen-based contraceptives. ONSET / PEAK / DURATION: Variable / 1.5hrs - 4hrs / 24hrs. TACTICAL CONSIDERATIONS: Minimal to no impact. Reconstitute for IM injection with 1% lidocaine without epinephrine and give IV Ceftriaxone over 30 minutes.",
+        "image": "/__l5e/assets-v1/6e123753-5177-4bd4-a548-70ba100a5a16/skill-abx-step-3.webp"
+      },
+      {
+        "step": "4",
+        "title": "Ertapenem",
+        "instruction": "Fourth-Generation Carbapenem (Beta-Lactam) antibiotic. Used by Combat Medics / Corpsman (CMC). Recommended for all open combat wounds if unable to take PO meds. DOSAGE(S): 1 GRAM q day. ROUTE(S): IV, IO, IM. CONTRAINDICATIONS: Hypersensitivity to carbapenem, beta-lactam, Ertapenem, or local anesthetics (i.e., lidocaine). POTENTIAL SIDE EFFECTS: Injection site phlebitis or thrombosis, asthenia, fatigue, death, fever, leg pain, anxiety, altered mental status, dizziness, headache, insomnia, chest pain, hypo- or hypertension, tachycardia, edema, abdominal pain, diarrhea, acid reflux, constipation, dyspepsia, nausea, vomiting, increased LFTs, cough, dyspnea, pharyngitis, rales, rhonchi, respiratory distress, erythema, pruritus, rash. DRUG INTERACTIONS: Probenecid decreases renal excretion. ONSET / PEAK / DURATION: 30 sec-5 min/30 min-2 hr/24 hr. TACTICAL CONSIDERATIONS: For IV reconstitute with 10 ml NS; for IM 3.2 ml 1.0% lidocaine without epinephrine. Minimal to no mission impact.",
+        "image": "/__l5e/assets-v1/4f1efd32-b721-4e21-a2e5-92aca6a96dca/skill-abx-step-4.webp"
+      },
+      {
+        "step": "5",
+        "title": "Moxifloxacin",
+        "instruction": "Fourth-Generation Fluoroquinolone antibiotics. Used by All Service Members (ASM), Combat Lifesavers (CLS) and Combat Medics (CM). Recommend for all open combat wound, invasive procedures, and if able to take PO meds. DOSAGE(S): 400mg q day. ROUTE(S): PO. CONTRAINDICATIONS: Hypersensitivity to Fluoroquinolone or Moxifloxacin, hepatic insufficiency, syphilis, arrhythmias, myocardial ischemia or infarction, QTc prolongation, hypokalemia, or those receiving Class IA or Class III antiarrhythmic drugs. POTENTIAL SIDE EFFECTS: Dizziness, headache, peripheral neuropathy, nausea, diarrhea, abdominal pain, vomiting, taste perversion, abnormal LFTs, dyspepsia, tendon rupture. DRUG INTERACTIONS: Iron, zinc, antacids, aluminum, magnesium, calcium, and sucralfate decrease absorption, atenolol, cisapride, erythromycin, antipsychotics, TCAs, quinidine, procainamide, amiodarone, sotalol may prolong QTc interval, may cause false positive on opiate screening tests. ONSET / PEAK / DURATION: 1hr / 2hr / 20hrs - 24hrs. TACTICAL CONSIDERATIONS: Minimal to no mission impact. Use the Moxifloxacin from the casualty's own Combat Wound Medication Pack (CWMP).",
+        "image": "/__l5e/assets-v1/89e2af58-5371-43c0-9ed1-cdf9065cf87d/skill-abx-step-5.webp"
+      },
+      {
+        "step": "6",
+        "title": "TCCC antibiotic updates",
+        "instruction": "ORAL ANTIBIOTICS: TCCC is transitioning from routine oral Moxifloxacin use to Cefadroxil (preferred) and Cephalexin (alternative) when oral medications can be taken. PARENTAL ANTIBIOTICS: TCCC is transitioning from Ertapenem to Ceftriaxone as the preferred parental antibiotic; Ertapenem may still be encountered due to legacy supply.",
+        "warning": "This reference should not be used for the administration of these medications for any environment outside of TCCC on the battlefield or in the combat/tactical setting.",
+        "image": "/__l5e/assets-v1/7a8bd3c7-5128-41ff-a8df-7e4430475ef5/skill-abx-step-6.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28_30 MAY 2026 (Antibiotic Medications)",
+    "sourceImage": "/__l5e/assets-v1/8ff68ce2-d46e-4336-92f3-471c83a08634/skill-abx-page-1.jpg"
+  }
+]

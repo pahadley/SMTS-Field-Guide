@@ -10,6 +10,7 @@ export const marchFilters = [
   { id: "Ab", label: "Antibiotics" },
   { id: "W", label: "Wounds" },
   { id: "S", label: "Splinting" },
+  { id: "E", label: "Evacuation & Documentation" },
 ] as const;
 
 const stepSchema = z.object({

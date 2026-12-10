@@ -1,0 +1,67 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-50",
+    "marchCategory": "W",
+    "marchLabel": "Wounds",
+    "title": "Amputation Bandaging",
+    "indication": "Amputation stump and amputated body part care",
+    "equipment": [
+      "Gauze or other dressing materials",
+      "Elastic wrap or cravats",
+      "Saline-moistened sterile gauze",
+      "Plastic bag or cravat",
+      "Container with ice (if available)",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Expose",
+        "instruction": "EXPOSE the injury and assess the bleeding source.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist.",
+        "image": "/__l5e/assets-v1/de475cba-13c7-4872-808e-6ae567593591/skill-amp-step-01.webp"
+      },
+      {
+        "step": "02",
+        "title": "Apply gauze",
+        "instruction": "APPLY gauze or other dressing materials and wrap the casualty’s stump, ensuring all areas are covered.",
+        "image": "/__l5e/assets-v1/2e9ae5c8-8b35-4f6a-9667-d49ffaddaf0d/skill-amp-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Apply wrap",
+        "instruction": "APPLY elastic wrap or cravats over the gauze, extending 4 inches above the wound.",
+        "warning": "NOTE: You may need to use more than one package of gauze and elastic wraps.",
+        "image": "/__l5e/assets-v1/718b7b45-c225-4883-85ad-f25b8f1497f8/skill-amp-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Place",
+        "instruction": "PLACE and loosely wrap the amputated body part, if found, in saline-moistened sterile gauze.",
+        "image": "/__l5e/assets-v1/62be9101-1c63-4208-b158-4b60b64f2650/skill-amp-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Seal",
+        "instruction": "SEAL the amputated body part inside a plastic bag or wrap it in a cravat.",
+        "warning": "NOTE: Place in container with ice, if available.",
+        "image": "/__l5e/assets-v1/54588c62-d6ce-49fb-a63d-ffb64b2fb96c/skill-amp-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Transport",
+        "instruction": "TRANSPORT the body part with the casualty to the hospital for possible reimplantation or skin graft.",
+        "warning": "CAUTION: Do not delay transport of a patient in order to locate and care for an amputated body part. CAUTION: Avoid further injury to the amputated body part by: (a) NEVER warming an amputated body part. (b) NEVER placing an amputated body part directly in water. (c) NEVER placing an amputated body part directly on ice. (d) NEVER using dry ice to cool an amputated body part.",
+        "image": "/__l5e/assets-v1/16e1e74c-b467-46ef-8782-9acee1c8f56c/skill-amp-step-06.webp"
+      },
+      {
+        "step": "07",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/e9e04fd2-74a4-409e-832f-6b185bc6d299/skill-amp-step-07.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-50, 15 MAY 25",
+    "sourceImage": "/__l5e/assets-v1/4e6c2703-3e20-4851-af72-798deef56d50/skill-amp-page-1.jpg"
+  }
+]

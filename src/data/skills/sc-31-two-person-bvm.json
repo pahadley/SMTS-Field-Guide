@@ -1,0 +1,101 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-31",
+    "marchCategory": "R",
+    "marchLabel": "Respiration",
+    "title": "Two-Person Bag Valve Mask (BVM)",
+    "indication": "Ventilation – two rescuers",
+    "equipment": [
+      "Nasopharyngeal airway",
+      "Bag valve mask (BVM)",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Position",
+        "instruction": "POSITION yourself at the top of the casualty’s head, and your partner to the side of the casualty’s head.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist."
+      },
+      {
+        "step": "02",
+        "title": "Insert",
+        "instruction": "INSERT a nasopharyngeal airway.",
+        "image": "/__l5e/assets-v1/fec3b1c2-74a7-4c05-8655-36f114339836/skill-2r-bvm-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Assemble",
+        "instruction": "ASSEMBLE the BVM (connect the mask to port on the bag).",
+        "image": "/__l5e/assets-v1/2b72b1b3-2ffb-4268-a50f-d91870d1fd5d/skill-2r-bvm-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Place mask",
+        "instruction": "PLACE the mask over the casualty’s mouth and nose.",
+        "image": "/__l5e/assets-v1/8ceb1939-0520-41ad-bbb3-f2e6616433f1/skill-2r-bvm-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Place fingers",
+        "instruction": "PLACE your little, ring, and middle fingers along the mandible.",
+        "image": "/__l5e/assets-v1/e8119044-cc85-4b99-bac6-9d7adbd2860f/skill-2r-bvm-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Place thumb",
+        "instruction": "PLACE your thumb on the upper portion of the mask above the valve connection.",
+        "image": "/__l5e/assets-v1/f83792c3-79ca-45ff-9600-a4587304ed07/skill-2r-bvm-step-06.webp"
+      },
+      {
+        "step": "07",
+        "title": "Place index finger",
+        "instruction": "PLACE your index finger on the lower portion of the mask under the valve connection.",
+        "image": "/__l5e/assets-v1/26c98636-e4c3-47fa-a313-31c5c361ce27/skill-2r-bvm-step-07.webp"
+      },
+      {
+        "step": "08",
+        "title": "Duplicate",
+        "instruction": "With your other hand, DUPLICATE the above steps on the other side (mirror image).",
+        "image": "/__l5e/assets-v1/7d3c518f-7b3e-4a49-985e-73c1b257bd63/skill-2r-bvm-step-08.webp"
+      },
+      {
+        "step": "09",
+        "title": "Hold",
+        "instruction": "HOLD the mask in place with both hands to achieve a leakproof seal.",
+        "image": "/__l5e/assets-v1/7f0d741b-e585-487c-bffb-d28b1ad97278/skill-2r-bvm-step-09.webp"
+      },
+      {
+        "step": "10",
+        "title": "Squeeze",
+        "instruction": "Second rescuer slowly SQUEEZES BVM with two hands for 1–2 secs until the chest rises.",
+        "image": "/__l5e/assets-v1/30df11a2-895c-4454-80cc-514d814b613e/skill-2r-bvm-step-10.webp"
+      },
+      {
+        "step": "11",
+        "title": "Observe",
+        "instruction": "OBSERVE for rise and fall of the patient’s chest. (a) If the chest does not rise, reposition the mask to ensure a good seal. Tilt the head and lift the chin to open the airway. (b) If the chest rises and falls, continue with step 12."
+      },
+      {
+        "step": "12",
+        "title": "Squeeze",
+        "instruction": "SQUEEZE once every 5–6 secs (10–12 breaths/min).",
+        "image": "/__l5e/assets-v1/ac5252d4-435f-46e5-82b4-2d9169a63849/skill-2r-bvm-step-12.webp"
+      },
+      {
+        "step": "13",
+        "title": "Continue",
+        "instruction": "CONTINUE ventilations, observe for spontaneous respirations, and periodically check the pulse.",
+        "image": "/__l5e/assets-v1/b432ac0d-3910-46fe-8475-0a3a8fa3c8b1/skill-2r-bvm-step-13.webp"
+      },
+      {
+        "step": "14",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/266f1ff3-592b-4d2b-9ea3-7ef7d186ebe1/skill-2r-bvm-step-14.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-31, 30 APR 25",
+    "sourceImage": "/__l5e/assets-v1/0ab61870-c87a-48dd-adea-4407c5c65c0f/skill-2r-bvm-page-1.jpg"
+  }
+]

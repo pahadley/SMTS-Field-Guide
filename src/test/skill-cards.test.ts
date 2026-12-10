@@ -8,12 +8,12 @@ describe("Skill cards", () => {
     expect(card?.steps.find((step) => step.step === "08")?.warning).toContain("Tactical Field Care");
   });
   it("loads the junctional and tourniquet cards with their branch steps", () => {
-    expect(skillCards.map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-01", "TCCC-CMC-SC-04", "TCCC-CMC-SC-11", "TCCC-CMC-SC-12", "TCCC-CMC-SC-13", "TCCC-CMC-SC-14", "TCCC-CMC-SC-28"]);
+    expect(skillCards.map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-01", "TCCC-CMC-SC-04", "TCCC-CMC-SC-11", "TCCC-CMC-SC-12", "TCCC-CMC-SC-13", "TCCC-CMC-SC-14", "TCCC-CMC-SC-28", "TCCC-CMC-SC-28-ABX", "TCCC-CMC-SC-30", "TCCC-CMC-SC-31", "TCCC-CMC-SC-50", "TCCC-CMC-SC-60", "TCCC-CMC-SC-66"]);
     expect(getSkillCard("TCCC-CMC-SC-12")?.steps.map((step) => step.step)).toContain("09b");
     expect(getSkillCard("TCCC-CMC-SC-13")?.sourcePages).toHaveLength(2);
   });
   it("filters by MARCH category and search text", () => {
-    expect(filterSkillCards("M", "")).toHaveLength(skillCards.length - 1);
+    expect(filterSkillCards("M", "")).toHaveLength(6);
     expect(filterSkillCards("A", "").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-28"]);
     expect(filterSkillCards("all", "windlass clip").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-01", "TCCC-CMC-SC-04"]);
   });

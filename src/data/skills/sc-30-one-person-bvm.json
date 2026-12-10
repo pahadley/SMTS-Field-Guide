@@ -1,0 +1,75 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-30",
+    "marchCategory": "R",
+    "marchLabel": "Respiration",
+    "title": "One-Person Bag Valve Mask (BVM)",
+    "indication": "Ventilation – one rescuer",
+    "equipment": [
+      "Nasopharyngeal airway",
+      "Bag valve mask (BVM)",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Position",
+        "instruction": "POSITION yourself at the top of the patient’s head.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist.",
+        "image": "/__l5e/assets-v1/565a1390-0cfc-4158-aa12-891c7d6d400d/skill-1r-bvm-step-01.webp"
+      },
+      {
+        "step": "02",
+        "title": "Insert",
+        "instruction": "INSERT a nasopharyngeal airway.",
+        "image": "/__l5e/assets-v1/c72e9e94-7d58-41d9-bbfd-510466c5f685/skill-1r-bvm-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Assemble",
+        "instruction": "ASSEMBLE the BVM (connect the mask to port on the bag).",
+        "image": "/__l5e/assets-v1/d4b96839-ff2d-4ee0-98c9-9baa52d593c6/skill-1r-bvm-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Perform EC",
+        "instruction": "PERFORM an “EC” technique to hold the mask in place over the patient’s mouth by using this procedure: FORMING the “C” by placing your thumb over the part of the mask covering the bridge of the nose and your index finger over the part covering the cleft of the chin. SEALING mask firmly on the face by pushing down with thumb and index finger, while pulling up on the mandible, FORM the “E”, opening the airway by performing head-tilt/chin-lift maneuver.",
+        "warning": "NOTE: The EC hand position technique is performed using one hand.",
+        "image": "/__l5e/assets-v1/5f58f088-274f-4ebb-9e3f-bc593ca06fc7/skill-1r-bvm-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Maintain",
+        "instruction": "MAINTAIN a leakproof mask seal with one hand using firm pressure to hold the mask in position and seal over the patient’s mouth.",
+        "image": "/__l5e/assets-v1/cbff0c12-7182-4caf-aefb-67d6652abe9c/skill-1r-bvm-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Squeeze",
+        "instruction": "SQUEEZE the bag with your other hand for 1–2 seconds while observing the chest rise to make certain lungs are inflating effectively.",
+        "warning": "NOTE: Alternatively, the bag may be compressed against your leg or forearm to deliver a greater tidal volume to the patient or help with hand fatigue.",
+        "image": "/__l5e/assets-v1/bcd970b9-98cf-4f8a-ab67-6ca0f25ab822/skill-1r-bvm-step-06.webp"
+      },
+      {
+        "step": "07",
+        "title": "Continue squeezing",
+        "instruction": "CONTINUE SQUEEZING the bag once every 5–6 seconds (10–12 breaths/minute).",
+        "image": "/__l5e/assets-v1/de1fcf1f-acb6-4ebe-b402-abac9b99a974/skill-1r-bvm-step-07.webp"
+      },
+      {
+        "step": "08",
+        "title": "Continue",
+        "instruction": "CONTINUE ventilation, observe for spontaneous respirations, and periodically check the pulse.",
+        "image": "/__l5e/assets-v1/a1ebe41a-65b0-4ec9-ab1e-420689f1f3e7/skill-1r-bvm-step-08.webp"
+      },
+      {
+        "step": "09",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on the DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/8886146b-b566-474b-a84e-2628e74fdf79/skill-1r-bvm-step-09.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-30, 30 APR 25",
+    "sourceImage": "/__l5e/assets-v1/578aa608-2c35-465f-b761-461da5b04cf5/skill-1r-bvm-page-1.jpg"
+  }
+]
