@@ -32,6 +32,20 @@ describe("Source-derived scenario bank", () => {
       expect(question.explanation).toContain("next step");
     }
   });
+  it("explains every distractor with its appeal and its flaw in two to three sentences", () => {
+    for (const question of scenarioQuestions) {
+      question.options.forEach((option, index) => {
+        const sentences = option.rationale.split(/[.!?](?:\s|$)/u).filter((part) => part.trim().length > 0).length;
+        expect(sentences).toBeGreaterThanOrEqual(2);
+        expect(sentences).toBeLessThanOrEqual(3);
+        if (index !== question.answer) {
+          expect(option.appeal?.length ?? 0).toBeGreaterThan(20);
+          expect(option.flaw?.length ?? 0).toBeGreaterThan(20);
+          expect(option.rationale).not.toContain("context differs");
+        }
+      });
+    }
+  });
   it("grounds every intervention rationale in the actual source catalog", () => {
     for (const question of scenarioQuestions) {
       for (const option of question.options) {

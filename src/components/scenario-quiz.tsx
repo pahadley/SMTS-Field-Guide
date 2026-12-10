@@ -23,7 +23,7 @@ function Distractor({ option, letter }: { readonly option: ScenarioOption; reado
     <summary className="cursor-pointer text-sm font-semibold leading-relaxed">{letter}. {option.text}</summary>
     <dl className="mt-3 space-y-3 text-sm leading-relaxed">
       <div><dt className="font-semibold">What it is</dt><dd className="mt-1 text-muted-foreground">{option.what}</dd></div>
-      <div><dt className="font-semibold">When to use it</dt><dd className="mt-1 text-muted-foreground">{option.when}</dd></div>
+      <div><dt className="font-semibold">Why it is incorrect here</dt><dd className="mt-1 text-muted-foreground">{option.rationale}</dd></div>
     </dl>
     <Citation citation={option.citation} />
   </details>;

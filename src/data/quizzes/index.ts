@@ -12,6 +12,9 @@ const optionSchema = z.object({
   text: z.string().min(1),
   what: z.string().min(1),
   when: z.string().min(1),
+  appeal: z.string().min(1).optional(),
+  flaw: z.string().min(1).optional(),
+  rationale: z.string().min(1),
   citation: citationSchema,
 });
 const questionSchema = z.object({
