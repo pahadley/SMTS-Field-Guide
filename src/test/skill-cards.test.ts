@@ -33,7 +33,7 @@ describe("Skill cards", () => {
   });
   it("filters by MARCH category and search text", () => {
     expect(filterSkillCards("M", "")).toHaveLength(10);
-    expect(filterSkillCards("A", "").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-27-HT", "TCCC-CMC-SC-28", "TCCC-CMC-SC-29", "TCCC-CMC-SC-61", "TCCC-CMC-SC-66-CRIC", "TCCC-CMC-SC-67"]);
+    expect(filterSkillCards("A", "").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-27-HT", "TCCC-CMC-SC-28", "TCCC-CMC-SC-29", "TCCC-CMC-SC-31-REC", "TCCC-CMC-SC-61", "TCCC-CMC-SC-66-CRIC", "TCCC-CMC-SC-67"]);
     expect(filterSkillCards("all", "windlass clip").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-01", "TCCC-CMC-SC-04"]);
   });
 });
