@@ -1,6 +1,6 @@
 import type { ReactElement } from "react";
 import { Shield } from "lucide-react";
-import type { PhaseIcon } from "@/components/phase-icons";
+import type { LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function PhaseTabs({
@@ -12,7 +12,7 @@ export function PhaseTabs({
   readonly phases: ReadonlyArray<{ id: string; label: string; short: string }>;
   readonly value: string;
   readonly onChange: (phase: string) => void;
-  readonly icons: ReadonlyArray<PhaseIcon>;
+  readonly icons: ReadonlyArray<LucideIcon>;
 }): ReactElement {
   return (
     <div className="phase-bar" aria-label="Section group">

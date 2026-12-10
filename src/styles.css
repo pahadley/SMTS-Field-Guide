@@ -69,7 +69,6 @@
   --color-cyan: var(--cyan);
   --color-olive: var(--olive);
   --color-rose: var(--rose);
-  --color-red-cross: var(--red-cross);
   --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 8px;
@@ -89,7 +88,6 @@
   --cyan: oklch(0.746 0.102 193);
   --olive: oklch(0.748 0.097 118);
   --rose: oklch(0.72 0.14 24);
-  --red-cross: oklch(0.56 0.235 25);
   --shadow-dialog: 0 24px 80px oklch(0 0 0 / 0.6);
 }
 @layer base {
@@ -175,9 +173,6 @@
 .phase-bar .phase-button[data-active="true"] {
   color: var(--primary);
   background: color-mix(in oklab, var(--primary) 10%, var(--card));
-}
-.phase-icon-red-cross {
-  color: var(--red-cross);
 }
 .search-sticky {
   position: sticky;
