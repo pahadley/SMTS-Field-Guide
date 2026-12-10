@@ -1,0 +1,62 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-26-PAIN",
+    "marchCategory": "P",
+    "marchLabel": "Pain",
+    "title": "Analgesic Medications",
+    "indication": "TCCC pharmacology reference – pain management",
+    "equipment": [
+      "Acetaminophen",
+      "Meloxicam",
+      "Suzetrigine",
+      "Ketamine",
+      "Esketamine",
+      "Ondansetron"
+    ],
+    "sourceImage": "/__l5e/assets-v1/7f33fca4-2f64-4f55-9027-bfb1a56e4817/skill-analgesic-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/7f33fca4-2f64-4f55-9027-bfb1a56e4817/skill-analgesic-page-1.jpg",
+      "/__l5e/assets-v1/549282b7-3a00-4bcb-90e1-1dcbc63af939/skill-analgesic-page-2.jpg"
+    ],
+    "steps": [
+      {
+        "step": "1",
+        "title": "Acetaminophen",
+        "instruction": "Non-narcotic analgesic and antipyretic. Used by Combat Lifesaver (CLS), Combat Medic/Corpsman (CMC) and Combat Paramedics/Providers (CPP). For pain management with a casualty who can stay in the fight/mission capable. DOSAGE(S): 1000 - 1300 mg PO q 8 hours. ROUTE(S): PO. CONTRAINDICATIONS: Acetaminophen hypersensitivity, use caution with known sever liver disease. POTENTIAL SIDE EFFECTS: Rash, nausea, vomiting, dizziness, lethargy, diaphoresis, chills or abdominal pain with acute poisoning, elevated LFTs, hypoglycemia and hepatorenal failure with hepatic toxicity. DRUG INTERACTIONS: Cholestyramine may decrease absorption, barbiturates, carbamazepine, phenytoin, rifampin, and excessive alcohol use may increase potential for hepatotoxicity. ONSET / PEAK / DURATION: 20-45 mins / 1-2 hrs / 3-4 hrs. TACTICAL CONSIDERATIONS: Minimal to no mission impact; DO NOT give to K-9 casualties.",
+        "image": "/__l5e/assets-v1/ffae66cc-c248-43c0-a0db-73076ff9c5d2/skill-analgesic-step-01.webp",
+        "warning": "This TCCC pharmacology reference provides drug administration information based solely on TCCC Guidelines. This reference should not be used for the administration of these medications for any environment outside of tactical combat casualty care on the battlefield or in the combat/tactical setting."
+      },
+      {
+        "step": "2",
+        "title": "Meloxicam",
+        "instruction": "COX-2 inhibitor non-steroidal anti-inflammatory agent (NSAIA) for analgesia and fever reduction. Used by Combat Lifesaver (CLS), Combat Medic/Corpsman (CMC) and Combat Paramedics/Providers (CPP). For pain management with a casualty who can stay in the fight/mission capable. DOSAGE(S): 15 mg PO q 24 hours. ROUTE(S): PO. CONTRAINDICATIONS: NSAIA or salicylate hypersensitivity, asthma, severe renal or hepatic disease, potential benefits may warrant use of the drug in pregnant women despite potential risks if the alternative is worse. POTENTIAL SIDE EFFECTS: Edema, flu-like syndrome, abdominal pain, diarrhea, dyspepsia, nausea, ulceration, GI bleed, anemia, headache or insomnia. DRUG INTERACTIONS: Decreased effect of ACE inhibitors and diuretics, increased lithium levels and toxicity, increased GI bleed risk with aspirin and warfarin. ONSET / PEAK / DURATION: 30-60 mins / 5-6 hrs / 20-24 hrs. TACTICAL CONSIDERATIONS: Minimal to no mission impact; DO NOT give to K-9 casualties.",
+        "image": "/__l5e/assets-v1/fa8882aa-8db0-4a4a-a838-b3e540328b26/skill-analgesic-step-02.webp"
+      },
+      {
+        "step": "3",
+        "title": "Suzetrigine",
+        "instruction": "Selective NaV1.8 sodium channel blocker, non-opioid analgesic. Used by Combat Lifesavers (CLS), Combat Medic/Corpsman (CMC) and Combat Paramedics/Providers (CPP). For pain management with a casualty who can stay in the fight/mission capable. PAIN MANAGEMENT DOSAGE(S): 100 mg PO once (2 x 50mg tablets) repeat 50mg q 12 hours. ROUTE(S): PO. CONTRAINDICATIONS: Hypersensitivity to Suzetrigine. Do not use with known medications that strongly slow Suzetrigine breakdown. Avoid use in casualties with severe liver or kidney disease. POTENTIAL SIDE EFFECTS: Itching, muscle spasms, rash, nausea, sleepiness, abnormal heart rhythm, or increased muscle enzyme levels. DRUG INTERACTIONS: Strong CYP3A inhibitors are contraindicated; moderate CYP3A inhibitors may require dose adjustment; strong or moderate CYP3A inducers may reduce effectiveness; avoid grapefruit; Suzetrigine may reduce the effectiveness of some medications, including certain hormonal contraceptives. ONSET / PEAK / DURATION: 2 to 4 hrs / ~3 hrs / ≥ 24 hrs. TACTICAL CONSIDERATIONS: Minimal to no mission impact; casualty must be able to swallow and protect airway; do not administer PO medication to an unconscious casualty, casualty unable to swallow, casualty with active vomiting, or casualty requiring immediate airway intervention; tablets should be swallowed whole and should not be chewed or crushed; starting dose should be taken on an empty stomach when tactically feasible to avoid delayed onset; clear liquids may be given; avoid grapefruit; review for known drug interactions if medication history is available; monitor pain response and adverse reactions; document dose, route, time, and casualty response. DO NOT give to K-9 casualties.",
+        "image": "/__l5e/assets-v1/05a43aa2-7367-488a-8de7-8e73c80caea0/skill-analgesic-step-03.webp"
+      },
+      {
+        "step": "4",
+        "title": "Ketamine",
+        "instruction": "Nonbarbiturate anesthetic. Used by Combat Medic/Corpsman (CMC) and Combat Paramedics/Providers (CPP). For pain management with a casualty who cannot stay in the fight / non-mission capable. PAIN MANAGEMENT DOSAGE(S): 100 mg (1 mg/kg) IM, repeat q 30 min PRN; 50 mg (0.5 mg/kg) IN, repeat q 30 min PRN; 25 mg (0.2 - 0.3 mg/kg) IV or IO delivered over 1 min, repeat q 30 min PRN. ROUTE(S): IN, IM, IO, & IV. CONTRAINDICATIONS: Hypersensitivity to ketamine, prior known allergy. POTENTIAL SIDE EFFECTS: Nausea, headache, dizziness, increased oral secretions, mild increase in blood pressure or heart rate. DRUG INTERACTIONS: Effects of ketamine are increased when combined with other analgesics or muscle relaxants. ONSET / PEAK / DURATION: 30 sec-4 mins (IV<IO<IN<IM) / 1-10 mins / 5-25 mins. TACTICAL CONSIDERATIONS: Casualty weapons, communications and sensitive equipment should be secured; IV ketamine should be administered slowly over 1 minute; alterations in mental status can adversely affect assessment for shock and/or traumatic brain injury – use AVPU method to establish baseline prior to medication administration; eye injury does not preclude the use of ketamine; medication end points include control of pain or development of nystagmus; increased secretions (be prepared to suction) monitor airway, breathing, and circulation closely – be prepared to support respirations, if indicated.",
+        "image": "/__l5e/assets-v1/be4602cd-c5db-4abd-9bfa-19c74a38aafd/skill-analgesic-step-04.webp"
+      },
+      {
+        "step": "5",
+        "title": "Esketamine",
+        "instruction": "NMDA receptor antagonist. Used by Combat Medic/Corpsman (CMC) and Combat Paramedics/Providers (CPP). For pain management with a casualty who cannot stay in the fight / non-mission capable. PAIN MANAGEMENT DOSAGE(S): 14 mg IN repeat q 30 minutes PRN or 28 mg IN repeat q 30 minutes PRN. ROUTE(S): IN. CONTRAINDICATIONS: Aneurysmal vascular disease, including thoracic or abdominal aorta, intracranial, or peripheral arterial vessels; arteriovenous malformation; history of intracerebral hemorrhage; hypersensitivity to esketamine, ketamine; use with caution when at risk of an increase in blood pressure or intracranial pressure. POTENTIAL SIDE EFFECTS: Sedation, dissociation, dizziness, vertigo, nausea, vomiting, increased blood pressure, anxiety, lethargy, headache, hypoesthesia, feeling drunk, impaired cognition, nasal discomfort, throat irritation, respiratory depression, or rare respiratory arrest. DRUG INTERACTIONS: CNS depressants, including benzodiazepines, opioids, and alcohol, may increase sedation; psychostimulants, including amphetamines, methylphenidate, modafinil, and armodafinil, may increase blood pressure; MAOIs may increase blood pressure. ONSET / PEAK / DURATION: 20-40 mins / 2-4 hrs / 7-12 hrs. TACTICAL CONSIDERATIONS: Follow unit SOP for weapon and comm safety. Use AVPU method to establish baseline prior to medication administration; administer by intranasal route only; intranasal delivery may be less reliable with facial trauma, nasal obstruction, heavy nasal bleeding, or contamination; monitor airway, breathing, circulation, mental status, and blood pressure closely, use pulse oximetry if available; sedation, dissociation, dizziness, increased blood pressure, and respiratory depression may occur; be prepared to support respirations, if indicated.",
+        "image": "/__l5e/assets-v1/9dc79bbf-4166-4b6e-b70f-091550dc31f1/skill-analgesic-step-05.webp"
+      },
+      {
+        "step": "6",
+        "title": "Ondansetron",
+        "instruction": "Antiemetic (5-HT3 antagonist). Used by Combat Medic/Corpsman (CMC) and Combat Paramedics/Providers (CPP). Prevention and management of nausea and vomiting associated with pain management medications. DOSAGE(S): 4 mg q 8 hrs, repeat after 15 min for persistent symptoms, no more than 8 mg/8 hr time block. ROUTE(S): IV, IO, Translingual, IM. CONTRAINDICATIONS: Hypersensitivity to ondansetron, use cautiously in patients with hepatic failure, considered relatively safe in pregnancy, if clinically indicated. POTENTIAL SIDE EFFECTS: Dizziness, lightheadedness, headache, sedation, diarrhea, constipation, dry mouth. DRUG INTERACTIONS: Rifampin may decrease ondansetron levels. ONSET / PEAK / DURATION: 20 sec - 4 mins (IV<IO<translingual<IM) / 10 - 40 min / 4 hrs. TACTICAL CONSIDERATIONS: Do not use PO (pill form) – use translingual with the oral dissolving tablet (oral ondansetron is NOT an acceptable alternative to the ODT formulation); do not handle ODT preparation with wet hands; IV and IO should be given by slow push.",
+        "image": "/__l5e/assets-v1/2ac875a9-a06c-411b-825d-755de11ccd40/skill-analgesic-step-06.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-26, 30 MAY 2026"
+  }
+]
