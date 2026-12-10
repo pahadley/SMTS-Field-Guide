@@ -56,7 +56,7 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
       <main className="shell-width">
         {skillsArea ? null : (
           <div className="mt-5 grid grid-cols-[auto_minmax(0,1fr)] items-center gap-3 sm:flex">
-            <span className="eyebrow">Guideline</span>
+            <span className="eyebrow">Reference</span>
             <div className="phase-bar" role="group" aria-label="Guideline source">
               {sourceIds.map((id) => (
                 <button

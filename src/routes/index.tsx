@@ -25,13 +25,13 @@ import { sectionExpanded } from "@/lib/search-highlight";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Quick Reference | SMTS Study Companion" },
+      { title: "Guidelines | SMTS Study Companion" },
       {
         name: "description",
         content:
           "Search the TCCC and Prolonged Casualty Care guidelines, with original-source reference pages.",
       },
-      { property: "og:title", content: "Quick Reference | SMTS Study Companion" },
+      { property: "og:title", content: "Guidelines | SMTS Study Companion" },
       {
         property: "og:description",
         content: "Tactical Combat Casualty Care guidelines, organized by phase of care.",
@@ -93,9 +93,9 @@ function Index() {
         <div className="flex items-center gap-4">
           <div className="title-rule" />
           <div>
-            <div className="eyebrow mb-2">The essentials. Within reach.</div>
+            <div className="eyebrow mb-2">From the Line. For the Line.</div>
             <h1 className="display-title">
-              Quick Reference<span className="text-primary">.</span>
+              Guidelines<span className="text-primary">.</span>
             </h1>
             <p className="mt-3 text-sm text-muted-foreground">{source.id === "tccc" ? "Tactical Combat Casualty Care" : "Prolonged Casualty Care"}</p>
           </div>
@@ -293,7 +293,7 @@ function Index() {
           <div className="sidebar-block border-b-0">
             <ShieldCheck className="mb-3 size-5 text-olive" />
             <p className="text-xs leading-relaxed text-muted-foreground">
-              For learning. For preparation.
+              The Essentials. Within Reach.
               <br />
               Always guided by clinical judgment.
             </p>
