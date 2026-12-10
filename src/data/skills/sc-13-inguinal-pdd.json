@@ -22,36 +22,42 @@
         "step": "02",
         "title": "Apply direct pressure",
         "instruction": "APPLY DIRECT PRESSURE to the source of most active bleeding; if not visible, PLACE a fist squarely in the inguinal gutter on the injured side.",
-        "warning": "NOTE: The inguinal gutter is the crevice between the top of the thigh and the lower abdomen where heavy blood flow structures are located. Location is halfway between the pubic bone and the anterior iliac spine."
+        "warning": "NOTE: The inguinal gutter is the crevice between the top of the thigh and the lower abdomen where heavy blood flow structures are located. Location is halfway between the pubic bone and the anterior iliac spine.",
+        "image": "/__l5e/assets-v1/6ddd5ad7-e775-4c2e-9112-41c9ef71846e/skill-jxn-ing-step-02.webp"
       },
       {
         "step": "03",
         "title": "Remove",
         "instruction": "Using the casualty’s JFAK, REMOVE the hemostatic dressing from its sterile package.",
-        "warning": "NOTE: If hemostatic dressing is not available, use gauze or clean, dry cloth."
+        "warning": "NOTE: If hemostatic dressing is not available, use gauze or clean, dry cloth.",
+        "image": "/__l5e/assets-v1/cefd4326-4786-4106-8acf-59e66083f6b1/skill-jxn-ing-step-03.webp"
       },
       {
         "step": "04",
         "title": "Pack",
         "instruction": "Remove fist, if used for initial bleeding control, and immediately APPLY DIRECT PRESSURE and TIGHTLY PACK the wound with hemostatic dressing until the wound cavity is filled (finishing the packing within 90 seconds).",
-        "warning": "NOTE: More than one dressing/gauze may be required to stop blood flow. CAUTION: If a penetrating object is lodged in the casualty’s body, bandage it in place. DO NOT remove the object."
+        "warning": "NOTE: More than one dressing/gauze may be required to stop blood flow. CAUTION: If a penetrating object is lodged in the casualty’s body, bandage it in place. DO NOT remove the object.",
+        "image": "/__l5e/assets-v1/aa0f84e8-fce5-4dcf-9aff-5819931ecead/skill-jxn-ing-step-04.webp"
       },
       {
         "step": "05",
         "title": "Ensure",
         "instruction": "ENSURE hemostatic dressing or gauze fills the entire wound cavity and extends 1–2” above the skin.",
-        "warning": "NOTE: If the hemostatic dressing or gauze does not extend 1–2 inches above the skin, place additional hemostatic dressing or gauze."
+        "warning": "NOTE: If the hemostatic dressing or gauze does not extend 1–2 inches above the skin, place additional hemostatic dressing or gauze.",
+        "image": "/__l5e/assets-v1/b1c0101e-c383-47b0-b02c-9608713146b1/skill-jxn-ing-step-05.webp"
       },
       {
         "step": "06",
         "title": "Hold",
-        "instruction": "HOLD pressure for minimum of 3 minutes."
+        "instruction": "HOLD pressure for minimum of 3 minutes.",
+        "image": "/__l5e/assets-v1/97382242-e289-4508-b5ed-4280737abdc8/skill-jxn-ing-step-06.webp"
       },
       {
         "step": "07",
         "title": "Reassess",
         "instruction": "REASSESS to ensure bleeding has been controlled while maintaining pressure.",
-        "warning": "STEP 7 NOTE: Ensure blood is not seeping through or around the hemostatic dressing. If bleeding has stopped, leave the hemostatic dressing in place while still maintaining pressure."
+        "warning": "STEP 7 NOTE: Ensure blood is not seeping through or around the hemostatic dressing. If bleeding has stopped, leave the hemostatic dressing in place while still maintaining pressure.",
+        "image": "/__l5e/assets-v1/c827ab72-ab47-47c6-98a3-88b1a79931a9/skill-jxn-ing-step-07.webp"
       },
       {
         "step": "08a",
@@ -66,38 +72,45 @@
       {
         "step": "09",
         "title": "Select PDD",
-        "instruction": "SELECT a cylindrical or spherical PDD and position into the inguinal gutter while continuously maintaining pressure to the hemostatic dressing. (PDD examples: shoe/boot, full water bottle, canteen.)"
+        "instruction": "SELECT a cylindrical or spherical PDD and position into the inguinal gutter while continuously maintaining pressure to the hemostatic dressing. (PDD examples: shoe/boot, full water bottle, canteen.)",
+        "image": "/__l5e/assets-v1/71ec3073-4c46-4d5c-85ee-4c1eea3f3fb5/skill-jxn-ing-step-09.webp"
       },
       {
         "step": "10",
         "title": "Select tourniquet",
-        "instruction": "SELECT a tourniquet that can wrap around the casualty’s waist/hip area or connect two tourniquets."
+        "instruction": "SELECT a tourniquet that can wrap around the casualty’s waist/hip area or connect two tourniquets.",
+        "image": "/__l5e/assets-v1/d5fa489c-c5b3-4a0f-83e6-516c1944da35/skill-jxn-ing-step-10.webp"
       },
       {
         "step": "11",
         "title": "Place",
-        "instruction": "PLACE the windlass or ratchet tourniquet directly over the middle of the PDD; ensure that the routing buckle is located toward the medial aspect of the body."
+        "instruction": "PLACE the windlass or ratchet tourniquet directly over the middle of the PDD; ensure that the routing buckle is located toward the medial aspect of the body.",
+        "image": "/__l5e/assets-v1/c9fcda3a-eae1-4dc3-8c8e-2add9f7cbcbd/skill-jxn-ing-step-11.webp"
       },
       {
         "step": "12",
         "title": "Remove slack",
-        "instruction": "REMOVE all slack from the self-adhering band or strap using a pushing motion across the casualty’s body before tightening the tourniquet."
+        "instruction": "REMOVE all slack from the self-adhering band or strap using a pushing motion across the casualty’s body before tightening the tourniquet.",
+        "image": "/__l5e/assets-v1/0a424dc1-3511-49f6-8c42-815964a8714b/skill-jxn-ing-step-12.webp"
       },
       {
         "step": "13",
         "title": "Tighten",
         "instruction": "TIGHTEN the tourniquet until bleeding has stopped and the distal pulse has been checked and is absent.",
-        "warning": "STEP 13 NOTE: If bleeding is not controlled and a distal pulse below the tourniquet is present, remove any remaining slack in the strapping (if possible) and twist or ratchet the tourniquet device until bleeding is controlled and the distal pulse is absent."
+        "warning": "STEP 13 NOTE: If bleeding is not controlled and a distal pulse below the tourniquet is present, remove any remaining slack in the strapping (if possible) and twist or ratchet the tourniquet device until bleeding is controlled and the distal pulse is absent.",
+        "image": "/__l5e/assets-v1/b9bfb986-a26b-490a-a883-3a2e3d11760f/skill-jxn-ing-step-13.webp"
       },
       {
         "step": "14",
         "title": "Inspect",
-        "instruction": "Visually INSPECT placement of equipment, ensuring the PDD is in place and the windlass/ratchet is properly positioned over the device."
+        "instruction": "Visually INSPECT placement of equipment, ensuring the PDD is in place and the windlass/ratchet is properly positioned over the device.",
+        "image": "/__l5e/assets-v1/47eba6c8-fb23-466a-8069-c01382f7ffd2/skill-jxn-ing-step-14.webp"
       },
       {
         "step": "15",
         "title": "Document",
-        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty."
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/6eea5f42-66b3-49a8-8a7a-f8ff9b2db31c/skill-jxn-ing-step-15.webp"
       }
     ],
     "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-13, 15 MAY 2025",

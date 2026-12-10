@@ -22,36 +22,42 @@
       {
         "step": "02",
         "title": "Apply direct pressure",
-        "instruction": "APPLY DIRECT PRESSURE to bleeding source."
+        "instruction": "APPLY DIRECT PRESSURE to bleeding source.",
+        "image": "/__l5e/assets-v1/12cfaa86-9a51-49ae-b1a8-5495ba53e424/skill-jxn-neck-step-02.webp"
       },
       {
         "step": "03",
         "title": "Remove",
         "instruction": "REMOVE hemostatic dressing from casualty’s JFAK.",
-        "warning": "NOTE: If hemostatic dressing is not available, use gauze or clean, dry cloth material."
+        "warning": "NOTE: If hemostatic dressing is not available, use gauze or clean, dry cloth material.",
+        "image": "/__l5e/assets-v1/fd54e31d-fcc9-49b2-acf4-149003531e69/skill-jxn-neck-step-03.webp"
       },
       {
         "step": "04",
         "title": "Pack",
         "instruction": "PACK wound tightly with hemostatic dressing until the wound cavity is filled. Continue to apply pressure. Finish packing within 90 sec.",
-        "warning": "NOTE: More than one dressing/gauze may be required to stop blood flow. CAUTION: If a penetrating object is lodged in the casualty’s body, bandage it in place. DO NOT remove the object."
+        "warning": "NOTE: More than one dressing/gauze may be required to stop blood flow. CAUTION: If a penetrating object is lodged in the casualty’s body, bandage it in place. DO NOT remove the object.",
+        "image": "/__l5e/assets-v1/678d349b-3fdb-46cf-8150-b86368476ae9/skill-jxn-neck-step-04.webp"
       },
       {
         "step": "05",
         "title": "Ensure",
         "instruction": "ENSURE hemostatic dressing or gauze extends 1-2” above the skin.",
-        "warning": "NOTE: If the hemostatic dressing or gauze does not extend 1–2” above the skin, place additional hemostatic dressing or gauze."
+        "warning": "NOTE: If the hemostatic dressing or gauze does not extend 1–2” above the skin, place additional hemostatic dressing or gauze.",
+        "image": "/__l5e/assets-v1/46d52887-ad7b-4f97-869e-20bcadfd42ea/skill-jxn-neck-step-05.webp"
       },
       {
         "step": "06",
         "title": "Hold",
-        "instruction": "After packing, continue to apply firm, manual pressure until the bleeding stops. HOLD pressure for a minimum of 3 min."
+        "instruction": "After packing, continue to apply firm, manual pressure until the bleeding stops. HOLD pressure for a minimum of 3 min.",
+        "image": "/__l5e/assets-v1/d030ae6f-13ef-4f09-904f-211faf787983/skill-jxn-neck-step-06.webp"
       },
       {
         "step": "07",
         "title": "Reassess",
         "instruction": "REASSESS to ensure bleeding has been controlled while maintaining pressure.",
-        "warning": "NOTE: Ensure blood is not seeping through or around the hemostatic dressing. If bleeding has stopped, leave the hemostatic dressing in place while still maintaining pressure."
+        "warning": "NOTE: Ensure blood is not seeping through or around the hemostatic dressing. If bleeding has stopped, leave the hemostatic dressing in place while still maintaining pressure.",
+        "image": "/__l5e/assets-v1/3662f395-4622-41f5-a8fe-813550d07e3d/skill-jxn-neck-step-07.webp"
       },
       {
         "step": "08a",
@@ -66,43 +72,51 @@
       {
         "step": "09",
         "title": "Place",
-        "instruction": "PLACE a 6” elastic bandage over the hemostatic dressing, leaving enough tail to tie it into a knot."
+        "instruction": "PLACE a 6” elastic bandage over the hemostatic dressing, leaving enough tail to tie it into a knot.",
+        "image": "/__l5e/assets-v1/c015f100-c8e4-4c43-a965-7a43a59b9695/skill-jxn-neck-step-09.webp"
       },
       {
         "step": "10",
         "title": "Wrap",
-        "instruction": "While maintaining pressure, WRAP bandage (no less than 1½ times) over the packing material covering it completely. WRAP diagonally across the chest under the opposite arm (axilla) around the back to the neck and back over the wound."
+        "instruction": "While maintaining pressure, WRAP bandage (no less than 1½ times) over the packing material covering it completely. WRAP diagonally across the chest under the opposite arm (axilla) around the back to the neck and back over the wound.",
+        "image": "/__l5e/assets-v1/990dac93-16de-4e2e-b2b4-a27829188f3b/skill-jxn-neck-step-10.webp"
       },
       {
         "step": "11",
         "title": "Wrap",
         "instruction": "WRAP around neck and under the arm (on alternating sides of the tail, while maintaining tension/pressure), pulling elastic bandage tightly for pressure, covering the packing material.",
-        "warning": "NOTE: Do not use pressure bar on the neck."
+        "warning": "NOTE: Do not use pressure bar on the neck.",
+        "image": "/__l5e/assets-v1/7f89dee1-46d9-4e8b-ba5b-b86759996421/skill-jxn-neck-step-11.webp"
       },
       {
         "step": "12",
         "title": "Secure",
-        "instruction": "SECURE the dressing by tying a non-slip knot with end of elastic bandage and its tail."
+        "instruction": "SECURE the dressing by tying a non-slip knot with end of elastic bandage and its tail.",
+        "image": "/__l5e/assets-v1/af0a9bb3-0259-460b-a735-f6b2be1b689d/skill-jxn-neck-step-12.webp"
       },
       {
         "step": "13",
         "title": "Secure tails",
-        "instruction": "SECURE elastic bandage tails with 3” tape, wrapping a minimum of 1½ times around the knot."
+        "instruction": "SECURE elastic bandage tails with 3” tape, wrapping a minimum of 1½ times around the knot.",
+        "image": "/__l5e/assets-v1/ff4bc0ac-761d-4773-a182-a1892b58bd07/skill-jxn-neck-step-13.webp"
       },
       {
         "step": "14",
         "title": "Swathe",
-        "instruction": "SWATHE the upper arm (of the uninjured side) to the chest using a bandage."
+        "instruction": "SWATHE the upper arm (of the uninjured side) to the chest using a bandage.",
+        "image": "/__l5e/assets-v1/c999217a-5201-4f5b-8667-6f4786466528/skill-jxn-neck-step-14.webp"
       },
       {
         "step": "15",
         "title": "Continue to assess",
-        "instruction": "CONTINUE TO ASSESS wound for further bleeding."
+        "instruction": "CONTINUE TO ASSESS wound for further bleeding.",
+        "image": "/__l5e/assets-v1/3ac9d1a0-7364-4431-a88b-ee57042b436e/skill-jxn-neck-step-15.webp"
       },
       {
         "step": "16",
         "title": "Document",
-        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty."
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/4fcaa234-9d05-4bcf-a2f2-39dd250b730b/skill-jxn-neck-step-16.webp"
       }
     ],
     "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-11, 15 MAY 2025",

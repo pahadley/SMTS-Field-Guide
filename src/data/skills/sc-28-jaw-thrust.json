@@ -13,71 +13,84 @@
         "step": "01",
         "title": "Roll",
         "instruction": "ROLL the casualty onto their back, if necessary, and place them on a hard, flat surface.",
-        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. CAUTION: Neck and/or spine injuries are suspected in obvious head or neck trauma and in blast injuries or motor vehicle accidents."
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. CAUTION: Neck and/or spine injuries are suspected in obvious head or neck trauma and in blast injuries or motor vehicle accidents.",
+        "image": "/__l5e/assets-v1/b2c822df-2138-4c77-98ae-b2273b775994/skill-jt-step-01.webp"
       },
       {
         "step": "02",
         "title": "Kneel",
-        "instruction": "KNEEL above the casualty’s head (looking toward the casualty’s feet)."
+        "instruction": "KNEEL above the casualty’s head (looking toward the casualty’s feet).",
+        "image": "/__l5e/assets-v1/f91f2615-c75d-4a30-bed8-da18c7cdeebd/skill-jt-step-02.webp"
       },
       {
         "step": "03",
         "title": "Open and look",
         "instruction": "OPEN mouth and LOOK for visible airway obstructions (e.g., lacerations, obstructions, broken teeth, burns, or swelling or other debris, such as vomit).",
-        "warning": "STEP 3 NOTE: If foreign material or vomit is in mouth, remove as quickly as possible. STEP 3 NOTE: NO blind finger sweeps."
+        "warning": "STEP 3 NOTE: If foreign material or vomit is in mouth, remove as quickly as possible. STEP 3 NOTE: NO blind finger sweeps.",
+        "image": "/__l5e/assets-v1/c1c78c58-eb1a-4eef-973e-aac1ba38c0ad/skill-jt-step-03.webp"
       },
       {
         "step": "04",
         "title": "Rest",
-        "instruction": "REST your elbows on the ground or floor."
+        "instruction": "REST your elbows on the ground or floor.",
+        "image": "/__l5e/assets-v1/342fe40b-12e2-487b-8de6-a063d9c5ab41/skill-jt-step-04.webp"
       },
       {
         "step": "05",
         "title": "Place",
-        "instruction": "PLACE one hand on each side of the casualty’s lower jaw at the angle of the jaw, below the ears."
+        "instruction": "PLACE one hand on each side of the casualty’s lower jaw at the angle of the jaw, below the ears.",
+        "image": "/__l5e/assets-v1/feae3b30-ff6a-4d54-8a1d-060fcc49e649/skill-jt-step-05.webp"
       },
       {
         "step": "06",
         "title": "Stabilize",
         "instruction": "STABILIZE casualty’s head with your forearms.",
-        "warning": "NOTE: DO NOT tilt or rotate the casualty’s head."
+        "warning": "NOTE: DO NOT tilt or rotate the casualty’s head.",
+        "image": "/__l5e/assets-v1/8ba687ab-1ac0-469f-ba13-217c180ff088/skill-jt-step-06.webp"
       },
       {
         "step": "07",
         "title": "Pull and push",
         "instruction": "Using index fingers, PULL jaw up while using thumbs to PUSH casualty’s chin forward.",
-        "warning": "NOTE: If casualty’s lips are still closed after jaw has been moved forward, use your thumbs to retract lower lip and allow air to enter the casualty’s mouth."
+        "warning": "NOTE: If casualty’s lips are still closed after jaw has been moved forward, use your thumbs to retract lower lip and allow air to enter the casualty’s mouth.",
+        "image": "/__l5e/assets-v1/08742b96-c6d6-4ca1-aa9f-3f5518bb5076/skill-jt-step-07.webp"
       },
       {
         "step": "08",
         "title": "Place ear",
         "instruction": "Keeping airway open, PLACE ear over mouth and nose, looking toward chest and stomach.",
-        "warning": "STEP 8 NOTE: Avoid gross manipulation of the head and neck if tactically feasible. A second rescuer may be needed to maintain the jaw-thrust maneuver (if time and tactics dictate) as the primary rescuer continues to assess and treat the casualty."
+        "warning": "STEP 8 NOTE: Avoid gross manipulation of the head and neck if tactically feasible. A second rescuer may be needed to maintain the jaw-thrust maneuver (if time and tactics dictate) as the primary rescuer continues to assess and treat the casualty.",
+        "image": "/__l5e/assets-v1/19bbc480-27a5-44e0-b0d6-4c39f13116e3/skill-jt-step-08.webp"
       },
       {
         "step": "09",
         "title": "Look",
-        "instruction": "LOOK for the chest to rise and fall."
+        "instruction": "LOOK for the chest to rise and fall.",
+        "image": "/__l5e/assets-v1/e3f94a55-3bae-463f-a95b-26f173c73505/skill-jt-step-09.webp"
       },
       {
         "step": "10",
         "title": "Listen",
-        "instruction": "LISTEN for air escaping during exhalation."
+        "instruction": "LISTEN for air escaping during exhalation.",
+        "image": "/__l5e/assets-v1/02c2284b-4a1d-410e-9490-f7157e923898/skill-jt-step-10.webp"
       },
       {
         "step": "11",
         "title": "Feel",
-        "instruction": "FEEL for the flow of air on the side of your face."
+        "instruction": "FEEL for the flow of air on the side of your face.",
+        "image": "/__l5e/assets-v1/2242dd4d-f4b4-4214-a2a3-8fef8a6566bd/skill-jt-step-11.webp"
       },
       {
         "step": "12",
         "title": "Measure",
-        "instruction": "MEASURE the respiratory rate."
+        "instruction": "MEASURE the respiratory rate.",
+        "image": "/__l5e/assets-v1/a0df7c24-182e-48c2-af08-994738ec71cb/skill-jt-step-12.webp"
       },
       {
         "step": "13",
         "title": "Document",
-        "instruction": "DOCUMENT all findings and treatments on the DD Form 1380 TCCC Casualty Card and attach it to the casualty."
+        "instruction": "DOCUMENT all findings and treatments on the DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/219bcba6-66ac-4809-8010-0290fb93ba7a/skill-jt-step-13.webp"
       }
     ],
     "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 APR 25",

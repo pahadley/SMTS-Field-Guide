@@ -17,46 +17,54 @@
         "step": "01",
         "title": "Lift",
         "instruction": "LIFT the arm to expose the wound and assess the bleeding source.",
-        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. EXPOSE the injury and assess the bleeding source. NOTE: Clothing may need to be cut away to properly expose the injury. NOTE: The best position to treat the casualty is the seated position. If the casualty cannot be treated in the seated position, you will need to sit the casualty up as much as possible to apply the elastic bandage."
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. EXPOSE the injury and assess the bleeding source. NOTE: Clothing may need to be cut away to properly expose the injury. NOTE: The best position to treat the casualty is the seated position. If the casualty cannot be treated in the seated position, you will need to sit the casualty up as much as possible to apply the elastic bandage.",
+        "image": "/__l5e/assets-v1/02226b5a-ae61-4bd2-bf79-20e0e06832b3/skill-jxn-ax-step-01.webp"
       },
       {
         "step": "02",
         "title": "Apply direct pressure",
-        "instruction": "APPLY direct pressure to the most active bleed."
+        "instruction": "APPLY direct pressure to the most active bleed.",
+        "image": "/__l5e/assets-v1/1d3ffb53-10ca-44f0-912b-be531f17497f/skill-jxn-ax-step-02.webp"
       },
       {
         "step": "03",
         "title": "Remove",
         "instruction": "Using the casualty’s JFAK, remove the hemostatic dressing from its sterile package.",
-        "warning": "NOTE: If a hemostatic dressing is not available, use gauze or clean, dry cloth material."
+        "warning": "NOTE: If a hemostatic dressing is not available, use gauze or clean, dry cloth material.",
+        "image": "/__l5e/assets-v1/e772d063-762d-4b1b-8112-998a629ed054/skill-jxn-ax-step-03.webp"
       },
       {
         "step": "04",
         "title": "Extend",
-        "instruction": "EXTEND the casualty’s arm at a 90-degree angle by placing it on your shoulder (to maintain elevation of the arm), while proceeding through steps 5–13."
+        "instruction": "EXTEND the casualty’s arm at a 90-degree angle by placing it on your shoulder (to maintain elevation of the arm), while proceeding through steps 5–13.",
+        "image": "/__l5e/assets-v1/b12bd15f-6894-46de-983a-2e8bebf780a5/skill-jxn-ax-step-04.webp"
       },
       {
         "step": "05",
         "title": "Pack",
         "instruction": "PACK the axillary wound tightly with hemostatic dressing or gauze until the wound cavity is filled while keeping firm pressure on the wound (finishing within 90 secs).",
-        "warning": "NOTE: More than one hemostatic dressing or gauze may be required to stop the blood flow. CAUTION: If a penetrating object is lodged into the casualty’s body, bandage it in place. DO NOT remove the object."
+        "warning": "NOTE: More than one hemostatic dressing or gauze may be required to stop the blood flow. CAUTION: If a penetrating object is lodged into the casualty’s body, bandage it in place. DO NOT remove the object.",
+        "image": "/__l5e/assets-v1/0c5e0817-e686-4592-82ae-00aa092fd356/skill-jxn-ax-step-05.webp"
       },
       {
         "step": "06",
         "title": "Ensure",
         "instruction": "ENSURE the hemostatic dressing or gauze extends 1–2 inches above the skin.",
-        "warning": "NOTE: If the hemostatic dressing or gauze does not extend 1–2 inches above the skin, place additional hemostatic dressing or gauze."
+        "warning": "NOTE: If the hemostatic dressing or gauze does not extend 1–2 inches above the skin, place additional hemostatic dressing or gauze.",
+        "image": "/__l5e/assets-v1/c4ba3af1-428a-4578-a914-9084676fe40e/skill-jxn-ax-step-06.webp"
       },
       {
         "step": "07",
         "title": "Hold",
-        "instruction": "HOLD pressure for a minimum of 3 min."
+        "instruction": "HOLD pressure for a minimum of 3 min.",
+        "image": "/__l5e/assets-v1/d38e0222-cae4-42b2-8f2e-1da3b3c339e2/skill-jxn-ax-step-07.webp"
       },
       {
         "step": "08",
         "title": "Reassess",
         "instruction": "REASSESS to ensure bleeding has been controlled while maintaining pressure.",
-        "warning": "NOTE: Ensure blood is not seeping through or around the hemostatic dressing. If bleeding has stopped, leave the hemostatic dressing in place while still maintaining pressure."
+        "warning": "NOTE: Ensure blood is not seeping through or around the hemostatic dressing. If bleeding has stopped, leave the hemostatic dressing in place while still maintaining pressure.",
+        "image": "/__l5e/assets-v1/b0a88bb9-4d8c-4f67-a7e7-285ce79957cb/skill-jxn-ax-step-08.webp"
       },
       {
         "step": "09a",
@@ -72,37 +80,44 @@
         "step": "10",
         "title": "Wrap",
         "instruction": "While maintaining pressure on the hemostatic dressing or gauze, WRAP the pressure (or elastic) bandage around injured shoulder twice ensuring hemostatic dressing or gauze underneath is completely covered.",
-        "warning": "NOTE: If using an elastic bandage without a closure bar, leave a tail on the posterior side of the casualty."
+        "warning": "NOTE: If using an elastic bandage without a closure bar, leave a tail on the posterior side of the casualty.",
+        "image": "/__l5e/assets-v1/1f259fe8-a84f-43d4-9261-ee93614d8a7e/skill-jxn-ax-step-10.webp"
       },
       {
         "step": "11",
         "title": "Wrap Figure 8",
-        "instruction": "WRAP the elastic bandage across, back, and under the opposite axilla, anchoring around the opposite shoulder in a “Figure 8” pattern."
+        "instruction": "WRAP the elastic bandage across, back, and under the opposite axilla, anchoring around the opposite shoulder in a “Figure 8” pattern.",
+        "image": "/__l5e/assets-v1/e47bcea6-1224-475b-a79c-1cf8b7d566c2/skill-jxn-ax-step-11.webp"
       },
       {
         "step": "12",
         "title": "Secure",
-        "instruction": "Depending on the bandage used, SECURE with the closure bar or tie the tails of the elastic bandage together with a non–slip knot."
+        "instruction": "Depending on the bandage used, SECURE with the closure bar or tie the tails of the elastic bandage together with a non–slip knot.",
+        "image": "/__l5e/assets-v1/5217728d-f815-492e-acab-4a6dcfede588/skill-jxn-ax-step-12.webp"
       },
       {
         "step": "13",
         "title": "Secure tails",
-        "instruction": "SECURE pressure (elastic) bandage tails and knot using 3-inch tape, wrapping the tape a minimum of 1½ times around the knot."
+        "instruction": "SECURE pressure (elastic) bandage tails and knot using 3-inch tape, wrapping the tape a minimum of 1½ times around the knot.",
+        "image": "/__l5e/assets-v1/531abbaa-8a7c-462f-9c81-308f3ab55f3c/skill-jxn-ax-step-13.webp"
       },
       {
         "step": "14",
         "title": "Swath",
-        "instruction": "SWATH the upper arm on the injured side to the chest using a cravat."
+        "instruction": "SWATH the upper arm on the injured side to the chest using a cravat.",
+        "image": "/__l5e/assets-v1/49e7acdb-5108-4e4a-a0a3-8a7a4567eea5/skill-jxn-ax-step-14.webp"
       },
       {
         "step": "15",
         "title": "Continue to assess",
-        "instruction": "CONTINUE TO ASSESS the wound for further bleeding."
+        "instruction": "CONTINUE TO ASSESS the wound for further bleeding.",
+        "image": "/__l5e/assets-v1/1dc0b5eb-0c56-45b4-b7e0-80d06ccae713/skill-jxn-ax-step-15.webp"
       },
       {
         "step": "16",
         "title": "Document",
-        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty."
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/bc01ce5e-a4ab-4afe-857c-a4d4bf19f0aa/skill-jxn-ax-step-16.webp"
       }
     ],
     "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-12, 15 MAY 2025",

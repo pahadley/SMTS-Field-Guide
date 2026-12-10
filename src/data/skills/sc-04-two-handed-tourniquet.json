@@ -12,58 +12,69 @@
       {
         "step": "01",
         "title": "Remove",
-        "instruction": "REMOVE tourniquet from the JFAK and/or carrying pouch."
+        "instruction": "REMOVE tourniquet from the JFAK and/or carrying pouch.",
+        "image": "/__l5e/assets-v1/d4901c5d-01f6-4027-8c54-e4d19e7ce3ca/skill-2h-wtq-step-01.webp"
       },
       {
         "step": "02a",
         "title": "Insert",
-        "instruction": "INSERT wounded extremity through the loop of the self-adhering band (looped)."
+        "instruction": "INSERT wounded extremity through the loop of the self-adhering band (looped).",
+        "image": "/__l5e/assets-v1/e0bc873f-3c53-46b2-bb34-03dc4e578fc3/skill-2h-wtq-step-02a.webp"
       },
       {
         "step": "02b",
         "title": "Route (or)",
-        "instruction": "OR: ROUTE band around limb; pass the tip through the slit of the routing buckle."
+        "instruction": "OR: ROUTE band around limb; pass the tip through the slit of the routing buckle.",
+        "image": "/__l5e/assets-v1/10450ea9-ba58-4448-926f-d6c42850ab3f/skill-2h-wtq-step-02b.webp"
       },
       {
         "step": "03",
         "title": "Position",
-        "instruction": "POSITION the tourniquet above the bleeding site, high on the extremity over the clothing/uniform."
+        "instruction": "POSITION the tourniquet above the bleeding site, high on the extremity over the clothing/uniform.",
+        "image": "/__l5e/assets-v1/c9f64a58-eb5e-4280-8aa0-0a6a0330d3a9/skill-2h-wtq-step-03.webp"
       },
       {
         "step": "04a",
         "title": "Ensure",
-        "instruction": "ENSURE all the slack in the self-adhering band is pulled through the routing buckle before the band is fastened back on itself and the windlass is twisted."
+        "instruction": "ENSURE all the slack in the self-adhering band is pulled through the routing buckle before the band is fastened back on itself and the windlass is twisted.",
+        "image": "/__l5e/assets-v1/da38ad54-aa6a-4278-b8ed-1850cc6ddd00/skill-2h-wtq-step-04a.webp"
       },
       {
         "step": "04b",
         "title": "Fasten",
-        "instruction": "FASTEN the self-adhering band back on itself all the way around the limb, but not over the windlass rod clips."
+        "instruction": "FASTEN the self-adhering band back on itself all the way around the limb, but not over the windlass rod clips.",
+        "image": "/__l5e/assets-v1/b8c32bd9-067c-4ff2-a122-1617a60da1f6/skill-2h-wtq-step-04b.webp"
       },
       {
         "step": "05",
         "title": "Twist",
-        "instruction": "TWIST the windlass rod until bleeding has stopped (complete steps 1-5 in under 1 min)."
+        "instruction": "TWIST the windlass rod until bleeding has stopped (complete steps 1-5 in under 1 min).",
+        "image": "/__l5e/assets-v1/cbc9ec88-92a0-4778-8e21-0e9cf24c0429/skill-2h-wtq-step-05.webp"
       },
       {
         "step": "06",
         "title": "Lock",
-        "instruction": "LOCK the windlass rod in place with the windlass clip."
+        "instruction": "LOCK the windlass rod in place with the windlass clip.",
+        "image": "/__l5e/assets-v1/6fcde46f-4120-4164-abff-fb42d99558b5/skill-2h-wtq-step-06.webp"
       },
       {
         "step": "07",
         "title": "Route",
-        "instruction": "ROUTE self-adhering band around rod and between clips."
+        "instruction": "ROUTE self-adhering band around rod and between clips.",
+        "image": "/__l5e/assets-v1/cb22dd7c-39d6-4347-90e7-ed7db7792b73/skill-2h-wtq-step-07.webp"
       },
       {
         "step": "08",
         "title": "Secure",
         "instruction": "SECURE with the windlass safety strap.",
-        "warning": "STEP 8 NOTE: Do not document tourniquet application time until the Tactical Field Care phase."
+        "warning": "STEP 8 NOTE: Do not document tourniquet application time until the Tactical Field Care phase.",
+        "image": "/__l5e/assets-v1/6ad2aafa-3d83-435c-89fa-e540389b8938/skill-2h-wtq-step-08.webp"
       },
       {
         "step": "09",
         "title": "Move to cover",
-        "instruction": "If no other major bleeding is present, MOVE CASUALTY TO COVER."
+        "instruction": "If no other major bleeding is present, MOVE CASUALTY TO COVER.",
+        "image": "/__l5e/assets-v1/2a613f9a-f48e-488e-814d-ef09859aacbf/skill-2h-wtq-step-09.webp"
       }
     ],
     "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-04, 4 MAY 2021",
