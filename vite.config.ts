@@ -21,6 +21,8 @@ const assets = readdirSync("src/assets")
     return { url: asset.url, revision: null };
   });
 
+const cmcDataFiles = readdirSync("src/data/cmc").filter((file) => /^module-\d{2}\.json$/u.test(file));
+
 const githubPages = process.env["GITHUB_PAGES"] === "true";
 const base = githubPages ? process.env["PAGES_BASE_PATH"] ?? "/" : "/";
 
@@ -46,6 +48,19 @@ const pagesAssetPaths: Plugin = {
   },
 };
 
+const cmcDataAssets: Plugin = {
+  name: "cmc-data-assets",
+  generateBundle(): void {
+    for (const file of cmcDataFiles) {
+      this.emitFile({
+        type: "asset",
+        fileName: `cmc-data/${file}`,
+        source: readFileSync(join("src/data/cmc", file), "utf8"),
+      });
+    }
+  },
+};
+
 export default defineConfig({
   // Prerender imports a fetch-compatible server entry. The node-server preset
   // starts a listener and exports {}, leaving failed prerender requests hanging.
@@ -60,6 +75,7 @@ export default defineConfig({
     base,
     define: { APP_UPDATED_ON: JSON.stringify(updatedOn) },
     plugins: [
+      cmcDataAssets,
       ...(githubPages ? [pagesAssetPaths] : []),
       VitePWA({
         outDir: githubPages ? ".output/public" : "dist/client",
@@ -71,7 +87,7 @@ export default defineConfig({
         manifest: {
           name: "SMTS Study Companion",
           short_name: "SMTS Study",
-          description: "TCCC (01 May 2026) and Prolonged Casualty Care (21 Dec 2021) guidelines",
+          description: "Offline TCCC, Prolonged Casualty Care, and Combat Medic/Corpsman curriculum study",
           start_url: base,
           scope: base,
           id: base,
@@ -86,7 +102,7 @@ export default defineConfig({
         workbox: {
           navigateFallback: null,
           additionalManifestEntries: assets.map((asset) => ({ revision: asset.revision, url: `${base}${asset.url.slice(1)}` })),
-          globPatterns: ["**/*.{js,css,png,ico,webmanifest}"],
+          globPatterns: ["**/*.{js,css,json,png,ico,webmanifest}"],
           runtimeCaching: [
             {
               urlPattern: ({ request, url }) =>
@@ -105,7 +121,7 @@ export default defineConfig({
   },
   tanstackStart: {
     router: { basepath: base },
-    pages: githubPages ? [{ path: "/" }, { path: "/quiz" }, { path: "/checklist" }] : [],
+    pages: githubPages ? [{ path: "/" }, { path: "/quiz" }, { path: "/checklist" }, { path: "/cmc" }, { path: "/cmc/exam" }, { path: "/cmc/1" }] : [],
     prerender: { enabled: githubPages, autoStaticPathsDiscovery: false },
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this

@@ -22,3 +22,7 @@
 - [x] Add the Prolonged Casualty Care CPG (21 Dec 2021) as a second source with reference, quiz, flashcards and walkthroughs.
 - [x] Add the uploaded CMC pain medication workbook as searchable text while retaining original PCC pages 33–36 for verification.
 - [x] Show a Last Updated date in the app footer, baked in at build time so every deploy refreshes it.
+
+- [x] Add the modular 24-slot CMC curriculum with four clinical blocks and Module 1 sourced from CMC_MOD1.pdf.
+- [x] Build the CMC module hub, study guide, differential-feedback quizzes, comprehensive exam, bookmarks and on-device progress.
+- [x] Precache CMC JSON data and verify lint, tests, static Pages routes and phone-sized study flows.

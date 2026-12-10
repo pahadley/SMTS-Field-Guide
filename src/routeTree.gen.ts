@@ -12,6 +12,9 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ChecklistRouteImport } from './routes/checklist'
 import { Route as QuizRouteImport } from './routes/quiz'
+import { Route as CmcIndexRouteImport } from './routes/cmc/index'
+import { Route as CmcModuleNumberRouteImport } from './routes/cmc/$moduleNumber'
+import { Route as CmcExamRouteImport } from './routes/cmc/exam'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -28,35 +31,70 @@ const QuizRoute = QuizRouteImport.update({
   path: '/quiz',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CmcIndexRoute = CmcIndexRouteImport.update({
+  id: '/cmc/',
+  path: '/cmc/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CmcModuleNumberRoute = CmcModuleNumberRouteImport.update({
+  id: '/cmc/$moduleNumber',
+  path: '/cmc/$moduleNumber',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CmcExamRoute = CmcExamRouteImport.update({
+  id: '/cmc/exam',
+  path: '/cmc/exam',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/checklist': typeof ChecklistRoute
   '/quiz': typeof QuizRoute
+  '/cmc/$moduleNumber': typeof CmcModuleNumberRoute
+  '/cmc/exam': typeof CmcExamRoute
+  '/cmc/': typeof CmcIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/checklist': typeof ChecklistRoute
   '/quiz': typeof QuizRoute
+  '/cmc/$moduleNumber': typeof CmcModuleNumberRoute
+  '/cmc/exam': typeof CmcExamRoute
+  '/cmc': typeof CmcIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/checklist': typeof ChecklistRoute
   '/quiz': typeof QuizRoute
+  '/cmc/$moduleNumber': typeof CmcModuleNumberRoute
+  '/cmc/exam': typeof CmcExamRoute
+  '/cmc/': typeof CmcIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/checklist' | '/quiz'
+  fullPaths:
+    '/' | '/checklist' | '/quiz' | '/cmc/$moduleNumber' | '/cmc/exam' | '/cmc/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/checklist' | '/quiz'
-  id: '__root__' | '/' | '/checklist' | '/quiz'
+  to: '/' | '/checklist' | '/quiz' | '/cmc/$moduleNumber' | '/cmc/exam' | '/cmc'
+  id:
+    | '__root__'
+    | '/'
+    | '/checklist'
+    | '/quiz'
+    | '/cmc/$moduleNumber'
+    | '/cmc/exam'
+    | '/cmc/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ChecklistRoute: typeof ChecklistRoute
   QuizRoute: typeof QuizRoute
+  CmcModuleNumberRoute: typeof CmcModuleNumberRoute
+  CmcExamRoute: typeof CmcExamRoute
+  CmcIndexRoute: typeof CmcIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -82,6 +120,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof QuizRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cmc/': {
+      id: '/cmc/'
+      path: '/cmc'
+      fullPath: '/cmc/'
+      preLoaderRoute: typeof CmcIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cmc/$moduleNumber': {
+      id: '/cmc/$moduleNumber'
+      path: '/cmc/$moduleNumber'
+      fullPath: '/cmc/$moduleNumber'
+      preLoaderRoute: typeof CmcModuleNumberRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cmc/exam': {
+      id: '/cmc/exam'
+      path: '/cmc/exam'
+      fullPath: '/cmc/exam'
+      preLoaderRoute: typeof CmcExamRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -89,6 +148,9 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ChecklistRoute: ChecklistRoute,
   QuizRoute: QuizRoute,
+  CmcModuleNumberRoute: CmcModuleNumberRoute,
+  CmcExamRoute: CmcExamRoute,
+  CmcIndexRoute: CmcIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

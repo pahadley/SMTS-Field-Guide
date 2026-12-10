@@ -1,0 +1,259 @@
+{
+  "moduleId": "CMC-M01",
+  "moduleNumber": 1,
+  "block": "Block 1: Foundations & Phases",
+  "title": "Principles and Application of TCCC",
+  "sourceVersion": "TCCC-CMC Curriculum (JTS/DHA)",
+  "learningObjectives": [
+    "Identify the 4 leading causes of preventable death due to traumatic injuries and their interventions.",
+    "Describe the 3 TCCC Phases of Care (CUF, TFC, TACEVAC) and how intervention priorities shift.",
+    "Identify the 3 overarching objectives of TCCC: treat the casualty, prevent additional casualties, complete the mission.",
+    "Distinguish roles and responsibilities across Tier 1 (ASM), Tier 2 (CLS), and Tier 3 (CMC)."
+  ],
+  "keyConcepts": [
+    {
+      "topic": "Leading Causes of Preventable Combat Death",
+      "points": [
+        "Extremity Hemorrhage -> Limb tourniquet",
+        "Junctional Hemorrhage -> Hemostatic dressing + wound packing; junctional tourniquet",
+        "Tension Pneumothorax -> Needle Decompression of the Chest (NDC)",
+        "Airway Trauma/Obstruction -> Airway maneuvers, NPA, or cricothyroidotomy"
+      ]
+    },
+    {
+      "topic": "Three Phases of Care",
+      "points": [
+        "1. Care Under Fire (CUF): Return fire/take cover; direct casualty to remain engaged/move to cover; stop life-threatening extremity hemorrhage (high & tight over uniform) if tactically feasible.",
+        "2. Tactical Field Care (TFC): Establish security perimeter; triage; follow MARCH-PAWS sequence using casualty's JFAK first; document care; prep for evac.",
+        "3. Tactical Evacuation Care (TACEVAC): Establish evac point security; communicate patient info; stage/load/secure casualties; reassess all interventions."
+      ]
+    },
+    {
+      "topic": "MARCH-PAWS Sequence (TFC)",
+      "points": [
+        "Life-Threatening (MARCH): Massive Bleeding (#1 priority), Airway, Respiration, Circulation, Hypothermia / Head Injuries.",
+        "After Life-Threatening (PAWS): Pain, Antibiotics, Wounds, Splinting."
+      ]
+    },
+    {
+      "topic": "Roles and Responsibilities",
+      "points": [
+        "All Service Members in CUF: Ensure scene safety; move the casualty to safety; identify and control life-threatening bleeding.",
+        "Combat Lifesavers in TFC: Maintain security and situational awareness; perform casualty assessments; follow MARCH-PAWS; support the CMC as directed.",
+        "Combat Medic/Corpsman in TFC: Assume the primary role for casualty assessment and treatment; manage and direct the casualty response system using all available responders.",
+        "Combat Medic/Corpsman in TACEVAC: Reassess casualties; communicate findings; ensure proper staging and support loading; secure casualties on the evacuation platform."
+      ]
+    },
+    {
+      "topic": "Factors Influencing TCCC",
+      "points": [
+        "Hostile fire and tactical considerations",
+        "Wounding patterns and environmental considerations",
+        "Level of first responder training and experience",
+        "Equipment constraints and delays in reaching higher levels of care"
+      ]
+    },
+    {
+      "topic": "Three Objectives of TCCC",
+      "points": [
+        "Treat the casualty",
+        "Prevent additional casualties",
+        "Complete the mission"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "CMC-M01-Q01",
+      "elo": "2.2",
+      "stem": "During Care Under Fire (CUF), you reach a casualty with bright red arterial bleeding from the lower leg while small-arms fire is still active nearby. What is your priority medical intervention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apply a limb tourniquet over the uniform as proximal as possible on the injured leg and move to cover",
+          "isCorrect": true,
+          "rationale": "Correct. During CUF, stopping life-threatening external extremity hemorrhage with a rapidly applied proximal tourniquet over the uniform is the only medical intervention indicated before moving the casualty out of direct fire."
+        },
+        {
+          "id": "B",
+          "text": "Insert a nasopharyngeal airway (NPA) and place the casualty in the recovery position",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Airway management with an NPA is indicated during Tactical Field Care (TFC) under the 'A' (Airway) step of MARCH once you and the casualty are under cover and no longer under direct hostile fire."
+        },
+        {
+          "id": "C",
+          "text": "Expose the wound, pack it with hemostatic gauze, and hold direct pressure for 3 minutes",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Wound exposure and 3 minutes of direct pressure with hemostatic dressing are indicated during Tactical Field Care (TFC) for non-tourniquetable junctional hemorrhage or when converting a tourniquet under cover."
+        },
+        {
+          "id": "D",
+          "text": "Perform a rapid MARCH-PAWS trauma assessment and fill out a DD Form 1380 TCCC Card",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Full MARCH-PAWS assessment and documentation on the DD Form 1380 occur during Tactical Field Care (TFC) after a security perimeter is established and immediate life threats are controlled."
+        }
+      ],
+      "citation": "TCCC-CMC Module 01, Slides 10–13"
+    },
+    {
+      "id": "CMC-M01-Q02",
+      "elo": "2.2",
+      "stem": "You and the casualty are no longer under direct fire. Which set of actions belongs to Tactical Field Care (TFC)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Establish evacuation point security, communicate patient information, and secure casualties on the evacuation platform",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: These are Tactical Evacuation Care (TACEVAC) actions performed during deliberate assessment and pre-evacuation procedures."
+        },
+        {
+          "id": "B",
+          "text": "Establish a security perimeter, triage casualties, assess and treat using MARCH-PAWS, document care, and prepare for evacuation",
+          "isCorrect": true,
+          "rationale": "Correct. TFC takes place under cover and concealment rather than direct fire. Its tasks include security, triage, MARCH-PAWS assessment and treatment, communication, documentation, and evacuation preparation."
+        },
+        {
+          "id": "C",
+          "text": "Direct the casualty to remain engaged, move to cover, and apply self-aid if able",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: These are Care Under Fire/Threat actions when hostile fire remains the immediate tactical concern."
+        },
+        {
+          "id": "D",
+          "text": "Focus only on a proximal limb tourniquet over the uniform while direct hostile fire continues",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Rapid control of life-threatening external extremity hemorrhage with a proximal tourniquet is the CUF medical priority when tactically feasible, not the complete TFC sequence."
+        }
+      ],
+      "citation": "TCCC-CMC Module 01, Slides 13–16"
+    },
+    {
+      "id": "CMC-M01-Q03",
+      "elo": "2.1",
+      "stem": "Within the MARCH-PAWS sequence, which problem is identified as the number-one life-threatening priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pain",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Pain is addressed in the PAWS portion after life-threatening MARCH problems have been managed."
+        },
+        {
+          "id": "B",
+          "text": "Airway",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Airway is the A step of MARCH and is addressed after massive bleeding, the first priority."
+        },
+        {
+          "id": "C",
+          "text": "Massive bleeding",
+          "isCorrect": true,
+          "rationale": "Correct. Module 1 identifies massive bleeding as the M step and the number-one priority among life-threatening conditions in TFC."
+        },
+        {
+          "id": "D",
+          "text": "Splinting",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Splinting is the final S step in PAWS, after the life-threatening MARCH assessment and the other PAWS considerations."
+        }
+      ],
+      "citation": "TCCC-CMC Module 01, Slide 12"
+    },
+    {
+      "id": "CMC-M01-Q04",
+      "elo": "2.7",
+      "stem": "Which response states the three overarching objectives of TCCC?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ensure scene safety, move the casualty to safety, and identify and control life-threatening bleeding",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: These are the All Service Member responsibilities listed for Care Under Fire/Threat, not the three overarching objectives of TCCC."
+        },
+        {
+          "id": "B",
+          "text": "Treat the casualty, prevent additional casualties, and complete the mission",
+          "isCorrect": true,
+          "rationale": "Correct. These are the three objectives of TCCC presented in Module 1: casualty treatment, prevention of additional casualties, and mission completion."
+        },
+        {
+          "id": "C",
+          "text": "Perform a Rapid Casualty Assessment, follow MARCH, and seek help as directed by unit SOP",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: These are All Service Member responsibilities during Tactical Field Care rather than the overarching objectives."
+        },
+        {
+          "id": "D",
+          "text": "Reassess casualties, communicate findings to TACEVAC personnel, and secure casualties on the evacuation platform",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: These are Combat Medic/Corpsman responsibilities during Tactical Evacuation Care."
+        }
+      ],
+      "citation": "TCCC-CMC Module 01, Slides 19–21 and 24"
+    },
+    {
+      "id": "CMC-M01-Q05",
+      "elo": "2.4",
+      "stem": "During Tactical Field Care, who assumes the primary role for casualty assessment and treatment while managing and directing all available responders?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All Service Members",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: All Service Members perform Rapid Casualty Assessment, follow MARCH to render indicated treatments, and seek help according to unit SOP; they do not hold the primary CMC role."
+        },
+        {
+          "id": "B",
+          "text": "Combat Lifesavers",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Combat Lifesavers maintain security and situational awareness, perform casualty assessments, follow MARCH-PAWS, and support the CMC as directed."
+        },
+        {
+          "id": "C",
+          "text": "Combat Medic/Corpsman",
+          "isCorrect": true,
+          "rationale": "Correct. The CMC assumes the primary role for casualty assessment and treatment in TFC and manages the casualty response system using all available responders."
+        },
+        {
+          "id": "D",
+          "text": "TACEVAC medical personnel receiving the casualty",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: TACEVAC personnel receive communicated patient findings and support casualty staging on evacuation platforms; the stated primary TFC assessment role belongs to the CMC."
+        }
+      ],
+      "citation": "TCCC-CMC Module 01, Slides 19–21"
+    },
+    {
+      "id": "CMC-M01-Q06",
+      "elo": "2.2",
+      "stem": "During Tactical Field Care with limited supplies, which equipment source does Module 1 direct responders to use first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The casualty's Joint First Aid Kit (JFAK)",
+          "isCorrect": true,
+          "rationale": "Correct. Module 1 explicitly directs responders to always use the casualty's JFAK first during TFC."
+        },
+        {
+          "id": "B",
+          "text": "Supplies carried by the Combat Medic/Corpsman",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: CMC-carried equipment is part of the limited medical supplies available in the field, but Module 1 directs responders to use the casualty's JFAK first."
+        },
+        {
+          "id": "C",
+          "text": "Supplies carried by a Combat Lifesaver",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Combat Lifesaver supplies are also part of the field inventory, but the module places the casualty's JFAK first."
+        },
+        {
+          "id": "D",
+          "text": "Supplies on the evacuation platform",
+          "isCorrect": false,
+          "rationale": "When this WOULD be correct: Evacuation-platform resources belong to the later TACEVAC setting; they are not the first supply source named for TFC."
+        }
+      ],
+      "citation": "TCCC-CMC Module 01, Slide 14"
+    }
+  ]
+}

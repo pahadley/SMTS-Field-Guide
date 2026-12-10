@@ -337,7 +337,7 @@
 }
 .mode-nav-inner {
   display: flex;
-  max-width: 660px;
+  max-width: 780px;
   margin: auto;
   height: 76px;
 }
@@ -430,6 +430,149 @@
   border-color: var(--rose);
   color: var(--rose);
 }
+.cmc-block {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card);
+}
+.cmc-block-trigger {
+  min-height: 82px;
+  padding: 16px 20px;
+}
+.cmc-block-trigger:hover {
+  text-decoration: none;
+  background: color-mix(in oklab, var(--primary) 4%, var(--card));
+}
+.cmc-module-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0 16px 16px;
+}
+.cmc-module-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--background);
+}
+.cmc-module-card[data-pending="true"] {
+  border-style: dashed;
+}
+.cmc-module-number {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--primary);
+  background: color-mix(in oklab, var(--primary) 8%, var(--background));
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 600;
+}
+.cmc-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted-foreground);
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.cmc-status svg {
+  width: 13px;
+  height: 13px;
+}
+.cmc-status[data-ready="true"] {
+  color: var(--olive);
+}
+.cmc-progress-track {
+  height: 5px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--secondary);
+}
+.cmc-progress-track > div {
+  height: 100%;
+  background: var(--primary);
+  transition: width 180ms ease-out;
+}
+.cmc-objectives {
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card);
+}
+.cmc-objectives summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 44px;
+  cursor: pointer;
+  list-style: none;
+}
+.cmc-objectives summary::-webkit-details-marker {
+  display: none;
+}
+.cmc-objectives summary > svg {
+  flex-shrink: 0;
+  transition: transform 160ms;
+}
+.cmc-objectives[open] summary > svg {
+  transform: rotate(180deg);
+}
+.cmc-objective-number {
+  flex-shrink: 0;
+  color: var(--primary);
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+.cmc-concept-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.cmc-concept-card {
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card);
+}
+.cmc-concept-card li {
+  position: relative;
+  padding-left: 16px;
+  color: var(--muted-foreground);
+  line-height: 1.7;
+}
+.cmc-concept-card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+.cmc-question-panel {
+  min-height: 220px;
+}
+.cmc-feedback {
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card);
+}
+.cmc-answer[data-state="inspected"] {
+  border-color: var(--primary);
+  background: color-mix(in oklab, var(--primary) 6%, var(--card));
+}
 @media (max-width: 767px) {
   .shell-width {
     padding-inline: 20px;
@@ -466,6 +609,22 @@
   }
   .flashcard {
     padding: 24px;
+  }
+  .cmc-module-grid,
+  .cmc-concept-grid {
+    grid-template-columns: 1fr;
+  }
+  .cmc-module-grid {
+    padding: 0 10px 10px;
+  }
+  .cmc-module-card,
+  .cmc-concept-card,
+  .cmc-objectives,
+  .cmc-feedback {
+    padding: 18px;
+  }
+  .cmc-block-trigger {
+    padding-inline: 16px;
   }
   .page-footer {
     margin-top: 20px;

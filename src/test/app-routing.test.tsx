@@ -21,13 +21,18 @@ describe("App routing", () => {
   });
   it("uses repository-prefixed directory URLs for every static page", () => {
     vi.stubEnv("BASE_URL", "/smts-study/");
-    for (const path of ["/", "/quiz", "/checklist"]) {
+    for (const path of ["/", "/quiz", "/checklist", "/cmc", "/cmc/exam"]) {
       const expectedPath = `/smts-study${path === "/" ? "/" : `${path}/`}`;
       const history = createMemoryHistory({ initialEntries: [expectedPath] });
       const router = getRouter();
       router.update({ history, context: { queryClient: new QueryClient() } });
-      expect(router.matchRoutes(router.latestLocation.pathname).at(-1)?.routeId).toBe(path);
+      expect(router.matchRoutes(router.latestLocation.pathname).at(-1)?.routeId).toBe(path === "/cmc" ? "/cmc/" : path);
       expect(router.buildLocation({ to: path }).publicHref).toBe(expectedPath);
     }
+  });
+  it("routes an individual CMC module number", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    const matches = router.matchRoutes("/cmc/1/");
+    expect(matches.at(-1)?.routeId).toBe("/cmc/$moduleNumber");
   });
 });
