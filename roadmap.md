@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Rewrite all 48 Skill Card questions as context-rich “what next” clinical vignettes, preserve one question per card and verify every citation, explanation, saved session and mobile flow.
 - [x] Add scenario topics, four-option remediation, per-topic progress, missed-question review and source-specific Skill Card links; preserve flashcards and old scores.
 - [x] Complete the scenario bank with exactly one source-reviewed question for each of the 40 guideline sections and 48 Skill Cards (88 total); retain one question per existing topic, recover saved sessions after duplicate removal, and verify citations, mobile flows and tests.
 - [x] Explicitly pin GitHub Pages asset and PWA paths to the exact repository spelling and remove the workflow path override; verify live CSS and JavaScript links.

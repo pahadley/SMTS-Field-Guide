@@ -21,6 +21,17 @@ describe("Source-derived scenario bank", () => {
       expect(question.options[question.answer]).toBeDefined();
     }
   });
+  it("gives every Skill Card question clinical context and asks for the next action", () => {
+    const skillQuestions = scenarioQuestions.filter((question) => question.topicId.startsWith("skill:"));
+    expect(skillQuestions).toHaveLength(48);
+    for (const question of skillQuestions) {
+      expect(question.prompt).toBe("What should you do next?");
+      expect(question.scenario.length).toBeGreaterThan(150);
+      expect(question.scenario).not.toContain("reached step");
+      expect(question.options[question.answer]?.when.startsWith("Now. ")).toBe(true);
+      expect(question.explanation).toContain("next step");
+    }
+  });
   it("grounds every intervention rationale in the actual source catalog", () => {
     for (const question of scenarioQuestions) {
       for (const option of question.options) {

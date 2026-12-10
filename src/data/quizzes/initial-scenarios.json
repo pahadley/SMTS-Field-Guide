@@ -360,13 +360,13 @@
     "id": "tccc-skill-TCCC-CMC-SC-01-1",
     "source": "tccc",
     "topicId": "skill:TCCC-CMC-SC-01",
-    "scenario": "You are performing one-handed windlass tourniquet application during Care Under Fire. The band is positioned but has slack; it has not yet been fastened or twisted.",
-    "prompt": "Which action does step 04a require?",
+    "scenario": "During Care Under Fire, you are applying a windlass tourniquet one-handed to a casualty with life-threatening extremity bleeding. The tourniquet is positioned high on the limb over the uniform, but the band still has slack and has not been fastened or twisted.",
+    "prompt": "What should you do next?",
     "options": [
       {
         "text": "Pull all slack through the routing buckle before fastening the band and twisting the windlass.",
-        "what": "Taking slack out of the tourniquet band.",
-        "when": "Before fastening the band back on itself and twisting the windlass rod.",
+        "what": "Ensure — One-Handed (Windlass) Tourniquet Application.",
+        "when": "Now. All slack must be pulled through the routing buckle before the band is fastened and the windlass is twisted.",
         "citation": {
           "source": "tccc",
           "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-01, 4 May 2021",
@@ -380,8 +380,8 @@
       },
       {
         "text": "Fasten the band back on itself around the limb, avoiding the windlass rod clips.",
-        "what": "Securing the self-adhering band around the limb.",
-        "when": "After pulling slack through the buckle and before twisting the windlass.",
+        "what": "Fasten — One-Handed (Windlass) Tourniquet Application.",
+        "when": "After pulling slack through the buckle and before twisting the windlass. This is not the next action for the situation described.",
         "citation": {
           "source": "tccc",
           "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-01, 4 May 2021",
@@ -395,8 +395,8 @@
       },
       {
         "text": "Twist the rod until bleeding has stopped.",
-        "what": "Tightening the windlass to stop bleeding.",
-        "when": "After the band is positioned, its slack removed and it is fastened; the card states steps 1–5 should be completed in under 1 minute.",
+        "what": "Twist — One-Handed (Windlass) Tourniquet Application.",
+        "when": "After the band is positioned, its slack removed and it is fastened; the card states steps 1–5 should be completed in under 1 minute. This is not the next action for the situation described.",
         "citation": {
           "source": "tccc",
           "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-01, 4 May 2021",
@@ -410,8 +410,8 @@
       },
       {
         "text": "Lock the windlass rod in place with the windlass clip.",
-        "what": "Securing the tightened windlass rod.",
-        "when": "After twisting the rod until bleeding has stopped.",
+        "what": "Lock — One-Handed (Windlass) Tourniquet Application.",
+        "when": "After twisting the rod until bleeding has stopped. This is not the next action for the situation described.",
         "citation": {
           "source": "tccc",
           "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-01, 4 May 2021",
@@ -425,6 +425,6 @@
       }
     ],
     "answer": 0,
-    "explanation": "Step 04a requires removing all slack before fastening or twisting. The other actions are real later steps, not substitutes for taking out slack."
+    "explanation": "All slack must be pulled through the routing buckle before the band is fastened and the windlass is twisted. The other choices are source-carded alternatives or actions, but they do not match the next step for this situation."
   }
 ]
