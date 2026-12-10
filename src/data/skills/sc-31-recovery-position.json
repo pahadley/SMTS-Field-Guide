@@ -1,0 +1,70 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-31-REC",
+    "marchCategory": "A",
+    "marchLabel": "Airway",
+    "title": "Recovery Position",
+    "indication": "Placing a casualty in the recovery position",
+    "equipment": [
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "sourceImage": "/__l5e/assets-v1/8c712e3a-bb1c-47d1-97d7-2a5b1b2222ac/skill-recovery-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/8c712e3a-bb1c-47d1-97d7-2a5b1b2222ac/skill-recovery-page-1.jpg"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Position",
+        "instruction": "POSITION casualty supine (on their back) without causing any further injuries.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist."
+      },
+      {
+        "step": "02",
+        "title": "Pick up",
+        "instruction": "Gently PICK UP the casualty’s arm (nearer to you) and PLACE casualty’s arm at right angle to the body, bent at the elbow with the hand pointing upward."
+      },
+      {
+        "step": "03",
+        "title": "Grasp",
+        "instruction": "Using your hand closer to the casualty’s head, GRASP the casualty’s other arm and PLACE the back of casualty’s hand against the opposite cheek (for example, against the left cheek if it is the casualty’s right hand).",
+        "image": "/__l5e/assets-v1/821cf59c-8f21-4cef-b112-0cbc615a3323/skill-recovery-step-01.webp"
+      },
+      {
+        "step": "04",
+        "title": "Guide",
+        "instruction": "Keep your hand there to GUIDE and SUPPORT the casualty’s head as you roll them over."
+      },
+      {
+        "step": "05",
+        "title": "Reach across",
+        "instruction": "Use your other arm to REACH ACROSS to the casualty’s knee that is further from you, and PULL casualty’s knee up so that the leg is bent and foot rests on its side."
+      },
+      {
+        "step": "06",
+        "title": "Pull",
+        "instruction": "Gently PULL the casualty’s knee toward you so the casualty rolls over onto their side facing you.",
+        "image": "/__l5e/assets-v1/cbc2debc-8404-4d8a-a91b-54ee07830ae8/skill-recovery-step-02.webp",
+        "warning": "NOTE: The casualty’s body weight should help them roll over easily."
+      },
+      {
+        "step": "07",
+        "title": "Move",
+        "instruction": "MOVE bent leg that is nearer to you, in front of the casualty’s body so that it is resting on the floor.",
+        "warning": "NOTE: This position will help to balance the casualty."
+      },
+      {
+        "step": "08",
+        "title": "Raise",
+        "instruction": "Gently RAISE the casualty’s chin to tilt their head back slightly.",
+        "warning": "NOTE: This will open up their airway and help the casualty to breathe."
+      },
+      {
+        "step": "09",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on the DD Form 1380 TCCC Casualty Card and attach it to the casualty."
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-31, 22 APR 2021"
+  }
+]

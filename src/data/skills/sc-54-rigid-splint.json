@@ -1,0 +1,114 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-54",
+    "marchCategory": "S",
+    "marchLabel": "Splinting",
+    "title": "Rigid Splint Instruction",
+    "indication": "Fracture immobilization",
+    "equipment": [
+      "Rigid splinting material (boards, rigid poles, folded cardboard)",
+      "Padding materials",
+      "Cravats, cloth strips or elastic bandages",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "sourceImage": "/__l5e/assets-v1/3fbbb4f3-20ae-41f3-afdc-3557ff805018/skill-rigid-splint-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/3fbbb4f3-20ae-41f3-afdc-3557ff805018/skill-rigid-splint-page-1.jpg",
+      "/__l5e/assets-v1/f0897aa2-a3fb-4976-9207-deb66972164a/skill-rigid-splint-page-2.jpg"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Identify",
+        "instruction": "IDENTIFY the location of the fracture and place the extremity in a neutral position or position of function.",
+        "image": "/__l5e/assets-v1/89a78998-3a69-4e3d-b61a-96e309e44474/skill-rigid-splint-step-01.webp",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver (CLS) is available, direct them to assist. STEP 1 NOTE: Direct the CLS or other first responder to manually stabilize the fracture site (without gross movement), when appropriate."
+      },
+      {
+        "step": "02",
+        "title": "Assess",
+        "instruction": "ASSESS pulse, motor, and sensory (PMS) function distal to fracture.",
+        "image": "/__l5e/assets-v1/37bb053e-f505-4f9e-85b4-c3fa158a42e8/skill-rigid-splint-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Remove",
+        "instruction": "REMOVE jewelry, watch, clothing, and/or boots as the situation dictates.",
+        "image": "/__l5e/assets-v1/50292af2-f347-4503-990a-a7c50a9b83a4/skill-rigid-splint-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Ensure",
+        "instruction": "ENSURE that any open injuries are bandaged and bleeding has been controlled.",
+        "image": "/__l5e/assets-v1/0c776c1c-4f67-4cb3-bad8-4855dbaa8510/skill-rigid-splint-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Select",
+        "instruction": "SELECT the proper splinting material (e.g., boards, rigid poles, folded cardboard, padding materials and material to secure the splint to the extremity).",
+        "image": "/__l5e/assets-v1/d52868ba-3488-41be-8a1b-4d47bf82d76c/skill-rigid-splint-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Measure",
+        "instruction": "MEASURE AND SHAPE the splint(s) on the uninjured extremity.",
+        "image": "/__l5e/assets-v1/7fd87e1d-4665-4d80-9366-3bcb51a7a302/skill-rigid-splint-step-06.webp"
+      },
+      {
+        "step": "07",
+        "title": "Apply",
+        "instruction": "APPLY the splint(s) to the injured extremity with the limb in a position of function (a normal resting position), avoiding gross movement if possible.",
+        "image": "/__l5e/assets-v1/f8880dd3-d34c-4db7-b907-efa26a4484de/skill-rigid-splint-step-07.webp"
+      },
+      {
+        "step": "08",
+        "title": "Lightly pad",
+        "instruction": "LIGHTLY PAD all gaps within the splint, filling voids and protecting bony prominences, to make it more comfortable.",
+        "image": "/__l5e/assets-v1/8c203826-e7f9-4081-bcfc-d142d14b8570/skill-rigid-splint-step-08.webp"
+      },
+      {
+        "step": "09",
+        "title": "Tie",
+        "instruction": "TIE cravats or cloth strips (and ensure that knots are tied over splinting material, not on the arm) or wrap elastic bandages around the splint to secure it in place.",
+        "image": "/__l5e/assets-v1/ecb8c1b9-84ac-452c-b22f-202c8dfaef02/skill-rigid-splint-step-09.webp",
+        "warning": "STEP 9 NOTE: When using cravats, one must be placed proximal and the other distal to the fracture (if possible), understanding that in the case of a very proximal or distal fracture, this might not be possible."
+      },
+      {
+        "step": "10",
+        "title": "Tuck",
+        "instruction": "TUCK in the ends of the cravats so that they will not get caught on obstacles during movement.",
+        "image": "/__l5e/assets-v1/0d049779-ce2e-42d7-b614-3fc5f89f5658/skill-rigid-splint-step-10.webp"
+      },
+      {
+        "step": "11",
+        "title": "Ensure",
+        "instruction": "ENSURE the joints above and below the fracture are immobilized in the splint whenever possible.",
+        "image": "/__l5e/assets-v1/4ba40125-82e5-4781-b682-8906701e4556/skill-rigid-splint-step-11.webp"
+      },
+      {
+        "step": "12",
+        "title": "Secure",
+        "instruction": "SECURE the entire injured extremity (when appropriate). For example, a sling and swathe may be indicated to keep an arm fracture stabilized during transport.",
+        "image": "/__l5e/assets-v1/a5ab2959-f2a0-4efe-9b2a-c13d9d27e7ff/skill-rigid-splint-step-12.webp",
+        "warning": "NOTE: During movement, litter straps may keep the extremity from moving, but ensure the strap does not apply pressure directly on the fracture site."
+      },
+      {
+        "step": "13",
+        "title": "Reassess",
+        "instruction": "REASSESS PMS (if PMS is no longer palpable, loosen the splint, reposition, and reapply the splint)."
+      },
+      {
+        "step": "14",
+        "title": "Administer",
+        "instruction": "ADMINISTER pain medications as needed and antibiotics for any open fracture(s)."
+      },
+      {
+        "step": "15",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/7d1cde2b-57c4-4f20-a515-772584defe15/skill-rigid-splint-step-13.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-54, 22 APR 25"
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "skillId": "TCCC-CMC-M18-13",
+    "marchCategory": "W",
+    "marchLabel": "Wounds",
+    "title": "Rule of Nines",
+    "indication": "Estimating burned total body surface area (TBSA)",
+    "equipment": [],
+    "sourceImage": "/__l5e/assets-v1/c7ba3237-e101-4f52-9bc6-ae5d7a8ba6bb/skill-rule-of-nines-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/c7ba3237-e101-4f52-9bc6-ae5d7a8ba6bb/skill-rule-of-nines-page-1.jpg"
+    ],
+    "steps": [
+      {
+        "step": "1",
+        "title": "Nine-percent areas",
+        "instruction": "11 areas that each have 9% body surface area (head, upper extremities, front and backs of lower extremities, and front and back of the torso having TWO 9% areas).",
+        "image": "/__l5e/assets-v1/74a29790-9278-4ad1-a338-b6712344cfa0/skill-rule-of-nines-step-01.webp"
+      },
+      {
+        "step": "2",
+        "title": "Palm size",
+        "instruction": "Palm size represents ~1%."
+      },
+      {
+        "step": "3",
+        "title": "Estimate",
+        "instruction": "Estimate/round up to nearest 10%."
+      },
+      {
+        "step": "4",
+        "title": "Half areas",
+        "instruction": "If half of the front or rear area is burned, the area would be half of the area value. Estimation Example: Half of the front upper/lower extremity is 4.5%. Half of the front upper/lower torso is 9%."
+      },
+      {
+        "step": "5",
+        "title": "Exclude first-degree",
+        "instruction": "DO NOT include first-degree wounds in this assessment."
+      }
+    ],
+    "citation": "CMC TCCC Module 18: Burns, slide 13 (Defense Health Agency, Joint Trauma System)"
+  }
+]

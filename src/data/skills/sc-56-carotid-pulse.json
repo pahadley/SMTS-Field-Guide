@@ -1,0 +1,59 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-56-CAROTID",
+    "marchCategory": "C",
+    "marchLabel": "Circulation",
+    "title": "Carotid Pulse Assessment",
+    "indication": "Pulse rate at the neck",
+    "equipment": [
+      "Timing device",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "sourceImage": "/__l5e/assets-v1/32920b66-2bef-46ed-8324-5b7e89e39bb3/skill-pulse-page-3.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/32920b66-2bef-46ed-8324-5b7e89e39bb3/skill-pulse-page-3.jpg",
+      "/__l5e/assets-v1/6b59601f-38b1-4475-b081-534398c399b8/skill-pulse-page-1.jpg"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Align",
+        "instruction": "ALIGN the middle and index fingers of your dominant hand.",
+        "image": "/__l5e/assets-v1/5b143217-6dca-4691-bebb-bb733ead781b/skill-carotid-step-01.webp",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist."
+      },
+      {
+        "step": "02",
+        "title": "Place",
+        "instruction": "PLACE your middle and index finger on the side of the casualty’s neck, to the side of the trachea, to find the carotid artery.",
+        "image": "/__l5e/assets-v1/ca4cb5a0-ef01-45a0-a6ec-78f32a5e949e/skill-carotid-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Press",
+        "instruction": "Press your fingers into the hollow space to feel the carotid artery beneath the skin.",
+        "image": "/__l5e/assets-v1/4004be09-98ba-429c-9df6-06156af728d5/skill-carotid-step-03.webp",
+        "warning": "STEP 3 NOTE: If you cannot feel the pulse, press a little harder, being careful not to hurt the casualty. STEP 3 CAUTION: Be careful not to press too hard over the carotid artery, as this can cause the casualty to become lightheaded."
+      },
+      {
+        "step": "04",
+        "title": "Count",
+        "instruction": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+        "image": "/__l5e/assets-v1/cd136093-4795-41b8-8434-a4790b68d938/skill-carotid-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Multiply",
+        "instruction": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+        "image": "/__l5e/assets-v1/d7e3bdd2-4ffb-4e7c-ba36-52e83f9bd834/skill-carotid-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/31d7139a-3add-45de-9e2b-198b1a037104/skill-carotid-step-06.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-56, 30 AUG 2025"
+  }
+]

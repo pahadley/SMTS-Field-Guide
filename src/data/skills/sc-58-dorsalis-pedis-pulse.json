@@ -1,0 +1,72 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-58",
+    "marchCategory": "C",
+    "marchLabel": "Circulation",
+    "title": "Dorsalis Pedis Pulse Assessment",
+    "indication": "Pulse rate at the top of the foot",
+    "equipment": [
+      "Timing device",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "sourceImage": "/__l5e/assets-v1/82d0e236-1356-4cf0-bdc0-604cfd3c349b/skill-pulse-page-5.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/82d0e236-1356-4cf0-bdc0-604cfd3c349b/skill-pulse-page-5.jpg",
+      "/__l5e/assets-v1/6b59601f-38b1-4475-b081-534398c399b8/skill-pulse-page-1.jpg"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Remove",
+        "instruction": "REMOVE the casualty’s boot and sock.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist."
+      },
+      {
+        "step": "02",
+        "title": "Align",
+        "instruction": "ALIGN the middle and index fingers of your dominant hand.",
+        "image": "/__l5e/assets-v1/3c9ff148-e0fa-4851-97d0-3e7188aa6212/skill-dorsalis-step-01.webp"
+      },
+      {
+        "step": "03",
+        "title": "Foot facing up",
+        "instruction": "Have the top of the casualty’s FOOT FACING UP.",
+        "image": "/__l5e/assets-v1/0e7a65a8-0ba8-4842-a0e8-c7ed19a4f0ff/skill-dorsalis-step-02.webp",
+        "warning": "NOTE: In this position, you should see an elevated arch underneath the skin on the top of the foot."
+      },
+      {
+        "step": "04",
+        "title": "Place",
+        "instruction": "PLACE fingers just lateral to the extensor tendon (the firm ridge formed by the extensor tendon) of the great toe.",
+        "image": "/__l5e/assets-v1/f1af8a35-499a-4ec1-81cb-1caf731e00f1/skill-dorsalis-step-03.webp",
+        "warning": "STEP 4 NOTE: A hollow soft spot should be felt. STEP 4 NOTE: If you cannot feel a pulse, move fingers more laterally until they reach a softer area."
+      },
+      {
+        "step": "05",
+        "title": "Press",
+        "instruction": "PRESS your fingers into the hollow space to feel the dorsalis pedis artery beneath the skin.",
+        "image": "/__l5e/assets-v1/3a2bb555-0e11-4d20-ac73-66a22391b31b/skill-dorsalis-step-04.webp",
+        "warning": "STEP 5 NOTE: (a) If you cannot feel the pulse, press a little harder, being careful not to hurt the casualty. (b) If you are still having trouble locating the dorsalis pedis artery, slide your fingers up and along the ligament until you reach the base of the ankle. (c) At the point where the hollow space meets the foot bones, the pulse is easier to feel. (d) Press your fingers into the hollow space to feel the dorsalis pedis artery beneath the skin."
+      },
+      {
+        "step": "06",
+        "title": "Count",
+        "instruction": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+        "image": "/__l5e/assets-v1/502a8b7a-8d0a-4643-88a0-253a8a081c71/skill-dorsalis-step-05.webp"
+      },
+      {
+        "step": "07",
+        "title": "Multiply",
+        "instruction": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+        "image": "/__l5e/assets-v1/cf51b787-79cc-46eb-987e-da24641d14b9/skill-dorsalis-step-06.webp"
+      },
+      {
+        "step": "08",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/08b40a0d-018f-446d-a961-6986cc6cf7c1/skill-dorsalis-step-07.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-58, 30 AUG 2025"
+  }
+]

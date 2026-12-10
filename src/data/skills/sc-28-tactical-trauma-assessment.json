@@ -1,0 +1,94 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-28-TTA",
+    "marchCategory": "E",
+    "marchLabel": "Evacuation & Documentation",
+    "title": "Tactical Trauma Assessment Guide (TTA)",
+    "indication": "Assessment of a casualty during Tactical Field Care, in MARCH PAWS order",
+    "equipment": [],
+    "sourceImage": "/__l5e/assets-v1/3ed9e274-51a8-4b47-938a-6e06215ed77f/skill-tta-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/3ed9e274-51a8-4b47-938a-6e06215ed77f/skill-tta-page-1.jpg",
+      "/__l5e/assets-v1/34fe646a-263d-4787-b50d-631e2dfa092f/skill-tta-page-2.jpg",
+      "/__l5e/assets-v1/bbb1823c-fafa-410a-ada3-1409101e6669/skill-tta-page-3.jpg",
+      "/__l5e/assets-v1/0005a082-4ba5-46c1-a304-cf987e126eb7/skill-tta-page-4.jpg",
+      "/__l5e/assets-v1/adccba70-58a0-49b6-97d7-b34f0d7173a7/skill-tta-page-5.jpg",
+      "/__l5e/assets-v1/aedda0ff-73a5-455e-a20d-3b138ad9fb78/skill-tta-page-6.jpg",
+      "/__l5e/assets-v1/9a45199d-fd56-4edf-bd71-b7ed2f8566f3/skill-tta-page-7.jpg",
+      "/__l5e/assets-v1/35879a68-cbc5-4593-a7c6-79d0017c645a/skill-tta-page-8.jpg"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Care Under Fire / Care Under Threat",
+        "instruction": "Return fire and take cover – support establishment of fire superiority. Direct the casualty to remain engaged as a combatant, if appropriate; or to move to cover and apply self-aid, if able. Perform a casualty drag/carry to move an unresponsive or immobile casualty to cover or to a secure site as the tactical situation permits. Extract casualties from the burning source and move them to relative safety, stop the burning process as necessary. Address life-threatening bleeding: Apply high and tight limb tourniquet using the casualty’s Joint First Aid Kit and supplies. Stop life-threatening external hemorrhage if tactically feasible: a. Use a CoTCCC-recommended limb tourniquet. b. Apply the tourniquet over the uniform. c. Place the tourniquet clearly proximal to the bleeding site. d. If the bleeding site is not readily apparent, place the tourniquet high and tight. (Original page 1.)"
+      },
+      {
+        "step": "02",
+        "title": "TFC general actions",
+        "instruction": "Establish security perimeter/maintain tactical situational awareness. Triage casualties as required. Use body substance isolation precautions, if tactical situation permits. Communicate with casualty throughout the tactical trauma assessment process. FOLLOW THE MARCH PAWS sequence to perform the rest of the casualty assessment. (Original page 1.)"
+      },
+      {
+        "step": "03",
+        "title": "M – Assess and treat massive hemorrhage",
+        "instruction": "Assess for unrecognized hemorrhage and control all sources of bleeding. Apply a tourniquet directly to the skin, 2–3 inches above the bleeding site, if not previously done in CUF. If bleeding is not controlled with the first tourniquet, apply a second tourniquet side by side. Assess effectiveness of prior tourniquets; if bleeding continues, tighten or apply a second tourniquet side by side. Pack non-tourniquet wounds with Combat Gauze or another CoTCCC-recommended hemostatic adjunct. Hold pressure for a least 3 minutes when using a hemostatic dressing. Perform a blood sweep (neck, axillary, and inguinal regions, anterior and posterior trunk, and all extremities) to exclude unrecognized life-threatening bleeding sources. Apply junctional hemorrhage control techniques using a wound packing or a junctional tourniquet, when appropriate. Use wound closure device for appropriate external head and neck hemorrhage; avoid eye/eyelid and monitor airway if applied to the neck. Perform initial assessment for hemorrhagic shock (altered mental status in the absence of brain injury and/or weak or absent radial pulse) and consider immediate initiation of shock resuscitation effort. (Original page 2.)"
+      },
+      {
+        "step": "04",
+        "title": "A – Assess and secure the airway",
+        "instruction": "Assess for unobstructed airway. Prepare for possible direct airway intervention if traumatic airway obstruction or impending obstruction is present. Allow a conscious casualty to assume any position that best protects the airway, to include sitting up and/or leaning forward. Place unconscious casualty in the recovery position, head tilted back; chin away from chest. Use suction if available and appropriate. If previous measures are unsuccessful and airway obstruction is unmanageable, perform surgical cricothyroidotomy. Confirm airway placement with EtCO₂ capnography, if available. Reassess SpO₂, EtCO₂, and airway patency. Cervical spine stabilization is not necessary for casualties with only penetrating trauma. (Original page 2.)"
+      },
+      {
+        "step": "05",
+        "title": "R – Respiration",
+        "instruction": "Remove / open body armor as tactically feasibly. Inspect torso for wounds, front and back. Assess breathing and confirm pulse oximetry. Assess for signs of tension pneumothorax. Suspect tension pneumothorax with significant torso trauma or primary blast injury with respiratory distress, unilateral decreased breath sounds, hypoxia, shock, or traumatic arrest. Apply a vented chest seal to all open and/or sucking chest wounds. Use a non-vented chest seal, if a vented seal is unavailable. Perform needle decompression, NDC, for suspected tension pneumothorax. Use a 10-gauge or 14-gauge, 3.25-inch needle/catheter. Use the 5th ICS in the AAL or the 2nd ICS in the MCL. Reassess to confirm NDC was successful. Repeat NDC at the alternate site, if initial NDC fail. Consider decompression of the opposite side based on mechanism and finding. If impaired ventilation and uncorrected hypoxia are presented with SpO2 <90%, or <92% with moderate/severe TBI, consider a properly sized NPA and ventilate with a 1000mL BVM. Use continuous SpO2 and EtCO2 monitoring when available. (Original page 3.)"
+      },
+      {
+        "step": "06",
+        "title": "C – Assess circulation",
+        "instruction": "Assess for suspected pelvic fracture after severe blunt force or blast injury with one or more of the following: pelvic pain, major lower limb amputation or near amputation, physical exam findings suggestive of pelvic fracture, unconsciousness, or shock. Apply pelvic binder if indicated. Expose wound(s) and reassess prior tourniquets to determine if a tourniquet is still needed. Expose and clearly mark all tourniquets with time of application. Treat significant nonpulsatile bleeding with Combat Gauze or another CoTCCC-recommended hemostatic adjunct. Apply a pressure bandage. Reassess junctional wound packing, if present. Assess for hemorrhagic shock. Establish IV/IO access if casualty is in hemorrhagic shock, at significant risk of shock, or needs medications but cannot take them by mouth. Use 18-gauge IV or saline lock when feasible / Use IO if IV access is not quickly obtainable. Administer TXA 2 g slow IV/IO push as soon as possible, but not later than 3 hours after injury, when indicated. Administer blood products for hemorrhagic shock with fluid warmer when available. Give 1 g calcium after the first transfused blood product; reassess after each unit. Continue resuscitation until palpable radial pulse, improved mental status, or SBP of >100 mmHg is present. If shock does not respond to resuscitation, consider untreated tension pneumothorax. Treat refractory shock with repeat NDC, finger thoracostomy, or chest tube if trained and authorized. Consider decompression of the opposite side based on mechanism and findings. Reposition tourniquet directly to skin once effective reposition tourniquet is applied; confirm no bleeding and no distal pulse if there is no traumatic amputation. If bleeding persists or distal pulse remains, tighten the tourniquet or apply a second tourniquet side-by-side. Convert limb or junctional tourniquet to hemostatic or pressure dressing only if: casualty is not in shock; wound can be closely monitored; tourniquet is not controlling bleeding from an amputated extremity. NOTE: Do not remove a tourniquet in place more than 6 hours unless close monitoring and lab capability are available. (Original page 4.)"
+      },
+      {
+        "step": "07",
+        "title": "H – Hypothermia, head injury and eye injury",
+        "instruction": "PREVENT AND ACTIVELY/PASSIVELY TREAT HYPOTHERMIA: Take early steps to prevent heat loss. Minimize casualty exposure to the environment. Place insulation between the casualty and cold surfaces. Remove / replace wet clothing, if possible. Employ active warming measures, if available. Enclose the casualty with an exterior impermeable enclosure bag. Upgrade to well-insulated enclosure system when available. Warm IV/IO fluids if equipment is available. Protect from wind and precipitation. ASSESS FOR HEAD INJURY: Assess for signs and symptoms of head injury; suspect moderate/severe TBI if unable to follow simple commands after injury. If abnormal neuro exam cause is unclear, treat hemorrhagic shock first. Prevent secondary brain injury: maintain SpO2 ≥ 92%; target SBP >100 mmHg or normal radial pulse; if ventilating, target EtCO2 35 to 45 mmHg; if EtCO2 unavailable, ventilate 10 BPM. If no evidence of hemorrhage, administer 1 to 2 units of plasma, if available (NOTE: Plasma is not indicated for mild TBI/concussion). Reduce intracranial pressure: elevate head/torso >30° only if not in shock and tactically feasible; keep head forward; loosen cervical collar, if present; monitor for agitation. Treat suspected herniation (Signs: asymmetric or fixed/dilated pupils(s), or posturing): administer hypertonic saline, if indicated (NOTE: Do not use hypertonic saline prophylactically); manage penetrating TBI/Open skull fracture as treatable injury; do not pack wound, or close with staples or sutures. Reassess neurologic status every 5 to 10 minutes. ASSESS FOR EYE INJURY: Perform rapid visual acuity test and document findings. Cover eye with rigid eye shield, not a pressure patch. Administer ceftriaxone 2g IV/IM of cefadroxil 1g PO as soon as tactically feasible. (Original page 5.)"
+      },
+      {
+        "step": "08",
+        "title": "Reassess, monitor and P – Control pain",
+        "instruction": "COMMUNICATE casualty status to other medical personnel (as appropriate). Reassess prior interventions (M/A/R/C/H). PERFORM MARCH SEQUENCE IN THE CORRECT ORDER. INITIATE ELECTRONIC MONITORING if indicated and equipment is available. CONTROL PAIN: Check for drug allergy(ies) before administration. Administer analgesia appropriate to casualty status. Mission capable and able to take PO medication administer: CWMP (acetaminophen, meloxicam, and suzetrigine) analgesics. For non-mission capable and not able to stay in the fight administer: Ketamine 100mg IM or Ketamine 50mg IN or Ketamine 25mg IV/IO over 1 minute or Esketamine IN 14mg (1 spray) or 28mg (2 sprays) x 1. Repeat doses every 30 minutes as needed. Document a mental status exam using the AVPU method. Monitor airway, breathing, circulation, mentation, and pain response. Provide ventilatory support, if needed. Administer ondansetron for nausea or vomiting. NOTE: Avoid benzodiazepines with ketamine or esketamine. If partially dissociated, give more ketamine rather than benzodiazepine unless otherwise indicated. (Original page 6.)"
+      },
+      {
+        "step": "09",
+        "title": "A – Administer antibiotics",
+        "instruction": "Check for drug allergy(ies) before administration. Administer antibiotics for all open combat wounds and invasive procedures. If able to take PO meds: Cefadroxil 1 g once daily - preferred or Cephalexin 500mg every 6 hours - alternative. If unable to take PO meds (shock, unconsciousness): Ceftriaxone 2 g IV/IO or IM once daily. (Original page 6.)"
+      },
+      {
+        "step": "10",
+        "title": "W – Wounds: detailed and secondary assessment",
+        "instruction": "PERFORM A DETAILED EXAMINATION AND SECONDARY ASSESSMENT, if time and tactical situation permit. Reassess any and all medical interventions. Reassess known wounds and identify additional wounds. Assess for other wounds and, if indicated, apply dressing(s) for abdominal evisceration(s), dressing(s) to stump(s), dressing(s) to any impaled object(s). Monitor facial burns for inhalation injury and consider early airway intervention. Estimate TBSA using Rule of Nines. Cover burns with dry sterile dressings and prevent hypothermia. If burns are >20% TBSA, start fluid resuscitation when IV/IO access is established. Treat hemorrhagic shock before burn. Perform bilateral needle decompression of the chest for a casualty with torso trauma or polytrauma who have no pulse or respirations to ensure the casualty does not have a tension pneumothorax prior to discontinuation of care. (Original page 7.)"
+      },
+      {
+        "step": "11",
+        "title": "S – Splint fractures",
+        "instruction": "SPLINT ANY FRACTURES WITHOUT DISRUPTING ANY IMPALED OBJECTS: Splint fractures. Do not disrupt impaled objects. Recheck distal pulse, motor, and sensation. (Original page 7.)"
+      },
+      {
+        "step": "12",
+        "title": "Communicate",
+        "instruction": "Communicate with the casualty, if possible. Communicate with tactical leadership and report lines 3, 4, and 5 of the MEDEVAC report (if not already done). Communicate/transmit the MEDEVAC information with the evacuation system and arrange for Tactical Evacuation Care. Communicate with other medical providers and relay MIST report. (Original page 7.)"
+      },
+      {
+        "step": "13",
+        "title": "Prepare for evacuation",
+        "instruction": "Place and secure casualty on evacuation device, and attach DD FORM TCCC Casualty Card onto casualty if not done already. Secure all loose bandages, equipment, blankets, etc. Secure hypothermia prevention wraps/blankets/straps. Secure litter straps as required; consider additional padding, as needed. Provide instructions to ambulatory casualties, as needed. Stage casualties for evacuation and identified litter team(s). Maintain security/safety at the evacuation point. (Original page 8.)"
+      },
+      {
+        "step": "14",
+        "title": "Document",
+        "instruction": "DOCUMENT ALL FINDINGS AND TREATMENTS ON A DD FORM 1380 TCCC CASUALTY CARD and attach it to the casualty. (Original page 8.)"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 MAY 2026"
+  }
+]
