@@ -1,3 +1,5 @@
+import { Crosshair, Shield, Plane, Stethoscope, PawPrint } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import tcccPages from "./source-pages.json";
 import pccPages from "./pcc-source-pages.json";
 import tcccPdf from "@/assets/tccc-guidelines.pdf.asset.json";
@@ -16,6 +18,7 @@ export interface StudySource {
   readonly pages: ReadonlyArray<string>;
   readonly pdfUrl: string;
   readonly phases: ReadonlyArray<{ id: string; label: string; short: string }>;
+  readonly phaseIcons: ReadonlyArray<LucideIcon>;
   readonly protocols: ReadonlyArray<Protocol>;
   readonly questions: ReadonlyArray<Question>;
   readonly defaultPhase: string;
@@ -30,6 +33,7 @@ export const sources: Readonly<Record<SourceId, StudySource>> = {
     pages: tcccPages,
     pdfUrl: tcccPdf.url,
     phases,
+    phaseIcons: [Crosshair, Shield, Plane],
     protocols: guide,
     questions,
     defaultPhase: "fire",
@@ -42,6 +46,7 @@ export const sources: Readonly<Record<SourceId, StudySource>> = {
     pages: pccPages,
     pdfUrl: pccPdf.url,
     phases: pccPhases,
+    phaseIcons: [Crosshair, Stethoscope, PawPrint],
     protocols: pccGuide,
     questions: pccQuestions,
     defaultPhase: "foundations",

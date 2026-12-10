@@ -160,6 +160,7 @@ function Index() {
           <div className="mt-4">
             <PhaseTabs
               phases={source.phases}
+              icons={source.phaseIcons}
               value={phase}
               onChange={(next) => {
                 setPhases({ ...phases, [source.id]: next });

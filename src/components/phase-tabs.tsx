@@ -1,17 +1,18 @@
 import type { ReactElement } from "react";
-import { Shield, Crosshair, Plane } from "lucide-react";
+import { Shield } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
-
-const icons = [Crosshair, Shield, Plane];
 
 export function PhaseTabs({
   phases,
   value,
   onChange,
+  icons,
 }: {
   readonly phases: ReadonlyArray<{ id: string; label: string; short: string }>;
   readonly value: string;
   readonly onChange: (phase: string) => void;
+  readonly icons: ReadonlyArray<LucideIcon>;
 }): ReactElement {
   return (
     <div className="phase-bar" aria-label="Section group">
