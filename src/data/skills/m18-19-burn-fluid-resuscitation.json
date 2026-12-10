@@ -1,0 +1,49 @@
+[
+  {
+    "skillId": "TCCC-CMC-M18-19",
+    "marchCategory": "W",
+    "marchLabel": "Wounds",
+    "title": "Burn Fluid Resuscitation",
+    "indication": "Fluid resuscitation for burn casualties using the USAISR Rule of Ten",
+    "equipment": [
+      "IV/IO access",
+      "Lactated Ringer’s, normal saline, or Hextend®",
+      "Oral fluids when appropriate"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Initiate resuscitation",
+        "instruction": "Fluid resuscitation for burn casualties is guided by the USAISR Rule of Ten. For burns >20% TBSA, initiate fluid resuscitation as soon as IV/IO access is established.",
+        "image": "/__l5e/assets-v1/98ec08b4-d19c-4fa7-b970-089a652ba960/skill-burn-resuscitation-iv.webp",
+        "warning": "REMEMBER: If hemorrhagic shock is also present, resuscitation for hemorrhagic shock takes precedence over resuscitation for burn shock."
+      },
+      {
+        "step": "02",
+        "title": "Select fluid",
+        "instruction": "Use Lactated Ringer’s, normal saline, or Hextend®.",
+        "warning": "If Hextend is used, no more than 1000 ml should be given, followed by Lactated Ringer’s or normal saline as needed."
+      },
+      {
+        "step": "03",
+        "title": "Set initial rate",
+        "instruction": "Initial IV/IO fluid rate is %TBSA x 10 ml/hr for adults 40–80 kg."
+      },
+      {
+        "step": "04",
+        "title": "Adjust above 80 kg",
+        "instruction": "For every 10 kg ABOVE 80 kg, increase initial rate by 100 ml/hr."
+      },
+      {
+        "step": "05",
+        "title": "Consider oral fluids",
+        "instruction": "Consider using oral fluids for burns up to 30% TBSA if casualty is conscious and able to swallow."
+      }
+    ],
+    "citation": "CMC TCCC Module 18: Burns, slide 19",
+    "sourceImage": "/__l5e/assets-v1/eb747026-3bad-4fe6-b661-3a34e8015f8c/skill-burn-resuscitation-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/eb747026-3bad-4fe6-b661-3a34e8015f8c/skill-burn-resuscitation-page-1.jpg"
+    ]
+  }
+]

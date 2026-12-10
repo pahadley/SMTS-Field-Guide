@@ -8,7 +8,7 @@ describe("Skill cards", () => {
     expect(card?.steps.find((step) => step.step === "08")?.warning).toContain("Tactical Field Care");
   });
   it("loads all cards with their original branch steps and source pages", () => {
-    expect(skillCards.map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-01", "TCCC-CMC-SC-04", "TCCC-CMC-SC-10", "TCCC-CMC-SC-11", "TCCC-CMC-SC-12", "TCCC-CMC-SC-13", "TCCC-CMC-SC-14", "TCCC-CMC-SC-15", "TCCC-CMC-SC-26", "TCCC-CMC-SC-27", "TCCC-CMC-SC-28", "TCCC-CMC-SC-28-ABX", "TCCC-CMC-SC-29", "TCCC-CMC-SC-30", "TCCC-CMC-SC-31", "TCCC-CMC-SC-37", "TCCC-CMC-SC-40", "TCCC-CMC-SC-41", "TCCC-CMC-SC-42", "TCCC-CMC-SC-50", "TCCC-CMC-SC-60", "TCCC-CMC-SC-66", "TCCC-CMC-SC-66-CRIC", "TCCC-CMC-SC-67"]);
+    expect(skillCards.map((card) => card.skillId)).toEqual(["TCCC-CMC-M18-19", "TCCC-CMC-SC-01", "TCCC-CMC-SC-04", "TCCC-CMC-SC-10", "TCCC-CMC-SC-11", "TCCC-CMC-SC-12", "TCCC-CMC-SC-13", "TCCC-CMC-SC-14", "TCCC-CMC-SC-15", "TCCC-CMC-SC-15-CCP", "TCCC-CMC-SC-26", "TCCC-CMC-SC-27", "TCCC-CMC-SC-27-HT", "TCCC-CMC-SC-28", "TCCC-CMC-SC-28-ABX", "TCCC-CMC-SC-29", "TCCC-CMC-SC-30", "TCCC-CMC-SC-31", "TCCC-CMC-SC-37", "TCCC-CMC-SC-40", "TCCC-CMC-SC-41", "TCCC-CMC-SC-42", "TCCC-CMC-SC-42-ELDON", "TCCC-CMC-SC-50", "TCCC-CMC-SC-52", "TCCC-CMC-SC-60", "TCCC-CMC-SC-61", "TCCC-CMC-SC-66", "TCCC-CMC-SC-66-CRIC", "TCCC-CMC-SC-67"]);
     expect(getSkillCard("TCCC-CMC-SC-12")?.steps.map((step) => step.step)).toContain("09b");
     expect(getSkillCard("TCCC-CMC-SC-13")?.sourcePages).toHaveLength(2);
   });
@@ -19,9 +19,17 @@ describe("Skill cards", () => {
     expect(getSkillCard("TCCC-CMC-SC-15")?.steps).toHaveLength(12);
     expect(getSkillCard("TCCC-CMC-SC-42")?.steps).toHaveLength(13);
   });
+  it("loads the airway, blood typing, burn and CCP additions", () => {
+    expect(getSkillCard("TCCC-CMC-SC-27-HT")?.steps.every((step) => step.image !== undefined)).toBe(true);
+    expect(getSkillCard("TCCC-CMC-SC-61")?.steps.every((step) => step.image !== undefined)).toBe(true);
+    expect(getSkillCard("TCCC-CMC-SC-42-ELDON")?.steps).toHaveLength(16);
+    expect(getSkillCard("TCCC-CMC-SC-52")?.steps).toHaveLength(12);
+    expect(getSkillCard("TCCC-CMC-SC-15-CCP")?.sourcePages).toHaveLength(3);
+    expect(getSkillCard("TCCC-CMC-M18-19")?.steps).toHaveLength(5);
+  });
   it("filters by MARCH category and search text", () => {
     expect(filterSkillCards("M", "")).toHaveLength(9);
-    expect(filterSkillCards("A", "").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-28", "TCCC-CMC-SC-29", "TCCC-CMC-SC-66-CRIC", "TCCC-CMC-SC-67"]);
+    expect(filterSkillCards("A", "").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-27-HT", "TCCC-CMC-SC-28", "TCCC-CMC-SC-29", "TCCC-CMC-SC-61", "TCCC-CMC-SC-66-CRIC", "TCCC-CMC-SC-67"]);
     expect(filterSkillCards("all", "windlass clip").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-01", "TCCC-CMC-SC-04"]);
   });
 });

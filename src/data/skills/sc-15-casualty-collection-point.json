@@ -1,0 +1,50 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-15-CCP",
+    "marchCategory": "E",
+    "marchLabel": "Evacuation & Documentation",
+    "title": "Casualty Collection Point",
+    "indication": "Casualty collection point layouts for Tactical Field Care",
+    "equipment": [],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Linear – separate entry and exit",
+        "instruction": "Casualty Collection Point: Linear CCP with separate entry and exit points.",
+        "image": "/__l5e/assets-v1/4c76a696-28cf-43f7-bbac-ce6969e0a45d/skill-ccp-step-01.webp",
+        "warning": "NOTE: CCP layouts may vary depending on unit SOPs, mission, tactical situation, terrain, etc."
+      },
+      {
+        "step": "02",
+        "title": "Linear – shared entry and exit",
+        "instruction": "Casualty Collection Point: Linear CCP with shared entry and exit point.",
+        "image": "/__l5e/assets-v1/be18624d-1389-4209-9f9f-417d9abb06e4/skill-ccp-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Triangular – shared entry and exit",
+        "instruction": "Casualty Collection Point: Triangular CCP with shared entry and exit point.",
+        "image": "/__l5e/assets-v1/d291a15c-d2ce-4739-bc90-fc39426f5138/skill-ccp-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Building – rooms",
+        "instruction": "Casualty Collection Point: Building – Rooms.",
+        "image": "/__l5e/assets-v1/8d4eaa9e-baa2-4acb-99ae-ceae371a657f/skill-ccp-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Building – open hangar",
+        "instruction": "Casualty Collection Point: Building – Open hangar.",
+        "image": "/__l5e/assets-v1/f7974795-db6d-4b46-81ea-6092cbd64863/skill-ccp-step-05.webp"
+      }
+    ],
+    "citation": "CMC TCCC Module 4: Principles and Application of TFC, printed as TCCC-CMC-SC-15, 30 MAY 2026",
+    "sourceImage": "/__l5e/assets-v1/75c33930-8f72-45f1-b867-256775d3431b/skill-ccp-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/75c33930-8f72-45f1-b867-256775d3431b/skill-ccp-page-1.jpg",
+      "/__l5e/assets-v1/926e07f3-03d8-4e71-a153-67f0f12cbc32/skill-ccp-page-2.jpg",
+      "/__l5e/assets-v1/bba15cc5-d2d4-432a-9264-5408802ca05a/skill-ccp-page-3.jpg"
+    ]
+  }
+]

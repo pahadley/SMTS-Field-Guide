@@ -84,10 +84,12 @@ function SkillCardPage() {
         <div className="eyebrow mt-4">{card.marchCategory} · {card.marchLabel} · {card.skillId}</div>
         <h1 className="display-title mt-2 text-3xl">{card.title}</h1>
         <div className="skill-indication">{card.indication}</div>
-        <section className="mt-4 rounded-lg border border-border bg-card p-4">
-          <h2 className="eyebrow mb-2">Equipment</h2>
-          <ul className="grid gap-1">{card.equipment.map((item) => <li key={item}>☐ {item}</li>)}</ul>
-        </section>
+        {card.equipment.length === 0 ? null : (
+          <section className="mt-4 rounded-lg border border-border bg-card p-4">
+            <h2 className="eyebrow mb-2">Equipment</h2>
+            <ul className="grid gap-1">{card.equipment.map((item) => <li key={item}>☐ {item}</li>)}</ul>
+          </section>
+        )}
         <div className="mt-5 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
           <div className="phase-bar" role="group" aria-label="Step view">
             <button type="button" className="phase-button" data-active={view === "scroll"} aria-pressed={view === "scroll"} onClick={() => { setView("scroll"); }}>Scroll All Steps</button>

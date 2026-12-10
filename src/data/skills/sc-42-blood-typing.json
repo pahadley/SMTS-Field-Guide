@@ -1,0 +1,122 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-42-ELDON",
+    "marchCategory": "C",
+    "marchLabel": "Circulation",
+    "title": "Tactical Field Care Blood Typing Instruction",
+    "indication": "Eldon blood typing for donor and/or recipient",
+    "equipment": [
+      "Water source (e.g., canteen with water)",
+      "Eldon Blood Typing Kit: lancet, alcohol pad, water dropper, instruction card (EldonCard® chart), EldonSticks (four or more), and plastic cover",
+      "Appropriate personal protective equipment (e.g., gloves)",
+      "Sharps container",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Gather equipment",
+        "instruction": "GATHER THE EQUIPMENT NEEDED: (a) A water source (e.g., canteen with water). (b) Eldon Blood Typing Kit: lancet, alcohol pad, water dropper, instruction card (EldonCard® chart), EldonSticks (four or more), and plastic cover. (c) Appropriate personal protective equipment (e.g., gloves).",
+        "image": "/__l5e/assets-v1/d6add03a-c8df-4623-ba29-89f0cb407778/skill-blood-typing-step-01.webp",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist."
+      },
+      {
+        "step": "02",
+        "title": "Inspect kit",
+        "instruction": "INSPECT Eldon Blood Typing Kit/EldonCard for: (a) Physical appearance. (b) Expiration dates. (c) Contents.",
+        "image": "/__l5e/assets-v1/b0963cce-c97b-4707-87ff-66055771ce66/skill-blood-typing-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Document information",
+        "instruction": "DOCUMENT donor and/or recipient information on EldonCard: (a) Name. (b) Address. (c) Birthdate. (d) Date. (e) Donor’s/recipient’s signature.",
+        "image": "/__l5e/assets-v1/426a2544-09c9-49c8-894e-7e8af81770a2/skill-blood-typing-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Fill dropper",
+        "instruction": "LOCATE, secure, and fill water dropper.",
+        "image": "/__l5e/assets-v1/d6d35f40-cd48-4233-b5e4-0518c5cf1a11/skill-blood-typing-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Add water",
+        "instruction": "PLACE one drop of water in each circle of the EldonCard."
+      },
+      {
+        "step": "06",
+        "title": "Disinfect",
+        "instruction": "Using an alcohol pad, DISINFECT the donor’s/recipient’s fingertip (preferably their nondominant hand).",
+        "image": "/__l5e/assets-v1/37e5bbcd-28e1-49d9-8c6c-e23765c80908/skill-blood-typing-step-06.webp"
+      },
+      {
+        "step": "07",
+        "title": "Uncap lancet",
+        "instruction": "LOCATE and uncap lancet by twisting off the protective cap.",
+        "image": "/__l5e/assets-v1/c8f77b9b-3601-4e6b-b9f5-deb50d3f5608/skill-blood-typing-step-07.webp"
+      },
+      {
+        "step": "08",
+        "title": "Draw blood",
+        "instruction": "FIRMLY PRESS the lancet into the fleshy portion of donor’s/recipient’s fingertip to draw blood and dispose of lancet in sharps container.",
+        "image": "/__l5e/assets-v1/8313640b-7cbf-4f8c-9b9a-66c154a4f08c/skill-blood-typing-step-08.webp"
+      },
+      {
+        "step": "09",
+        "title": "Collect blood",
+        "instruction": "SQUEEZE THE FINGERTIP at the puncture site, use one of the EldonSticks to scoop up a small amount of the donor’s blood.",
+        "image": "/__l5e/assets-v1/4786db7b-3f26-45fb-926c-9088bbe311ec/skill-blood-typing-step-09.webp"
+      },
+      {
+        "step": "10",
+        "title": "Mix blood and water",
+        "instruction": "PLACE blood from the EldonStick within the first circle on the EldonCard and mix with the drop of water, spreading it out all the way to the edge of the circle.",
+        "image": "/__l5e/assets-v1/8a10ed88-17b2-477d-8f75-5a8639ae3f94/skill-blood-typing-step-10.webp",
+        "warning": "STEP 10 NOTE: Mix for approximately 10 seconds. STEP 10 NOTE: Repeat steps 9–10 three more times, once for each circle of the EldonCard. STEP 10 NOTE: Use a new EldonStick for each circle; do not reuse the EldonSticks, or it will invalidate the test by mixing reagents that are on the card and meant to be kept in each separate circle."
+      },
+      {
+        "step": "11",
+        "title": "Tilt card",
+        "instruction": "TILT THE CARD gently at each plane for 10 seconds. All four planes will be tilted for a total of 40 seconds to encourage mixing/agglutination.",
+        "image": "/__l5e/assets-v1/71571272-e061-43b1-8cfc-088debe8cd35/skill-blood-typing-step-11.webp"
+      },
+      {
+        "step": "12",
+        "title": "Locate chart",
+        "instruction": "After all four EldonSticks are used and blood is mixed with agents impregnated on the EldonCard, LOCATE the blood matching chart.",
+        "image": "/__l5e/assets-v1/92ff6f93-0064-46b4-96b1-dba58c113349/skill-blood-typing-step-12.webp"
+      },
+      {
+        "step": "13",
+        "title": "Compare circles",
+        "instruction": "COMPARE the four circles (anti-A, anti-B, anti-D, and control) on the EldonCard with the chart provided in the Eldon Blood Typing Kit, observing for either the presence or absence of agglutination.",
+        "image": "/__l5e/assets-v1/5ac35bc3-c385-4385-bfa0-d20edadce0f3/skill-blood-typing-step-13.webp",
+        "warning": "STEP 13 NOTE: Try to read the EldonCard while it is still wet. STEP 13 NOTE: The control circle should always have no agglutination or the test is invalid. If the pattern of agglutination on the EldonCard matches the pattern for an invalid test, the test should be repeated using a different Eldon Blood Typing Kit."
+      },
+      {
+        "step": "14",
+        "title": "Annotate blood type",
+        "instruction": "ANNOTATE A-B-O and Rh blood type on the EldonCard.",
+        "image": "/__l5e/assets-v1/c110b94f-81a2-4525-b026-a78d8a092ea1/skill-blood-typing-step-14.webp"
+      },
+      {
+        "step": "15",
+        "title": "Cover card",
+        "instruction": "PLACE the plastic cover over the used EldonCard and ensure it accompanies the DD 1380.",
+        "image": "/__l5e/assets-v1/f94ec2b2-b5a3-452c-ae25-e3b555b1017b/skill-blood-typing-step-15.webp"
+      },
+      {
+        "step": "16",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and attach to a DD Form 1380 TCCC Casualty Card for the recipient (if applicable).",
+        "image": "/__l5e/assets-v1/bb6c49cf-6817-4664-91e5-0e12d0d9c737/skill-blood-typing-step-16.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, printed as TCCC-CMC-SC-42, 30 APR 25",
+    "sourceImage": "/__l5e/assets-v1/b7abf87a-ea8f-40c2-a23f-d4e14e248d7d/skill-blood-typing-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/b7abf87a-ea8f-40c2-a23f-d4e14e248d7d/skill-blood-typing-page-1.jpg",
+      "/__l5e/assets-v1/d1f532c4-0e0c-4720-b297-ba488d7a15b4/skill-blood-typing-page-2.jpg"
+    ]
+  }
+]
