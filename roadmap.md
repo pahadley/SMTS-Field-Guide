@@ -1,4 +1,7 @@
 # Roadmap
+- [x] Add scenario topics, four-option remediation, per-topic progress, missed-question review and source-specific Skill Card links; preserve flashcards and old scores.
+- [x] Source-check 18 scenarios: three each for Care Under Fire, TCCC hemorrhage, TCCC airway, PCC airway, PCC pain and one-handed tourniquet application; verify phone and desktop flows and all 48 tests.
+- [ ] Complete source-reviewed three-question sets for the other 35 guideline sections and 47 Skill Cards; current scenario coverage is six of 88 topics, not the full requested quota.
 - [x] Explicitly pin GitHub Pages asset and PWA paths to the exact repository spelling and remove the workflow path override; verify live CSS and JavaScript links.
 - [x] Repair omitted Skill Card images in Pages downloads and offline precaching; all 653 assets download successfully, including the reported missing file, and all 40 tests pass.
 - [x] Audit the renamed GitHub Pages scope, repair offline asset matching, scope emitted JSON, prerender all Skill Cards and validate tests and preview navigation.

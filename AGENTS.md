@@ -39,6 +39,8 @@ use the editor.
 - Skill Cards load every Zod-validated JSON array in src/data/skills via import.meta.glob and are emitted as skill-data/ for precaching; adding a card needs no UI change. Step images are crops of the original card, hidden when missing.
 - Retain original source dosing-table and figure page images (source-page:N markers) alongside verified structured transcriptions; never rebuild doses from raw PDF text extraction.
 - Keep clinical content in a static source-derived catalog and reuse it across educational modes; a single clinical source prevents inconsistent rules.
+- Store clinical scenarios in validated modular JSON with four options and citations plus definitions and use contexts for every option; ship only source-checked topic sets and never fabricate missing clinical coverage.
+- Persist scenario answers and frozen review sessions in the shared progress record, keyed by source and topic, while retaining legacy quiz scores and independent flashcards; this prevents filter changes and reloads from losing learner progress.
 - Persist study progress through the shared provider in versioned, validated browser storage; separate quiz and flashcard sessions and key checklist completion by protocol so navigation never loses progress.
 - Highlight search matches in rendered Markdown text nodes, never source strings or HTML; this preserves clinical wording and formatting without treating queries as markup.
 - Generate the offline worker with VitePWA and register only through the guarded offline module; development and editor previews must never cache the app shell.

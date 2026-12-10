@@ -6,6 +6,7 @@ import { getSkillCard } from "@/data/skills";
 import type { SkillStep } from "@/data/skills";
 import { useStudy } from "@/components/study-context";
 import { appUrl } from "@/lib/app-url";
+import { scenarioQuestions } from "@/data/quizzes";
 
 export const Route = createFileRoute("/skills/$skillId")({
   loader: ({ params }) => {
@@ -134,9 +135,9 @@ function SkillCardPage() {
           </details>
         )}
         <p className="mt-4 text-xs text-muted-foreground">Source: {card.citation}</p>
-        <Link to="/quiz/" className="skill-quiz-link" onClick={() => { setSource("tccc"); }}>
+        {scenarioQuestions.some((question) => question.topicId === `skill:${card.skillId}`) ? <Link to="/quiz/" search={{ topic: `skill:${card.skillId}` }} className="skill-quiz-link" onClick={() => { setSource("tccc"); }}>
           <Brain className="size-5" />Practice Questions on This Topic
-        </Link>
+        </Link> : null}
       </div>
       {zoom === null ? null : (
         <div className="skill-zoom" role="dialog" aria-label="Zoomed image">

@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { emptyTraining, trainingSchema } from "./scenario-progress";
 
 const sessionSchema = z.object({
   index: z.number().int().nonnegative(),
@@ -22,6 +23,7 @@ const progressSchema = z.object({
   tccc: workspaceSchema,
   pcc: workspaceSchema,
   checklists: z.record(z.string(), z.array(z.number().int().nonnegative())),
+  training: trainingSchema.default(emptyTraining),
 });
 const legacySchema = workspaceSchema.extend({
   version: z.literal(1),
@@ -50,6 +52,7 @@ export function emptyProgress(): StudyProgress {
     tccc: emptyWorkspace("fire", "care-under-fire"),
     pcc: emptyWorkspace("foundations", "pcc-background"),
     checklists: {},
+    training: emptyTraining(),
   };
 }
 
