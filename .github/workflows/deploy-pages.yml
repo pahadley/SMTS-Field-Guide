@@ -40,7 +40,6 @@ jobs:
       - name: Build and validate repository-scoped pages and PWA
         env:
           GITHUB_PAGES: "true"
-          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
         run: |
           bun run build
           bun run pages:finalize

@@ -2,12 +2,8 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
 
-export function pagesBasePath(enabled: boolean, configuredPath?: string): string {
-  const base = enabled ? configuredPath ?? "/SMTS-Field-Guide/" : "/";
-  if (!base.startsWith("/") || !base.endsWith("/") || base.startsWith("//") || base.includes("..")) {
-    throw new Error("PAGES_BASE_PATH must be an absolute path ending in /");
-  }
-  return base;
+export function pagesBasePath(enabled: boolean): string {
+  return enabled ? "/SMTS-Field-Guide/" : "/";
 }
 
 export function pagesRoutes(): Array<string> {

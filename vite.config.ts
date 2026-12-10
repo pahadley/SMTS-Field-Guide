@@ -12,7 +12,7 @@ import { VitePWA } from "vite-plugin-pwa";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Plugin } from "vite";
-import { pagesAssetPattern, pagesBasePath, pagesNavigationPattern, pagesRoutes } from "./tools/pages-config";
+import { pagesAssetPattern, pagesNavigationPattern, pagesRoutes } from "./tools/pages-config";
 import { pagesAssets } from "./tools/pages-assets";
 
 const assets = pagesAssets().map((asset) => ({ url: asset.url, revision: null }));
@@ -20,7 +20,8 @@ const assets = pagesAssets().map((asset) => ({ url: asset.url, revision: null })
 const skillDataFiles = readdirSync("src/data/skills").filter((file) => file.endsWith(".json"));
 
 const githubPages = process.env["GITHUB_PAGES"] === "true";
-const base = pagesBasePath(githubPages, process.env["PAGES_BASE_PATH"]);
+// Keep the repository spelling explicit; workflow variables must not override it.
+const base = githubPages ? "/SMTS-Field-Guide/" : "/";
 
 // Baked into the bundle at build time so the footer date is identical on the
 // server and in the browser, and refreshes on every deploy.
@@ -71,6 +72,8 @@ export default defineConfig({
       skillDataAssets,
       ...(githubPages ? [pagesAssetPaths] : []),
       VitePWA({
+        base,
+        scope: base,
         outDir: githubPages ? ".output/public" : "dist/client",
         filename: "sw.js",
         registerType: "autoUpdate",

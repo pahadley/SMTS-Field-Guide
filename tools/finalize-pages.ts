@@ -6,7 +6,7 @@ import { pagesAssets } from "./pages-assets";
 // Fail deployment rather than publish a directory containing only JavaScript.
 await Promise.all(pagesRoutes().map(async (route): Promise<void> => {
   const html = await readFile(`.output/public${route === "/" ? "" : route}/index.html`, "utf8");
-  const base = pagesBasePath(true, process.env["PAGES_BASE_PATH"]);
+  const base = pagesBasePath(true);
   await Promise.all(Array.from(html.matchAll(/(?:src|href)="(\/[^"]*)"/gu), async (match): Promise<void> => {
     const url = match[1];
     if (url === undefined || !url.startsWith(base)) {
@@ -21,7 +21,7 @@ await access(".output/public/sw.js");
 await Promise.all(pagesAssets().map(async (asset): Promise<void> => {
   await access(`.output/public${asset.url}`);
 }));
-const base = pagesBasePath(true, process.env["PAGES_BASE_PATH"]);
+const base = pagesBasePath(true);
 const manifest = z.object({
   start_url: z.literal(base), scope: z.literal(base), id: z.literal(base),
   icons: z.array(z.object({ src: z.string().startsWith(base) })).min(2),

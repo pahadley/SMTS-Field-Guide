@@ -1,13 +1,13 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { skillCards } from "@/data/skills";
 import { pagesAssetPattern, pagesBasePath, pagesNavigationPattern, pagesRoutes } from "../../tools/pages-config";
 
 describe("Renamed GitHub Pages deployment", () => {
-  it("defaults Pages builds to the renamed repository without changing Lovable hosting", () => {
+  afterEach(() => { vi.unstubAllEnvs(); });
+  it("fixes Pages builds to the renamed repository without changing Lovable hosting", () => {
+    vi.stubEnv("PAGES_BASE_PATH", "/SMTS-Study-Companion/");
     expect(pagesBasePath(true)).toBe("/SMTS-Field-Guide/");
-    expect(pagesBasePath(false, "/SMTS-Field-Guide/")).toBe("/");
-    expect(pagesBasePath(true, "/")).toBe("/");
-    expect(() => pagesBasePath(true, "//SMTS-Field-Guide/")).toThrow();
+    expect(pagesBasePath(false)).toBe("/");
   });
   it("prerenders every individual Skill Card for direct links and refreshes", () => {
     const routes = pagesRoutes();

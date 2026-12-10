@@ -31,7 +31,7 @@ use the editor.
 
 ## Application architecture
 
-- Enable prerendered static output only for GITHUB_PAGES builds, derive URL scope from Pages configuration with the current repository as fallback, and materialize immutable asset pointers during CI; this preserves Lovable hosting while making Pages self-contained.
+- Enable prerendered static output only for GITHUB_PAGES builds, explicitly fix the repository scope in Vite and Pages validation without environment overrides, and materialize immutable assets during CI; this prevents mismatched asset paths while preserving Lovable hosting at root.
 - Use one asset inventory combining pointer files and Skill Card JSON image references for Pages downloads, precaching and final validation; some source cards reference immutable images without separate pointer files.
 - Discover all Skill Card static routes from their JSON and validate every output page and manifest scope before Pages deployment; direct links and refreshes must not depend on a 404 fallback.
 

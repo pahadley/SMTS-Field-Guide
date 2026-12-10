@@ -1,4 +1,5 @@
 # Roadmap
+- [x] Explicitly pin GitHub Pages asset and PWA paths to the exact repository spelling and remove the workflow path override; verify live CSS and JavaScript links.
 - [x] Repair omitted Skill Card images in Pages downloads and offline precaching; all 653 assets download successfully, including the reported missing file, and all 40 tests pass.
 - [x] Audit the renamed GitHub Pages scope, repair offline asset matching, scope emitted JSON, prerender all Skill Cards and validate tests and preview navigation.
 - [ ] Verify the renamed published site and installed offline operation after GitHub deploys these changes — the current live HTML and manifest still reference the old repository path.
