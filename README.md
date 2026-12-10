@@ -1,4 +1,4 @@
-# SMTS Study Companion
+# SMTS Field Guide
 
 Accountless TCCC study reference with on-device progress and offline support.
 

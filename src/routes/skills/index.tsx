@@ -6,9 +6,9 @@ import { filterSkillCards, marchFilters, skillCards } from "@/data/skills";
 export const Route = createFileRoute("/skills/")({
   head: () => ({
     meta: [
-      { title: "Skill Cards | SMTS Study Companion" },
+      { title: "Skill Cards | SMTS Field Guide" },
       { name: "description", content: "Visual TCCC-CMC skill card quick reference, filterable by MARCH-PAWS." },
-      { property: "og:title", content: "Skill Cards | SMTS Study Companion" },
+      { property: "og:title", content: "Skill Cards | SMTS Field Guide" },
       { property: "og:description", content: "Visual TCCC-CMC skill card quick reference." },
     ],
   }),

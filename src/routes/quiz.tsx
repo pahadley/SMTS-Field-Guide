@@ -8,13 +8,13 @@ import { advanceSession, emptySession } from "@/lib/study-progress";
 export const Route = createFileRoute("/quiz")({
   head: () => ({
     meta: [
-      { title: "Active Recall | SMTS Study Companion" },
+      { title: "Active Recall | SMTS Field Guide" },
       {
         name: "description",
         content:
           "Practice source-based TCCC and PCC flashcards and questions with exact guideline rationales.",
       },
-      { property: "og:title", content: "Active Recall | SMTS Study Companion" },
+      { property: "og:title", content: "Active Recall | SMTS Field Guide" },
       {
         property: "og:description",
         content: "Test your knowledge of the TCCC and Prolonged Casualty Care guidelines.",

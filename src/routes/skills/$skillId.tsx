@@ -17,7 +17,7 @@ export const Route = createFileRoute("/skills/$skillId")({
   },
   head: ({ loaderData }) => ({
     meta: [
-      { title: loaderData === undefined ? "Skill Card | SMTS Study Companion" : `${loaderData.title} | SMTS Study Companion` },
+      { title: loaderData === undefined ? "Skill Card | SMTS Field Guide" : `${loaderData.title} | SMTS Field Guide` },
       { name: "description", content: loaderData === undefined ? "TCCC-CMC skill card." : `${loaderData.title}: ${loaderData.indication}` },
     ],
   }),

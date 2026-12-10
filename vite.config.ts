@@ -85,8 +85,8 @@ export default defineConfig({
         devOptions: { enabled: false },
         includeAssets: ["favicon.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png"],
         manifest: {
-          name: "SMTS Study Companion",
-          short_name: "SMTS Study",
+          name: "SMTS Field Guide",
+          short_name: "SMTS Field",
           description: "Offline TCCC, Prolonged Casualty Care, and TCCC-CMC skill card study",
           start_url: base,
           scope: base,

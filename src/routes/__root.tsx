@@ -84,12 +84,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "SMTS Study Companion" },
+      { title: "SMTS Field Guide" },
       {
         name: "description",
         content: "Offline TCCC, Prolonged Casualty Care, and TCCC-CMC skill card study.",
       },
-      { property: "og:title", content: "SMTS Study Companion" },
+      { property: "og:title", content: "SMTS Field Guide" },
       {
         property: "og:description",
         content: "Offline TCCC, Prolonged Casualty Care, and TCCC-CMC skill card study.",
@@ -99,7 +99,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "theme-color", content: "#0F1115" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
-      { name: "apple-mobile-web-app-title", content: "SMTS Study Companion" },
+      { name: "apple-mobile-web-app-title", content: "SMTS Field Guide" },
     ],
     links: [
       {

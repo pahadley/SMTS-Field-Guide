@@ -28,10 +28,7 @@ export function AppShell({ children }: { readonly children: ReactNode }): ReactE
             <img src={logo.url} alt="Soldier Medic Training Site logo" className="brand-logo" />
             <div>
               <div className="brand-title font-display text-xl font-semibold leading-none">
-                SMTS <span className="text-primary">STUDY COMPANION</span>
-              </div>
-              <div className="eyebrow mt-1.5 hidden sm:block">
-                From the Line. For the Line.
+                SMTS <span className="text-primary">FIELD GUIDE</span>
               </div>
             </div>
           </Link>

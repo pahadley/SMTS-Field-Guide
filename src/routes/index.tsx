@@ -25,13 +25,13 @@ import { sectionExpanded } from "@/lib/search-highlight";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Guidelines | SMTS Study Companion" },
+      { title: "Guidelines | SMTS Field Guide" },
       {
         name: "description",
         content:
           "Search the TCCC and Prolonged Casualty Care guidelines, with original-source reference pages.",
       },
-      { property: "og:title", content: "Guidelines | SMTS Study Companion" },
+      { property: "og:title", content: "Guidelines | SMTS Field Guide" },
       {
         property: "og:description",
         content: "Tactical Combat Casualty Care guidelines, organized by phase of care.",
