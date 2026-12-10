@@ -1,0 +1,81 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-37",
+    "marchCategory": "M",
+    "marchLabel": "Massive Hemorrhage",
+    "title": "Tourniquet Reposition",
+    "indication": "Repositioning a previously applied tourniquet",
+    "equipment": [
+      "Second CoTCCC-recommended tourniquet",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Expose",
+        "instruction": "EXPOSE the injury and assess the bleeding source.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist.",
+        "image": "/__l5e/assets-v1/f7a013ab-49c9-4ce3-9607-b19777ed003b/skill-tq-reposition-step-01.webp"
+      },
+      {
+        "step": "02",
+        "title": "Assess",
+        "instruction": "ASSESS previously applied tourniquet(s) for effectiveness at controlling bleeding and proximity to the bleeding site.",
+        "image": "/__l5e/assets-v1/77cd02e8-83af-45bf-adfc-eb748e4ab939/skill-tq-reposition-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Check pulse",
+        "instruction": "CHECK for distal pulse.",
+        "warning": "NOTE: If distal pulse is present, attempt additional tightening. If distal pulse is still present, proceed immediately to STEP 4.",
+        "image": "/__l5e/assets-v1/4864c806-46bd-4b38-851b-a0faa24fa6e7/skill-tq-reposition-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Apply second",
+        "instruction": "APPLY a second CoTCCC-recommended tourniquet directly on skin 2-3” above the bleeding site if possible (see Tourniquet Application Instructions).",
+        "image": "/__l5e/assets-v1/1b079c2d-26c3-40ec-872f-2dbf82af9f79/skill-tq-reposition-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Loosen",
+        "instruction": "SLOWLY loosening the original tourniquet(s) over one minute.",
+        "image": "/__l5e/assets-v1/6049344b-0ebf-4809-a015-c28407a219b0/skill-tq-reposition-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Watch",
+        "instruction": "WATCH the area where bleeding originally took place, ensuring no bleeding reoccurs.",
+        "warning": "STEP 6 NOTE: If bleeding reoccurs, immediately retighten the original tourniquet(s), ensuring bleeding is controlled, and further tighten the newly positioned tourniquet. Repeat Steps 4 & 5 until the new tourniquet controls bleeding.",
+        "image": "/__l5e/assets-v1/0dece1ef-d699-4dfb-a717-cc97bff0aa4b/skill-tq-reposition-step-06.webp"
+      },
+      {
+        "step": "07",
+        "title": "Assess",
+        "instruction": "ASSESS to ensure distal pulse is absent, and bleeding is still controlled.",
+        "image": "/__l5e/assets-v1/1e65b3a4-1ff7-4f5e-b4a5-c2cb1182310b/skill-tq-reposition-step-07.webp"
+      },
+      {
+        "step": "08",
+        "title": "Slide",
+        "instruction": "SLIDE originally positioned tourniquet(s) down, but leave in place proximal to the newly positioned tourniquet.",
+        "warning": "STEP 8 NOTE: Repositioned tourniquets should not be fully tightened, but excess slack should be removed.",
+        "image": "/__l5e/assets-v1/4244d8a8-f46b-481b-854f-b5fb93a99e5a/skill-tq-reposition-step-08.webp"
+      },
+      {
+        "step": "09",
+        "title": "Annotate",
+        "instruction": "ANNOTATE the time of the new tourniquet position the tourniquet.",
+        "image": "/__l5e/assets-v1/587d515e-4a54-4480-b765-ade82123100b/skill-tq-reposition-step-09.webp"
+      },
+      {
+        "step": "10",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/c7c78897-0e96-4125-ae6a-77502c4e6bb7/skill-tq-reposition-step-10.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-37, 30 MAY 26",
+    "sourceImage": "/__l5e/assets-v1/910f7d4d-0584-458d-8be1-fe0d37ac5407/skill-tq-reposition-page-1.jpg"
+  }
+]

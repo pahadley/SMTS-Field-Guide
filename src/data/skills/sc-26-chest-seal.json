@@ -1,0 +1,119 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-26",
+    "marchCategory": "R",
+    "marchLabel": "Respiration",
+    "title": "Chest Seal",
+    "indication": "Open and/or sucking chest wound",
+    "equipment": [
+      "Commercial vented chest seal (or non-vented chest seal / other airtight material) from the JFAK",
+      "Tape (if needed)",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Expose",
+        "instruction": "EXPOSE and uncover any anterior, posterior or axillary chest wounds.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. NOTE: If multiple wounds are found, treat them in the order in which you found them.",
+        "image": "/__l5e/assets-v1/58e8328d-83b0-4a1e-9efc-ed3a5e1bfb90/skill-chest-seal-step-01.webp"
+      },
+      {
+        "step": "02",
+        "title": "Check",
+        "instruction": "CHECK for signs of an open and/or sucking chest wound.",
+        "warning": "NOTE: If you are not sure if the wound has penetrated the chest wall completely, treat the wound as though it were an open chest wound.",
+        "image": "/__l5e/assets-v1/a59035bc-52f3-4003-aa9a-6307e0b73cb2/skill-chest-seal-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Temporary seal",
+        "instruction": "PLACE hand or back of hand over open chest wound to create a temporary seal.",
+        "image": "/__l5e/assets-v1/1adcdc55-c4a4-4726-9543-b908c4a34fcf/skill-chest-seal-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Open wrapper",
+        "instruction": "Fully OPEN the outer wrapper of the commercial vented chest seal or other airtight material from the casualty’s JFAK.",
+        "warning": "NOTE: If a vented chest seal is not available, use a non-vented chest seal.",
+        "image": "/__l5e/assets-v1/41e8e706-cf00-4e5f-940e-813cd317deeb/skill-chest-seal-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Wipe",
+        "instruction": "REMOVE gauze from vented chest seal package (or other gauze) to wipe away any dirt, blood, or other fluid.",
+        "image": "/__l5e/assets-v1/d3936d42-19cb-499b-9711-5d0e549ac613/skill-chest-seal-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Peel liner",
+        "instruction": "PEEL OFF the protective liner, exposing the adhesive portion of the vented chest seal.",
+        "image": "/__l5e/assets-v1/bb397fbb-c411-4d17-ad41-08133162668a/skill-chest-seal-step-06.webp"
+      },
+      {
+        "step": "07",
+        "title": "Place seal",
+        "instruction": "PLACE adhesive side directly over hole as casualty exhales, pressing firmly to vented chest seal.",
+        "warning": "NOTE: Ensure edge of vented chest seal extends 2” beyond edges of the wound.",
+        "image": "/__l5e/assets-v1/d08f3ba3-8fcc-4a01-a4d7-ee1814de9ed6/skill-chest-seal-step-07.webp"
+      },
+      {
+        "step": "08",
+        "title": "Ensure adhesion",
+        "instruction": "ENSURE the adhesive surface of the vented chest seal is adhering to the skin.",
+        "warning": "NOTE: Tape may be used to secure the edges of the vented chest seal if needed.",
+        "image": "/__l5e/assets-v1/ba120e20-5403-44f3-bca8-7cc67da22add/skill-chest-seal-step-08.webp"
+      },
+      {
+        "step": "09",
+        "title": "Assess",
+        "instruction": "ASSESS the effectiveness of the vented chest seal when the casualty breathes.",
+        "warning": "STEP 9 NOTE: When the casualty inhales, the plastic should be sucked against the wound, preventing air entry. When the casualty exhales, trapped air should be able to escape from the wound and out the commercial chest seal valve.",
+        "image": "/__l5e/assets-v1/37aeefcd-1ce7-4fa5-9ce1-eb6f3f22e971/skill-chest-seal-step-09.webp"
+      },
+      {
+        "step": "10",
+        "title": "Check/feel",
+        "instruction": "CHECK/FEEL for additional open wounds (anterior, posterior, and axillary). Treat any additional wounds with vented chest seals if needed.",
+        "image": "/__l5e/assets-v1/fb8d3fa8-e82a-4999-aa60-be0d2b31b764/skill-chest-seal-step-10.webp"
+      },
+      {
+        "step": "11",
+        "title": "Position",
+        "instruction": "PLACE conscious casualty into a sitting position or an unconscious casualty in the recovery position (with their injured side down).",
+        "image": "/__l5e/assets-v1/4b40f22c-4956-4411-bf88-51f7f2894edc/skill-chest-seal-step-11.webp"
+      },
+      {
+        "step": "12",
+        "title": "Monitor",
+        "instruction": "MONITOR for signs of a tension pneumothorax.",
+        "image": "/__l5e/assets-v1/73e154d6-a9a3-464b-8b8a-1941cafe0a84/skill-chest-seal-step-12.webp"
+      },
+      {
+        "step": "13",
+        "title": "Burp the seal",
+        "instruction": "If signs of a tension pneumothorax develop, LIFT one edge of the vented chest seal to allow decompression (“burping” the seal).",
+        "warning": "NOTE: Alternatively, remove the chest seal for a few seconds to decompress and then reapply or replace it with a new commercial vented chest seal.",
+        "image": "/__l5e/assets-v1/8f5c50a7-53ae-4ffc-9213-8c51ee6aebc6/skill-chest-seal-step-13.webp"
+      },
+      {
+        "step": "14",
+        "title": "Needle decompression",
+        "instruction": "If signs of a tension pneumothorax persist despite burping the seal, PERFORM a needle decompression of the chest (see Needle Decompression of the Chest Instruction).",
+        "image": "/__l5e/assets-v1/94d6f08a-296a-49f1-8bae-3f52132b18e5/skill-chest-seal-step-14.webp"
+      },
+      {
+        "step": "15",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/24f99a66-1baa-430d-bdde-d776b47fb17c/skill-chest-seal-step-15.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-26, 30 APR 25",
+    "sourceImage": "/__l5e/assets-v1/9e62dc02-8f51-4f20-a285-47d8b855762b/skill-chest-seal-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/9e62dc02-8f51-4f20-a285-47d8b855762b/skill-chest-seal-page-1.jpg",
+      "/__l5e/assets-v1/6f10b875-ebcf-4e19-8e56-6505e0a5b70f/skill-chest-seal-page-2.jpg"
+    ]
+  }
+]

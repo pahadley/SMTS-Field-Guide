@@ -1,0 +1,129 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-41",
+    "marchCategory": "C",
+    "marchLabel": "Circulation",
+    "title": "Sternal Intraosseous (FAST1® IO)",
+    "indication": "Intraosseous access – sternum",
+    "equipment": [
+      "FAST1® IO device and target patch",
+      "IV bag and tubing",
+      "Alcohol or povidone-iodine pad",
+      "Syringe with 5 ml sterile IV solution",
+      "Sharps container",
+      "Protective dome and tape",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Gather",
+        "instruction": "GATHER, PREPARE, and INSPECT equipment.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist."
+      },
+      {
+        "step": "02",
+        "title": "Spike",
+        "instruction": "SPIKE intravenous (IV) bag and properly prepare IV tubing.",
+        "image": "/__l5e/assets-v1/b5b68971-efe9-4dbd-a49c-492bb4fc1991/skill-fast1-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Locate",
+        "instruction": "LOCATE suprasternal notch landmark.",
+        "image": "/__l5e/assets-v1/6595bd41-03f9-45b3-a560-92f135c974ae/skill-fast1-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Clean",
+        "instruction": "CLEAN site with alcohol or povidone-iodine pad.",
+        "image": "/__l5e/assets-v1/254807a0-51b4-467a-ad4a-ce992fa38f1b/skill-fast1-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Place patch",
+        "instruction": "REMOVE top half of target patch backing first, place target patch at the landmark, and remove bottom half of the target patch backing.",
+        "image": "/__l5e/assets-v1/1b1b8f4f-d1f5-4865-bdef-5f20f9f5c974/skill-fast1-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Recheck",
+        "instruction": "RECHECK the location of the target patch by verifying that the target zone is on the midline over the manubrium.",
+        "image": "/__l5e/assets-v1/f9cf6e70-64a2-4ba4-a4c0-7808b4f8d2c6/skill-fast1-step-06.webp"
+      },
+      {
+        "step": "07",
+        "title": "Remove cap",
+        "instruction": "REMOVE the cap from the FAST1 device and place the bone needle cluster into the target zone of the target patch.",
+        "image": "/__l5e/assets-v1/17c9c1d1-2e7e-4db9-a04e-ada7789ea0fa/skill-fast1-step-07.webp"
+      },
+      {
+        "step": "08",
+        "title": "Maintain",
+        "instruction": "MAINTAIN the introducer perpendicular to the sternal surface.",
+        "image": "/__l5e/assets-v1/867d1319-f8fa-4f42-91ce-35856db16d3b/skill-fast1-step-08.webp"
+      },
+      {
+        "step": "09",
+        "title": "Apply pressure",
+        "instruction": "APPLY increasing pressure along the introducer axis until release is felt and heard.",
+        "image": "/__l5e/assets-v1/2349b513-c585-478a-a30a-d8ca40709b3f/skill-fast1-step-09.webp"
+      },
+      {
+        "step": "10",
+        "title": "Remove introducer",
+        "instruction": "GENTLY remove the introducer by pulling straight back.",
+        "image": "/__l5e/assets-v1/2f98ffa2-af76-4f58-89d0-842249eb4ce8/skill-fast1-step-10.webp"
+      },
+      {
+        "step": "11",
+        "title": "Dispose",
+        "instruction": "PUSH the needles of the introducer into the accompanying sharps foam plug, reattach the sharps protection cap to secure the needles, and dispose of in a sharps container.",
+        "image": "/__l5e/assets-v1/a94482f0-2900-472e-89ab-976c91d8b408/skill-fast1-step-11.webp"
+      },
+      {
+        "step": "12",
+        "title": "Connect tube",
+        "instruction": "CONNECT the infusion tube to the right-angle connector on the target patch.",
+        "image": "/__l5e/assets-v1/1564a584-069b-4951-8264-15a6afaaad9c/skill-fast1-step-12.webp"
+      },
+      {
+        "step": "13",
+        "title": "Aspirate & flush",
+        "instruction": "CONNECT the syringe, aspirate to confirm needle is in the marrow (should see flash of blood-tinged material) and flush the infusion tube with 5 ml of sterile IV solution.",
+        "warning": "NOTE: This is necessary to flush the bone plug or any obstructing tissue.",
+        "image": "/__l5e/assets-v1/155180e3-7190-47fc-8bd0-7d0e9543a218/skill-fast1-step-13.webp"
+      },
+      {
+        "step": "14",
+        "title": "Start fluids",
+        "instruction": "CONNECT the IV infusion tubing and initiate flow of fluids.",
+        "image": "/__l5e/assets-v1/543388ec-2aa2-49f7-809c-6d8734743e4f/skill-fast1-step-14.webp"
+      },
+      {
+        "step": "15",
+        "title": "Attach dome",
+        "instruction": "ATTACH the protective dome to the target patch and secure with tape.",
+        "image": "/__l5e/assets-v1/78178414-2673-41a5-a931-39822e0ab4fe/skill-fast1-step-15.webp"
+      },
+      {
+        "step": "16",
+        "title": "Administer",
+        "instruction": "ADMINISTER IV fluids and/or medications as needed.",
+        "image": "/__l5e/assets-v1/fc817430-6e7a-4f51-b16f-8de20d83f8a3/skill-fast1-step-16.webp"
+      },
+      {
+        "step": "17",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/cd58d895-050e-4025-8a48-85f57b79e9e1/skill-fast1-step-17.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-41, 30 APR 25",
+    "sourceImage": "/__l5e/assets-v1/face3020-b4dd-4f9a-be74-35c778137f66/skill-fast1-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/face3020-b4dd-4f9a-be74-35c778137f66/skill-fast1-page-1.jpg",
+      "/__l5e/assets-v1/6583a5b3-8432-4371-b8c1-b8357a7dd507/skill-fast1-page-2.jpg"
+    ]
+  }
+]
