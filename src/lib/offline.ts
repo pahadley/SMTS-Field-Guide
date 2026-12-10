@@ -1,5 +1,6 @@
 import { registerSW } from "virtual:pwa-register";
 import { appUrl } from "./app-url";
+import { skillCards } from "@/data/skills";
 
 export function prepareOffline(): void {
   const host = window.location.hostname.toLowerCase();
@@ -41,7 +42,8 @@ export function prepareOffline(): void {
       const seedPage = async (): Promise<void> => {
         try {
           const cache = await caches.open(`workbox-runtime-${registration.scope}`);
-          await cache.addAll([appUrl(""), appUrl("quiz"), appUrl("quiz/"), appUrl("skills"), appUrl("skills/")]);
+          const pages = [window.location.pathname, appUrl(""), appUrl("quiz/"), appUrl("skills/"), ...skillCards.map((card) => appUrl(`skills/${card.skillId}/`))];
+          await cache.addAll([...new Set(pages)]);
         } catch {
           /* The app remains usable if an offline cache is unavailable. */
         }

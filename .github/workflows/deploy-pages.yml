@@ -37,7 +37,7 @@ jobs:
           bunx vitest run --maxWorkers=2
       - name: Download original guideline assets
         run: bun run pages:prepare
-      - name: Build static site
+      - name: Build and validate repository-scoped pages and PWA
         env:
           GITHUB_PAGES: "true"
           PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}/

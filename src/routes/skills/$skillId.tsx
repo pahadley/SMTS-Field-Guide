@@ -19,6 +19,10 @@ export const Route = createFileRoute("/skills/$skillId")({
     meta: [
       { title: loaderData === undefined ? "Skill Card | SMTS Field Guide" : `${loaderData.title} | SMTS Field Guide` },
       { name: "description", content: loaderData === undefined ? "TCCC-CMC skill card." : `${loaderData.title}: ${loaderData.indication}` },
+      { property: "og:title", content: loaderData === undefined ? "Skill Card | SMTS Field Guide" : `${loaderData.title} | SMTS Field Guide` },
+      { property: "og:description", content: loaderData === undefined ? "TCCC-CMC skill card." : `${loaderData.title}: ${loaderData.indication}` },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   notFoundComponent: () => <p className="mt-10 text-center">Skill card not found. <Link to="/skills/" className="text-primary">All skill cards</Link></p>,

@@ -31,7 +31,8 @@ use the editor.
 
 ## Application architecture
 
-- Enable prerendered static output only for GITHUB_PAGES builds, derive URL scope from Pages configuration, and materialize immutable asset pointers during CI; this preserves Lovable hosting while making Pages self-contained.
+- Enable prerendered static output only for GITHUB_PAGES builds, derive URL scope from Pages configuration with the current repository as fallback, and materialize immutable asset pointers during CI; this preserves Lovable hosting while making Pages self-contained.
+- Discover all Skill Card static routes from their JSON and validate every output page and manifest scope before Pages deployment; direct links and refreshes must not depend on a 404 fallback.
 
 - Register each guideline document as a StudySource in src/lib/sources.ts with its own catalog, questions, page images and PDF; per-source study state lives in versioned progress workspaces so sources never share sessions.
 - Skill Cards load every Zod-validated JSON array in src/data/skills via import.meta.glob and are emitted as skill-data/ for precaching; adding a card needs no UI change. Step images are crops of the original card, hidden when missing.

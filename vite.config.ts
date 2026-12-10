@@ -13,6 +13,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { z } from "zod";
 import type { Plugin } from "vite";
+import { pagesAssetPattern, pagesBasePath, pagesNavigationPattern, pagesRoutes } from "./tools/pages-config";
 
 const assets = readdirSync("src/assets")
   .filter((file) => file.endsWith(".asset.json"))
@@ -24,7 +25,7 @@ const assets = readdirSync("src/assets")
 const skillDataFiles = readdirSync("src/data/skills").filter((file) => file.endsWith(".json"));
 
 const githubPages = process.env["GITHUB_PAGES"] === "true";
-const base = githubPages ? process.env["PAGES_BASE_PATH"] ?? "/" : "/";
+const base = pagesBasePath(githubPages, process.env["PAGES_BASE_PATH"]);
 
 // Baked into the bundle at build time so the footer date is identical on the
 // server and in the browser, and refreshes on every deploy.
@@ -34,9 +35,6 @@ const updatedOn = new Intl.DateTimeFormat("en-GB", {
   year: "numeric",
   timeZone: "UTC",
 }).format(new Date());
-if (!base.startsWith("/") || !base.endsWith("/") || base.startsWith("//")) {
-  throw new Error("PAGES_BASE_PATH must be an absolute path ending in /");
-}
 const pagesAssetPaths: Plugin = {
   name: "pages-asset-paths",
   enforce: "pre",
@@ -55,7 +53,7 @@ const skillDataAssets: Plugin = {
       this.emitFile({
         type: "asset",
         fileName: `skill-data/${file}`,
-        source: readFileSync(join("src/data/skills", file), "utf8"),
+        source: readFileSync(join("src/data/skills", file), "utf8").replaceAll("/__l5e/assets-v1/", `${base}__l5e/assets-v1/`),
       });
     }
   },
@@ -105,13 +103,11 @@ export default defineConfig({
           globPatterns: ["**/*.{js,css,json,png,webp,ico,webmanifest}"],
           runtimeCaching: [
             {
-              urlPattern: ({ request, url }) =>
-                request.mode === "navigate" && !url.pathname.startsWith("/~oauth"),
+              urlPattern: pagesNavigationPattern(base),
               handler: "NetworkFirst",
             },
             {
-              urlPattern: ({ url }) =>
-                url.origin === self.location.origin && url.pathname.startsWith("/assets/"),
+              urlPattern: pagesAssetPattern(base),
               handler: "CacheFirst",
             },
           ],
@@ -121,7 +117,7 @@ export default defineConfig({
   },
   tanstackStart: {
     router: { basepath: base },
-    pages: githubPages ? [{ path: "/" }, { path: "/quiz" }, { path: "/skills" }, { path: "/skills/TCCC-CMC-SC-01" }] : [],
+    pages: githubPages ? pagesRoutes().map((path) => ({ path })) : [],
     prerender: { enabled: githubPages, autoStaticPathsDiscovery: false },
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this

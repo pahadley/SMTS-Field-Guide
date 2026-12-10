@@ -1,4 +1,6 @@
 # Roadmap
+- [x] Audit the renamed GitHub Pages scope, repair offline asset matching, scope emitted JSON, prerender all Skill Cards and validate tests and preview navigation.
+- [ ] Verify the renamed published site and installed offline operation after GitHub deploys these changes — the current live HTML and manifest still reference the old repository path.
 - [x] Build source-faithful searchable reference and source viewer.
 - [x] Build active recall and session scoring.
 - [x] Build checklists and haptic controls.

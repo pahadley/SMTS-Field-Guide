@@ -20,9 +20,9 @@ describe("App routing", () => {
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
   it("uses repository-prefixed directory URLs for every static page", () => {
-    vi.stubEnv("BASE_URL", "/smts-study/");
+    vi.stubEnv("BASE_URL", "/SMTS-Field-Guide/");
     for (const path of ["/", "/quiz", "/skills"]) {
-      const expectedPath = `/smts-study${path === "/" ? "/" : `${path}/`}`;
+      const expectedPath = `/SMTS-Field-Guide${path === "/" ? "/" : `${path}/`}`;
       const history = createMemoryHistory({ initialEntries: [expectedPath] });
       const router = getRouter();
       router.update({ history, context: { queryClient: new QueryClient() } });
@@ -31,8 +31,12 @@ describe("App routing", () => {
     }
   });
   it("routes an individual skill card", () => {
-    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
-    const matches = router.matchRoutes("/skills/TCCC-CMC-SC-01/");
+    vi.stubEnv("BASE_URL", "/SMTS-Field-Guide/");
+    const router = getRouter();
+    const history = createMemoryHistory({ initialEntries: ["/SMTS-Field-Guide/skills/TCCC-CMC-SC-01/"] });
+    router.update({ history, context: { queryClient: new QueryClient() } });
+    const matches = router.matchRoutes(router.latestLocation.pathname);
     expect(matches.at(-1)?.routeId).toBe("/skills/$skillId");
+    expect(router.buildLocation({ to: "/skills/$skillId/", params: { skillId: "TCCC-CMC-SC-01" } }).publicHref).toBe("/SMTS-Field-Guide/skills/TCCC-CMC-SC-01/");
   });
 });

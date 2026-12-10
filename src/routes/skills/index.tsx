@@ -10,6 +10,8 @@ export const Route = createFileRoute("/skills/")({
       { name: "description", content: "Visual TCCC-CMC skill card quick reference, filterable by MARCH-PAWS." },
       { property: "og:title", content: "Skill Cards | SMTS Field Guide" },
       { property: "og:description", content: "Visual TCCC-CMC skill card quick reference." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: SkillCards,
