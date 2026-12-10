@@ -29,4 +29,5 @@
 
 - [x] Remove CMC Modules and Walkthrough; navigation is Skill Cards, TCCC | PCC, Quizzes.
 - [x] Add Skill Cards (search, MARCH-PAWS filter, scroll/swipe steps, zoom) with SC-01 from the uploaded card.
+- [x] Add 24 source-faithful Skill Cards with step pictures and original pages, including NPA, NDC, wound packing, SAM junctional tourniquet and hypothermia.
 - Remaining TCCC-CMC skill cards — waiting on their PDFs.

@@ -1,0 +1,96 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-15",
+    "marchCategory": "M",
+    "marchLabel": "Massive Hemorrhage",
+    "title": "SAM® Junctional Tourniquet",
+    "indication": "Junctional hemorrhage; apply after proper wound packing",
+    "equipment": [
+      "SAM® Junctional Tourniquet with Target Compression Device (TCD); use a second TCD for bilateral junctional injuries",
+      "Gauze or hemostatic dressing if targeting the TCD directly over an open wound",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Expose",
+        "instruction": "EXPOSE the injury and assess the bleeding source.",
+        "warning": "NOTE: Junctional tourniquets should be applied after proper wound packing. CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. NOTE: Clothing may need to be cut away to properly expose the wound."
+      },
+      {
+        "step": "02",
+        "title": "Apply pressure",
+        "instruction": "If possible, APPLY direct pressure to the source of the most active bleeding.",
+        "image": "/__l5e/assets-v1/841323c6-c89f-4ec4-8905-c3f2f84a262b/skill-sam-junctional-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Empty pockets",
+        "instruction": "EMPTY the casualty’s pockets and remove items from around the hip area.",
+        "image": "/__l5e/assets-v1/7b95b7d5-b165-4d6c-9cea-f9ce9d6d2b68/skill-sam-junctional-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Position",
+        "instruction": "PLACE the casualty in the supine position.",
+        "image": "/__l5e/assets-v1/9ec13b63-bb10-4c76-a46f-8edc11d1006a/skill-sam-junctional-step-04.webp"
+      },
+      {
+        "step": "05",
+        "title": "Maintain pressure",
+        "instruction": "MAINTAIN direct pressure while preparing the SAM."
+      },
+      {
+        "step": "06",
+        "title": "Position belt and TCD",
+        "instruction": "PASS the belt behind the thighs and slide it upward positioning the Target Compression Device (TCD) over the area to be compressed: (a) Over the femoral pulse just below the inguinal ligament. (b) Just below the midpoint of imaginary line between anterior superior iliac spine and pubic tubercle (if pulse is not palpable).",
+        "image": "/__l5e/assets-v1/e2cfd4f2-a41d-46ce-9e7a-480e404448c8/skill-sam-junctional-step-06.webp",
+        "warning": "NOTE: If wound was not previously packed, use gauze or hemostatic dressing if targeting the TCD directly over an open wound."
+      },
+      {
+        "step": "07",
+        "title": "Connect belt",
+        "instruction": "HOLD the TCD in place and connect the belt by snapping the buckle together.",
+        "image": "/__l5e/assets-v1/502902da-46c8-49bb-8f75-bfc0276d75e8/skill-sam-junctional-step-07.webp"
+      },
+      {
+        "step": "08",
+        "title": "Pull handles",
+        "instruction": "PULL brown handles away from each other firmly until the buckle is secured, ensuring all slack is removed before TCD inflation.",
+        "image": "/__l5e/assets-v1/b2aad73b-63a9-4a58-a2b4-b89c1ae7c230/skill-sam-junctional-step-08.webp",
+        "warning": "NOTE: You will hear an audible click."
+      },
+      {
+        "step": "09",
+        "title": "Fasten belt",
+        "instruction": "FASTEN excess belt in place by pressing it down on the hook and loop fastener.",
+        "image": "/__l5e/assets-v1/e23a61f2-d2d5-4bfa-a60a-6eaf1dded31a/skill-sam-junctional-step-09.webp",
+        "warning": "NOTE: You may hear a second click once the belt is secure."
+      },
+      {
+        "step": "10",
+        "title": "Inflate",
+        "instruction": "Use the hand pump to INFLATE the TCD(s) until the hemorrhage stops and a distal pulse is no longer present.",
+        "image": "/__l5e/assets-v1/6c829429-583f-4ad2-a89d-b1f39afe0c6e/skill-sam-junctional-step-10.webp",
+        "warning": "NOTE: When treating bilateral junctional injuries, use a second TCD following the same procedure. NOTE: Monitor casualty for hemorrhage control and adjust device as necessary."
+      },
+      {
+        "step": "11",
+        "title": "Document time",
+        "instruction": "DOCUMENT time of tourniquet placement on casualty’s forehead.",
+        "image": "/__l5e/assets-v1/f518c3b1-629d-4ec6-b386-58fda4c9a357/skill-sam-junctional-step-11.webp"
+      },
+      {
+        "step": "12",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/e2234144-3172-4425-90e4-72802d8c0e75/skill-sam-junctional-step-12.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-15, 15 MAY 2021",
+    "sourceImage": "/__l5e/assets-v1/8546bea6-a063-4f6e-9811-3940f277ca7a/skill-sam-junctional-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/8546bea6-a063-4f6e-9811-3940f277ca7a/skill-sam-junctional-page-1.jpg"
+    ]
+  }
+]

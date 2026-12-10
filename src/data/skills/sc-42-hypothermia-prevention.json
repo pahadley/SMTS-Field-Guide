@@ -1,0 +1,95 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-42",
+    "marchCategory": "H",
+    "marchLabel": "Hypothermia/Head",
+    "title": "Hypothermia Prevention and Treatment",
+    "indication": "Prevention of further body heat loss and active warming when possible",
+    "equipment": [
+      "Insulation material and dry clothing/materials",
+      "Hypothermia kit with vapor barrier shell, or improvised impermeable vapor barrier materials",
+      "Active warming device, if available; otherwise passive warming materials",
+      "Tape, if necessary",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Minimize exposure",
+        "instruction": "MINIMIZE the casualty’s exposure to the elements.",
+        "image": "/__l5e/assets-v1/f9467737-e3b8-44a4-b7b3-abbfe9ddd6a8/skill-hypothermia-step-01.webp",
+        "warning": "NOTE: Aggressive steps should be taken early to prevent further loss of body heat and, when possible, actively warm (by adding external heat) trauma and burn casualties. CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. NOTE: Ensure hemostasis, assess, and treat for hemorrhagic shock."
+      },
+      {
+        "step": "02",
+        "title": "Insulate",
+        "instruction": "PLACE insulation material between casualty and cold surface as soon as possible."
+      },
+      {
+        "step": "03",
+        "title": "Keep dry clothing",
+        "instruction": "KEEP DRY CLOTHING and protective gear on or with the casualty."
+      },
+      {
+        "step": "04",
+        "title": "Remove wet clothes",
+        "instruction": "REMOVE WET CLOTHES and replace with dry clothes/materials, if possible."
+      },
+      {
+        "step": "05",
+        "title": "Place on vapor barrier",
+        "instruction": "If using a hypothermia kit, REMOVE the vapor barrier shell, open completely, and PLACE the casualty centered on the shell.",
+        "image": "/__l5e/assets-v1/21d681a1-53a8-4ce9-8714-31005ce86fd0/skill-hypothermia-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Improvise vapor barrier",
+        "instruction": "If commercial vapor barrier shell is not available, PLACE the casualty centered on an impermeable vapor barrier (space blanket, survival blanket, plastic tarp, waterproof sleeping bag shell, body bag, etc.)."
+      },
+      {
+        "step": "07",
+        "title": "Prepare active warming",
+        "instruction": "If an active warming device is available, open the active warming device package, REMOVE the device, and EXPOSE to air (per manufacturer’s guidance)."
+      },
+      {
+        "step": "08",
+        "title": "Apply active warming",
+        "instruction": "APPLY the active warming device on the casualty’s anterior torso and under the arms in the axillae.",
+        "warning": "CAUTION: Do not place the active warming device directly on the skin to prevent burns."
+      },
+      {
+        "step": "09",
+        "title": "Apply passive warming",
+        "instruction": "If an active warming device is not available, WRAP passive warming materials (blanket, etc.) under and around the casualty, including the head.",
+        "image": "/__l5e/assets-v1/fc3d592f-09f2-41b8-8237-bf4a24bbcd2a/skill-hypothermia-step-09.webp",
+        "warning": "CAUTION: Passive hypothermia prevention does not reverse the hypothermic process."
+      },
+      {
+        "step": "10",
+        "title": "Wrap vapor barrier",
+        "instruction": "WRAP the entire vapor barrier shell (or other improvised impermeable vapor barrier materials) completely around the casualty, including the head and secure using tape if necessary.",
+        "warning": "STEP 10 NOTE: Do not cover up the casualty’s face. STEP 10 NOTE: As soon as possible, upgrade any improvised vapor barrier to a well-insulated enclosure system as additional materials become available. STEP 10 NOTE: As a planning factor, pre-stage an insulated hypothermia enclosure system with external active heating for transition from non-insulated hypothermia enclosure systems."
+      },
+      {
+        "step": "11",
+        "title": "Protect",
+        "instruction": "PROTECT the casualty from further exposure to wind and precipitation while awaiting evacuation."
+      },
+      {
+        "step": "12",
+        "title": "Monitor",
+        "instruction": "MONITOR the casualty closely for life-threatening conditions."
+      },
+      {
+        "step": "13",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach to the casualty."
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-42, 16 MAY 2021",
+    "sourceImage": "/__l5e/assets-v1/17f9bf1e-b024-42d6-9019-268bfdaa03a4/skill-hypothermia-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/17f9bf1e-b024-42d6-9019-268bfdaa03a4/skill-hypothermia-page-1.jpg"
+    ]
+  }
+]

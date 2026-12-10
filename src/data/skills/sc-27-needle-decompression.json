@@ -1,0 +1,114 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-27",
+    "marchCategory": "R",
+    "marchLabel": "Respiration",
+    "title": "Needle Decompression of the Chest (NDC)",
+    "indication": "Suspected tension pneumothorax",
+    "equipment": [
+      "14-gauge or 10-gauge, 3.25 in needle/catheter unit",
+      "Antiseptic solution or pad, if available",
+      "New needle/catheter unit for a second or repeat decompression",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Assess",
+        "instruction": "ASSESS the casualty for signs of suspected tension pneumothorax.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. NOTE: Signs of a tension pneumothorax include significant torso trauma or primary blast injury followed by severe/progressive respiratory distress (respiratory rate of less than 8 or greater than 20 breaths per minute, or an oxygen saturation <90%)."
+      },
+      {
+        "step": "02",
+        "title": "Burp or replace seal",
+        "instruction": "If a vented chest seal was previously applied, BURP it, or REPLACE the chest seal, if improperly applied and reassess the casualty.",
+        "image": "/__l5e/assets-v1/c251e9e0-f2c7-4c9c-95f9-1f7271d16a7c/skill-ndc-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Identify site",
+        "instruction": "IDENTIFY site placement for needle insertion on the side of the injury (whichever one is more accessible): (a) Second intercostal space (ICS) at the midclavicular line on the side of the injury. (b) Fifth ICS in the anterior axillary line on the side of the injury.",
+        "image": "/__l5e/assets-v1/b46d119f-5172-4378-9632-657fc255ed32/skill-ndc-step-03.webp",
+        "warning": "NOTE: Do not insert the needle medial to the nipple line."
+      },
+      {
+        "step": "04",
+        "title": "Secure needle/catheter",
+        "instruction": "SECURE a 14-gauge or a 10-gauge, 3.25 in needle/catheter unit.",
+        "image": "/__l5e/assets-v1/33b9ddd4-62c2-4b34-919d-3b99ff0cc4a2/skill-ndc-step-04.webp",
+        "warning": "NOTE: Remove Luer lock cap from needle/catheter (if applicable)."
+      },
+      {
+        "step": "05",
+        "title": "Clean",
+        "instruction": "If available, use an antiseptic solution or a pad to CLEAN the site.",
+        "image": "/__l5e/assets-v1/8cb6a7c3-7f83-463f-98e4-b3749f0aeb4d/skill-ndc-step-05.webp"
+      },
+      {
+        "step": "06",
+        "title": "Insert",
+        "instruction": "INSERT the needle/catheter just over the top of the lower rib at the insertion site, at a 90-degree angle (perpendicular) to the chest wall, advancing it to the hub.",
+        "image": "/__l5e/assets-v1/09a6ff3a-e154-403a-8fe6-1861fdbdd514/skill-ndc-step-06.webp"
+      },
+      {
+        "step": "07a",
+        "title": "Leave in place",
+        "instruction": "LEAVE the needle/catheter unit in place for 5–10 seconds to allow decompression to occur.",
+        "image": "/__l5e/assets-v1/1b6cb38c-95fd-44c5-8029-536436e4384f/skill-ndc-step-07a.webp"
+      },
+      {
+        "step": "07b",
+        "title": "Remove needle",
+        "instruction": "REMOVE the needle, leaving the catheter in place.",
+        "image": "/__l5e/assets-v1/1de45bbf-f040-47ad-bccc-8507adb181a2/skill-ndc-step-07b.webp"
+      },
+      {
+        "step": "08",
+        "title": "Assess success",
+        "instruction": "ASSESS for successful needle decompression: (a) Respiratory distress improves. (b) There is an obvious hissing sound as air escapes from the chest when NDC is performed. (c) Hemoglobin oxygen saturation increases to 90% or greater (respiratory distress should improve).",
+        "image": "/__l5e/assets-v1/56bae0a3-8d0f-4065-bc82-f80cd82eb94f/skill-ndc-step-08.webp",
+        "warning": "NOTE: The hissing sound may be difficult to appreciate in high-noise environments. NOTE: Oxygen saturation improvement may take several minutes and may not happen at altitude."
+      },
+      {
+        "step": "09",
+        "title": "Perform second NDC",
+        "instruction": "If the first NDC fails to improve the casualty’s signs/symptoms, then PERFORM a second NDC on the same side of the chest at whichever of the two recommended sites was not previously used.",
+        "image": "/__l5e/assets-v1/55185e5e-4624-47f9-9944-8bfde5e1ea77/skill-ndc-step-09.webp",
+        "warning": "NOTE: Use a new needle/catheter unit for the second decompression attempt."
+      },
+      {
+        "step": "10",
+        "title": "Position",
+        "instruction": "PLACE the casualty in the sitting position or recovery position (with their injured side down).",
+        "image": "/__l5e/assets-v1/e49006d8-1f91-43bf-8897-dc977fc4a29d/skill-ndc-step-10.webp"
+      },
+      {
+        "step": "11",
+        "title": "Reassess",
+        "instruction": "Continue reassessing the casualty for the reoccurrence of progressive respiratory distress."
+      },
+      {
+        "step": "12",
+        "title": "Repeat if symptoms recur",
+        "instruction": "If the initial NDC was successful, but symptoms later recur, then PERFORM another NDC at the same site that was used previously. Use a new needle/catheter unit for the repeat NDC."
+      },
+      {
+        "step": "13",
+        "title": "Continue MARCH",
+        "instruction": "If the second NDC is also not successful, then continue onto the Circulation section of the MARCH (Massive bleeding, Airway, Respiration, Circulation, Hypothermia/Head) sequence."
+      },
+      {
+        "step": "14",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/bac0c144-386e-4582-811d-f03a2620f457/skill-ndc-step-14.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-27, 30 APR 25",
+    "sourceImage": "/__l5e/assets-v1/ac47a59b-cf61-45bf-b7d0-622e92675f33/skill-ndc-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/ac47a59b-cf61-45bf-b7d0-622e92675f33/skill-ndc-page-1.jpg",
+      "/__l5e/assets-v1/756e9309-8c5e-4917-8384-56ff1075323d/skill-ndc-page-2.jpg"
+    ]
+  }
+]

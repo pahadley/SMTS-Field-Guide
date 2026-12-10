@@ -1,0 +1,114 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-10",
+    "marchCategory": "M",
+    "marchLabel": "Massive Hemorrhage",
+    "title": "Wound Packing and Pressure Bandage",
+    "indication": "Wound packing and pressure bandage for active bleeding",
+    "equipment": [
+      "Hemostatic dressing or gauze; more than one may be required",
+      "Pressure bandage",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Expose",
+        "instruction": "EXPOSE the injury and assess the bleeding source.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. NOTE: Remove clothing and equipment as required."
+      },
+      {
+        "step": "02",
+        "title": "Locate and apply pressure",
+        "instruction": "LOCATE the source of the most active bleeding and apply direct pressure.",
+        "image": "/__l5e/assets-v1/d236ca39-a68f-486e-8a2b-335581822e89/skill-wound-packing-step-02.webp"
+      },
+      {
+        "step": "03",
+        "title": "Remove dressing",
+        "instruction": "REMOVE the hemostatic dressing from its sterile package.",
+        "image": "/__l5e/assets-v1/044b1fb6-56db-4f5d-b0a3-e8b3fafea4cf/skill-wound-packing-step-03.webp"
+      },
+      {
+        "step": "04",
+        "title": "Pack",
+        "instruction": "PACK it tightly into the wound directly over the site of the most active bleeding.",
+        "image": "/__l5e/assets-v1/d4cb301e-00d9-4a9e-b13c-d0e5cbe90dfe/skill-wound-packing-step-04.webp",
+        "warning": "STEP 4 NOTE: Fill and pack the whole wound cavity tightly while keeping firm pressure on the wound. STEP 4 NOTE: More than one hemostatic dressing or gauze may be required to stop the blood flow. STEP 4 CAUTION: If a penetrating object is lodged in the casualty’s body, bandage it in place. Do not remove the object."
+      },
+      {
+        "step": "05",
+        "title": "Fill wound cavity",
+        "instruction": "Ensure the hemostatic dressing or gauze fills the entire wound cavity and extends 1–2” above the skin.",
+        "image": "/__l5e/assets-v1/59ae9155-b33e-495f-b4f8-8392a0bfacaf/skill-wound-packing-step-05.webp",
+        "warning": "STEP 5 NOTE: If the hemostatic dressing or gauze does not extend 1–2 inches above the skin, place additional hemostatic dressing or gauze."
+      },
+      {
+        "step": "06",
+        "title": "Hold pressure",
+        "instruction": "After packing HOLD firm pressure for a minimum of 3 min until bleeding stops.",
+        "image": "/__l5e/assets-v1/9295ef50-a4a8-4af8-ba0d-098ed34ec8d7/skill-wound-packing-step-06.webp"
+      },
+      {
+        "step": "07",
+        "title": "Reassess",
+        "instruction": "REASSESS to ensure bleeding has been controlled and if bleeding has stopped, leave the gauze in place while still maintaining pressure.",
+        "image": "/__l5e/assets-v1/d068059e-64bf-4ea1-b8ee-c3c3f84f4b06/skill-wound-packing-step-07.webp"
+      },
+      {
+        "step": "08a",
+        "title": "Repack hemostatic dressing",
+        "instruction": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with hemostatic dressing, remove and repack starting at STEP 3."
+      },
+      {
+        "step": "08b",
+        "title": "Add gauze and pressure",
+        "instruction": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with gauze, apply additional gauze and pressure (for 3 min) until bleeding stops."
+      },
+      {
+        "step": "09",
+        "title": "Remove bandage",
+        "instruction": "REMOVE the pressure bandage from the pouch and packaging.",
+        "image": "/__l5e/assets-v1/ddbfed2e-330f-4b05-a7d9-8b5d76f18cc2/skill-wound-packing-step-09.webp"
+      },
+      {
+        "step": "10",
+        "title": "Place pad",
+        "instruction": "PLACE the bandage pad over the wound, or dressing applied, continuing to apply direct pressure.",
+        "image": "/__l5e/assets-v1/6f889b2d-15e9-4a20-909b-58d7304b5de2/skill-wound-packing-step-10.webp"
+      },
+      {
+        "step": "11",
+        "title": "Wrap",
+        "instruction": "WRAP tightly around the extremity ensuring that the edges of the pad are covered.",
+        "image": "/__l5e/assets-v1/a728341d-02c8-47b7-a499-c9b8535eea6f/skill-wound-packing-step-11.webp",
+        "warning": "STEP 11 NOTE: If the bandage has a pressure bar, reverse wrap back over the pressure bar, forcing it down onto the pad."
+      },
+      {
+        "step": "12",
+        "title": "Secure",
+        "instruction": "SECURE the hooking ends of the hook and loop straps or closure bar onto the last wrap of the bandage.",
+        "image": "/__l5e/assets-v1/16064571-1dcd-4c7e-aa02-2fe43fb64890/skill-wound-packing-step-12.webp"
+      },
+      {
+        "step": "13",
+        "title": "Check circulation",
+        "instruction": "CHECK for circulation by feeling for a distal pulse. If absent loosen and retie the bandage.",
+        "image": "/__l5e/assets-v1/2a5ccae2-4335-4978-85a4-383c16652455/skill-wound-packing-step-13.webp",
+        "warning": "NOTE: If the skin below the pressure bandage becomes cool to the touch, bluish, or numb, or if the distal pulse is no longer present, the pressure bandage may be too tight and should be loosened and reapplied; if bleeding occurs you may need to apply a limb or junctional tourniquet."
+      },
+      {
+        "step": "14",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on the DD Form 1380 TCCC Casualty Card and attach it to the casualty.",
+        "image": "/__l5e/assets-v1/bc806a15-b4bd-41cb-9310-0833352e22a1/skill-wound-packing-step-14.webp"
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-10, 15 MAY 2025",
+    "sourceImage": "/__l5e/assets-v1/ed934eb6-922f-4464-a12b-acdd7eb6039a/skill-wound-packing-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/ed934eb6-922f-4464-a12b-acdd7eb6039a/skill-wound-packing-page-1.jpg",
+      "/__l5e/assets-v1/05faf60f-61bb-44bf-b7b5-70afe06c93ea/skill-wound-packing-page-2.jpg"
+    ]
+  }
+]
