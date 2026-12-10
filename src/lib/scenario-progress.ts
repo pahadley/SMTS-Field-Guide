@@ -27,6 +27,14 @@ export function newScenarioRun(questions: ReadonlyArray<ScenarioQuestion>, train
   return { ids: questions.flatMap((q) => !missedOnly || training.attempts[q.id]?.correct === false ? [q.id] : []), index: 0, answers: {} };
 }
 
+export function restoreScenarioRun(questions: ReadonlyArray<ScenarioQuestion>, training: ScenarioProgress, missedOnly: boolean, stored?: ScenarioRun): ScenarioRun {
+  if (stored === undefined) { return newScenarioRun(questions, training, missedOnly); }
+  const available = new Set(questions.map((question) => question.id));
+  const ids = stored.ids.filter((id) => available.has(id));
+  const index = stored.ids.slice(0, stored.index).filter((id) => available.has(id)).length;
+  return { ...stored, ids, index: Math.min(index, ids.length) };
+}
+
 export function answerScenario(training: ScenarioProgress, key: string, run: ScenarioRun, question: ScenarioQuestion, answer: number): ScenarioProgress {
   if (answer < 0 || answer > 3 || !Number.isInteger(answer) || run.answers[question.id] !== undefined) { return training; }
   const previous = training.attempts[question.id];

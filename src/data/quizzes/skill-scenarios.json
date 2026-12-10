@@ -1,0 +1,3491 @@
+[
+  {
+    "id": "tccc-skill-TCCC-CMC-M18-13-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-M18-13",
+    "scenario": "You are performing Rule of Nines and have reached step 3: Estimate.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "11 areas that each have 9% body surface area (head, upper extremities, front and backs of lower extremities, and front and back of the torso having TWO 9% areas).",
+        "what": "Nine-percent areas — an instruction from the original Rule of Nines card.",
+        "when": "At step 1 of Rule of Nines. The question asks about step 3, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 18: Burns, slide 13 (Defense Health Agency, Joint Trauma System)",
+          "section": "Rule of Nines — step 1",
+          "pages": [
+            1
+          ],
+          "quote": "11 areas that each have 9% body surface area (head, upper extremities, front and backs of lower extremities, and front and back of the torso having TWO 9% areas).",
+          "skillId": "TCCC-CMC-M18-13"
+        }
+      },
+      {
+        "text": "Estimate/round up to nearest 10%.",
+        "what": "Estimate — an instruction from the original Rule of Nines card.",
+        "when": "At step 3 of Rule of Nines.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 18: Burns, slide 13 (Defense Health Agency, Joint Trauma System)",
+          "section": "Rule of Nines — step 3",
+          "pages": [
+            1
+          ],
+          "quote": "Estimate/round up to nearest 10%.",
+          "skillId": "TCCC-CMC-M18-13"
+        }
+      },
+      {
+        "text": "Palm size represents ~1%.",
+        "what": "Palm size — an instruction from the original Rule of Nines card.",
+        "when": "At step 2 of Rule of Nines. The question asks about step 3, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 18: Burns, slide 13 (Defense Health Agency, Joint Trauma System)",
+          "section": "Rule of Nines — step 2",
+          "pages": [
+            1
+          ],
+          "quote": "Palm size represents ~1%.",
+          "skillId": "TCCC-CMC-M18-13"
+        }
+      },
+      {
+        "text": "If half of the front or rear area is burned, the area would be half of the area value. Estimation Example: Half of the front upper/lower extremity is 4.5%. Half of the front upper/lower torso is 9%.",
+        "what": "Half areas — an instruction from the original Rule of Nines card.",
+        "when": "At step 4 of Rule of Nines. The question asks about step 3, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 18: Burns, slide 13 (Defense Health Agency, Joint Trauma System)",
+          "section": "Rule of Nines — step 4",
+          "pages": [
+            1
+          ],
+          "quote": "If half of the front or rear area is burned, the area would be half of the area value. Estimation Example: Half of the front upper/lower extremity is 4.5%. Half of the front upper/lower torso is 9%.",
+          "skillId": "TCCC-CMC-M18-13"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 3, Estimate, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-M18-19-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-M18-19",
+    "scenario": "You are performing Burn Fluid Resuscitation and have reached step 03: Set initial rate.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "Fluid resuscitation for burn casualties is guided by the USAISR Rule of Ten. For burns >20% TBSA, initiate fluid resuscitation as soon as IV/IO access is established.",
+        "what": "Initiate resuscitation — an instruction from the original Burn Fluid Resuscitation card.",
+        "when": "At step 01 of Burn Fluid Resuscitation. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 18: Burns, slide 19",
+          "section": "Burn Fluid Resuscitation — step 01",
+          "pages": [
+            1
+          ],
+          "quote": "Fluid resuscitation for burn casualties is guided by the USAISR Rule of Ten. For burns >20% TBSA, initiate fluid resuscitation as soon as IV/IO access is established.",
+          "skillId": "TCCC-CMC-M18-19"
+        }
+      },
+      {
+        "text": "For every 10 kg ABOVE 80 kg, increase initial rate by 100 ml/hr.",
+        "what": "Adjust above 80 kg — an instruction from the original Burn Fluid Resuscitation card.",
+        "when": "At step 04 of Burn Fluid Resuscitation. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 18: Burns, slide 19",
+          "section": "Burn Fluid Resuscitation — step 04",
+          "pages": [
+            1
+          ],
+          "quote": "For every 10 kg ABOVE 80 kg, increase initial rate by 100 ml/hr.",
+          "skillId": "TCCC-CMC-M18-19"
+        }
+      },
+      {
+        "text": "Initial IV/IO fluid rate is %TBSA x 10 ml/hr for adults 40–80 kg.",
+        "what": "Set initial rate — an instruction from the original Burn Fluid Resuscitation card.",
+        "when": "At step 03 of Burn Fluid Resuscitation.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 18: Burns, slide 19",
+          "section": "Burn Fluid Resuscitation — step 03",
+          "pages": [
+            1
+          ],
+          "quote": "Initial IV/IO fluid rate is %TBSA x 10 ml/hr for adults 40–80 kg.",
+          "skillId": "TCCC-CMC-M18-19"
+        }
+      },
+      {
+        "text": "Consider using oral fluids for burns up to 30% TBSA if casualty is conscious and able to swallow.",
+        "what": "Consider oral fluids — an instruction from the original Burn Fluid Resuscitation card.",
+        "when": "At step 05 of Burn Fluid Resuscitation. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 18: Burns, slide 19",
+          "section": "Burn Fluid Resuscitation — step 05",
+          "pages": [
+            1
+          ],
+          "quote": "Consider using oral fluids for burns up to 30% TBSA if casualty is conscious and able to swallow.",
+          "skillId": "TCCC-CMC-M18-19"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 03, Set initial rate, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-04-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-04",
+    "scenario": "You are performing Two-Handed (Windlass) Tourniquet Application and have reached step 05: Twist.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "POSITION the tourniquet above the bleeding site, high on the extremity over the clothing/uniform.",
+        "what": "Position — an instruction from the original Two-Handed (Windlass) Tourniquet Application card.",
+        "when": "At step 03 of Two-Handed (Windlass) Tourniquet Application. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-04, 4 MAY 2021",
+          "section": "Two-Handed (Windlass) Tourniquet Application — step 03",
+          "pages": [
+            1
+          ],
+          "quote": "POSITION the tourniquet above the bleeding site, high on the extremity over the clothing/uniform.",
+          "skillId": "TCCC-CMC-SC-04"
+        }
+      },
+      {
+        "text": "FASTEN the self-adhering band back on itself all the way around the limb, but not over the windlass rod clips.",
+        "what": "Fasten — an instruction from the original Two-Handed (Windlass) Tourniquet Application card.",
+        "when": "At step 04b of Two-Handed (Windlass) Tourniquet Application. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-04, 4 MAY 2021",
+          "section": "Two-Handed (Windlass) Tourniquet Application — step 04b",
+          "pages": [
+            1
+          ],
+          "quote": "FASTEN the self-adhering band back on itself all the way around the limb, but not over the windlass rod clips.",
+          "skillId": "TCCC-CMC-SC-04"
+        }
+      },
+      {
+        "text": "If no other major bleeding is present, MOVE CASUALTY TO COVER.",
+        "what": "Move to cover — an instruction from the original Two-Handed (Windlass) Tourniquet Application card.",
+        "when": "At step 09 of Two-Handed (Windlass) Tourniquet Application. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-04, 4 MAY 2021",
+          "section": "Two-Handed (Windlass) Tourniquet Application — step 09",
+          "pages": [
+            1
+          ],
+          "quote": "If no other major bleeding is present, MOVE CASUALTY TO COVER.",
+          "skillId": "TCCC-CMC-SC-04"
+        }
+      },
+      {
+        "text": "TWIST the windlass rod until bleeding has stopped (complete steps 1-5 in under 1 min).",
+        "what": "Twist — an instruction from the original Two-Handed (Windlass) Tourniquet Application card.",
+        "when": "At step 05 of Two-Handed (Windlass) Tourniquet Application.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-04, 4 MAY 2021",
+          "section": "Two-Handed (Windlass) Tourniquet Application — step 05",
+          "pages": [
+            1
+          ],
+          "quote": "TWIST the windlass rod until bleeding has stopped (complete steps 1-5 in under 1 min).",
+          "skillId": "TCCC-CMC-SC-04"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 05, Twist, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-10-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-10",
+    "scenario": "You are performing Wound Packing and Pressure Bandage and have reached step 08a: Repack hemostatic dressing.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with hemostatic dressing, remove and repack starting at STEP 3.",
+        "what": "Repack hemostatic dressing — an instruction from the original Wound Packing and Pressure Bandage card.",
+        "when": "At step 08a of Wound Packing and Pressure Bandage.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-10, 15 MAY 2025",
+          "section": "Wound Packing and Pressure Bandage — step 08a",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with hemostatic dressing, remove and repack starting at STEP 3.",
+          "skillId": "TCCC-CMC-SC-10"
+        }
+      },
+      {
+        "text": "Ensure the hemostatic dressing or gauze fills the entire wound cavity and extends 1–2” above the skin.",
+        "what": "Fill wound cavity — an instruction from the original Wound Packing and Pressure Bandage card.",
+        "when": "At step 05 of Wound Packing and Pressure Bandage. The question asks about step 08a, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-10, 15 MAY 2025",
+          "section": "Wound Packing and Pressure Bandage — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "Ensure the hemostatic dressing or gauze fills the entire wound cavity and extends 1–2” above the skin.",
+          "skillId": "TCCC-CMC-SC-10"
+        }
+      },
+      {
+        "text": "After packing HOLD firm pressure for a minimum of 3 min until bleeding stops.",
+        "what": "Hold pressure — an instruction from the original Wound Packing and Pressure Bandage card.",
+        "when": "At step 06 of Wound Packing and Pressure Bandage. The question asks about step 08a, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-10, 15 MAY 2025",
+          "section": "Wound Packing and Pressure Bandage — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "After packing HOLD firm pressure for a minimum of 3 min until bleeding stops.",
+          "skillId": "TCCC-CMC-SC-10"
+        }
+      },
+      {
+        "text": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with gauze, apply additional gauze and pressure (for 3 min) until bleeding stops.",
+        "what": "Add gauze and pressure — an instruction from the original Wound Packing and Pressure Bandage card.",
+        "when": "At step 08b of Wound Packing and Pressure Bandage. The question asks about step 08a, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-10, 15 MAY 2025",
+          "section": "Wound Packing and Pressure Bandage — step 08b",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with gauze, apply additional gauze and pressure (for 3 min) until bleeding stops.",
+          "skillId": "TCCC-CMC-SC-10"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 08a, Repack hemostatic dressing, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-11-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-11",
+    "scenario": "You are performing Neck Junctional Hemorrhage Control and have reached step 08b: If not controlled: add gauze.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "After packing, continue to apply firm, manual pressure until the bleeding stops. HOLD pressure for a minimum of 3 min.",
+        "what": "Hold — an instruction from the original Neck Junctional Hemorrhage Control card.",
+        "when": "At step 06 of Neck Junctional Hemorrhage Control. The question asks about step 08b, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-11, 15 MAY 2025",
+          "section": "Neck Junctional Hemorrhage Control — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "After packing, continue to apply firm, manual pressure until the bleeding stops. HOLD pressure for a minimum of 3 min.",
+          "skillId": "TCCC-CMC-SC-11"
+        }
+      },
+      {
+        "text": "OR: If packed with gauze, apply additional gauze/materials and pressure (for 3 min) until bleeding stops.",
+        "what": "If not controlled: add gauze — an instruction from the original Neck Junctional Hemorrhage Control card.",
+        "when": "At step 08b of Neck Junctional Hemorrhage Control.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-11, 15 MAY 2025",
+          "section": "Neck Junctional Hemorrhage Control — step 08b",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "OR: If packed with gauze, apply additional gauze/materials and pressure (for 3 min) until bleeding stops.",
+          "skillId": "TCCC-CMC-SC-11"
+        }
+      },
+      {
+        "text": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with hemostatic dressing, remove prior packing material and repack starting at STEP 3.",
+        "what": "If not controlled: repack — an instruction from the original Neck Junctional Hemorrhage Control card.",
+        "when": "At step 08a of Neck Junctional Hemorrhage Control. The question asks about step 08b, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-11, 15 MAY 2025",
+          "section": "Neck Junctional Hemorrhage Control — step 08a",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with hemostatic dressing, remove prior packing material and repack starting at STEP 3.",
+          "skillId": "TCCC-CMC-SC-11"
+        }
+      },
+      {
+        "text": "PLACE a 6” elastic bandage over the hemostatic dressing, leaving enough tail to tie it into a knot.",
+        "what": "Place — an instruction from the original Neck Junctional Hemorrhage Control card.",
+        "when": "At step 09 of Neck Junctional Hemorrhage Control. The question asks about step 08b, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-11, 15 MAY 2025",
+          "section": "Neck Junctional Hemorrhage Control — step 09",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PLACE a 6” elastic bandage over the hemostatic dressing, leaving enough tail to tie it into a knot.",
+          "skillId": "TCCC-CMC-SC-11"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 08b, If not controlled: add gauze, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-12-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-12",
+    "scenario": "You are performing Axillary Junctional Hemorrhage Control and have reached step 09a: If not controlled: repack.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "PACK the axillary wound tightly with hemostatic dressing or gauze until the wound cavity is filled while keeping firm pressure on the wound (finishing within 90 secs).",
+        "what": "Pack — an instruction from the original Axillary Junctional Hemorrhage Control card.",
+        "when": "At step 05 of Axillary Junctional Hemorrhage Control. The question asks about step 09a, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-12, 15 MAY 2025",
+          "section": "Axillary Junctional Hemorrhage Control — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PACK the axillary wound tightly with hemostatic dressing or gauze until the wound cavity is filled while keeping firm pressure on the wound (finishing within 90 secs).",
+          "skillId": "TCCC-CMC-SC-12"
+        }
+      },
+      {
+        "text": "HOLD pressure for a minimum of 3 min.",
+        "what": "Hold — an instruction from the original Axillary Junctional Hemorrhage Control card.",
+        "when": "At step 07 of Axillary Junctional Hemorrhage Control. The question asks about step 09a, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-12, 15 MAY 2025",
+          "section": "Axillary Junctional Hemorrhage Control — step 07",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "HOLD pressure for a minimum of 3 min.",
+          "skillId": "TCCC-CMC-SC-12"
+        }
+      },
+      {
+        "text": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with hemostatic dressing, remove prior packing material, and repack starting at STEP 3.",
+        "what": "If not controlled: repack — an instruction from the original Axillary Junctional Hemorrhage Control card.",
+        "when": "At step 09a of Axillary Junctional Hemorrhage Control.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-12, 15 MAY 2025",
+          "section": "Axillary Junctional Hemorrhage Control — step 09a",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with hemostatic dressing, remove prior packing material, and repack starting at STEP 3.",
+          "skillId": "TCCC-CMC-SC-12"
+        }
+      },
+      {
+        "text": "OR: If packed with gauze or other materials, apply additional gauze/materials and pressure (for another 3 minutes) until bleeding has stopped.",
+        "what": "If not controlled: add gauze — an instruction from the original Axillary Junctional Hemorrhage Control card.",
+        "when": "At step 09b of Axillary Junctional Hemorrhage Control. The question asks about step 09a, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-12, 15 MAY 2025",
+          "section": "Axillary Junctional Hemorrhage Control — step 09b",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "OR: If packed with gauze or other materials, apply additional gauze/materials and pressure (for another 3 minutes) until bleeding has stopped.",
+          "skillId": "TCCC-CMC-SC-12"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 09a, If not controlled: repack, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-13-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-13",
+    "scenario": "You are performing Inguinal Hemorrhage Control with Improvised Junctional PDD and have reached step 08b: If not controlled: add gauze.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "Remove fist, if used for initial bleeding control, and immediately APPLY DIRECT PRESSURE and TIGHTLY PACK the wound with hemostatic dressing until the wound cavity is filled (finishing the packing within 90 seconds).",
+        "what": "Pack — an instruction from the original Inguinal Hemorrhage Control with Improvised Junctional PDD card.",
+        "when": "At step 04 of Inguinal Hemorrhage Control with Improvised Junctional PDD. The question asks about step 08b, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-13, 15 MAY 2025",
+          "section": "Inguinal Hemorrhage Control with Improvised Junctional PDD — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "Remove fist, if used for initial bleeding control, and immediately APPLY DIRECT PRESSURE and TIGHTLY PACK the wound with hemostatic dressing until the wound cavity is filled (finishing the packing within 90 seconds).",
+          "skillId": "TCCC-CMC-SC-13"
+        }
+      },
+      {
+        "text": "HOLD pressure for minimum of 3 minutes.",
+        "what": "Hold — an instruction from the original Inguinal Hemorrhage Control with Improvised Junctional PDD card.",
+        "when": "At step 06 of Inguinal Hemorrhage Control with Improvised Junctional PDD. The question asks about step 08b, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-13, 15 MAY 2025",
+          "section": "Inguinal Hemorrhage Control with Improvised Junctional PDD — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "HOLD pressure for minimum of 3 minutes.",
+          "skillId": "TCCC-CMC-SC-13"
+        }
+      },
+      {
+        "text": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with hemostatic dressing, remove and repack starting at STEP 3.",
+        "what": "If not controlled: repack — an instruction from the original Inguinal Hemorrhage Control with Improvised Junctional PDD card.",
+        "when": "At step 08a of Inguinal Hemorrhage Control with Improvised Junctional PDD. The question asks about step 08b, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-13, 15 MAY 2025",
+          "section": "Inguinal Hemorrhage Control with Improvised Junctional PDD — step 08a",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "IF BLEEDING HAS NOT BEEN CONTROLLED: If packed with hemostatic dressing, remove and repack starting at STEP 3.",
+          "skillId": "TCCC-CMC-SC-13"
+        }
+      },
+      {
+        "text": "OR: If packed with gauze, apply additional gauze and pressure (for 3 min) until bleeding stops.",
+        "what": "If not controlled: add gauze — an instruction from the original Inguinal Hemorrhage Control with Improvised Junctional PDD card.",
+        "when": "At step 08b of Inguinal Hemorrhage Control with Improvised Junctional PDD.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-13, 15 MAY 2025",
+          "section": "Inguinal Hemorrhage Control with Improvised Junctional PDD — step 08b",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "OR: If packed with gauze, apply additional gauze and pressure (for 3 min) until bleeding stops.",
+          "skillId": "TCCC-CMC-SC-13"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 08b, If not controlled: add gauze, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-14-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-14",
+    "scenario": "You are performing Improvised Limb Tourniquet and have reached step 06: Tie.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "TIE the first half of a square knot tightly and evenly (if using optional locking ring, ensure the ring device is approximately 2” away from the knot).",
+        "what": "Tie — an instruction from the original Improvised Limb Tourniquet card.",
+        "when": "At step 06 of Improvised Limb Tourniquet.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-14, 15 MAY 2025",
+          "section": "Improvised Limb Tourniquet — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "TIE the first half of a square knot tightly and evenly (if using optional locking ring, ensure the ring device is approximately 2” away from the knot).",
+          "skillId": "TCCC-CMC-SC-14"
+        }
+      },
+      {
+        "text": "IDENTIFY application site 2–3” above the bleeding site. If bleeding is at the joint, application site is 2–3” above the joint.",
+        "what": "Identify — an instruction from the original Improvised Limb Tourniquet card.",
+        "when": "At step 04 of Improvised Limb Tourniquet. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-14, 15 MAY 2025",
+          "section": "Improvised Limb Tourniquet — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "IDENTIFY application site 2–3” above the bleeding site. If bleeding is at the joint, application site is 2–3” above the joint.",
+          "skillId": "TCCC-CMC-SC-14"
+        }
+      },
+      {
+        "text": "HOLD the windlass device over the center of the half knot and complete the square-knot tightening down over the windlass device.",
+        "what": "Hold — an instruction from the original Improvised Limb Tourniquet card.",
+        "when": "At step 07 of Improvised Limb Tourniquet. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-14, 15 MAY 2025",
+          "section": "Improvised Limb Tourniquet — step 07",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "HOLD the windlass device over the center of the half knot and complete the square-knot tightening down over the windlass device.",
+          "skillId": "TCCC-CMC-SC-14"
+        }
+      },
+      {
+        "text": "TWIST the windlass device in one direction until the bleeding has stopped and no distal pulse is palpable.",
+        "what": "Twist — an instruction from the original Improvised Limb Tourniquet card.",
+        "when": "At step 08 of Improvised Limb Tourniquet. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-14, 15 MAY 2025",
+          "section": "Improvised Limb Tourniquet — step 08",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "TWIST the windlass device in one direction until the bleeding has stopped and no distal pulse is palpable.",
+          "skillId": "TCCC-CMC-SC-14"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 06, Tie, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-15-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-15",
+    "scenario": "You are performing SAM® Junctional Tourniquet and have reached step 08: Pull handles.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "EXPOSE the injury and assess the bleeding source.",
+        "what": "Expose — an instruction from the original SAM® Junctional Tourniquet card.",
+        "when": "At step 01 of SAM® Junctional Tourniquet. The question asks about step 08, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-15, 15 MAY 2021",
+          "section": "SAM® Junctional Tourniquet — step 01",
+          "pages": [
+            1
+          ],
+          "quote": "EXPOSE the injury and assess the bleeding source.",
+          "skillId": "TCCC-CMC-SC-15"
+        }
+      },
+      {
+        "text": "PULL brown handles away from each other firmly until the buckle is secured, ensuring all slack is removed before TCD inflation.",
+        "what": "Pull handles — an instruction from the original SAM® Junctional Tourniquet card.",
+        "when": "At step 08 of SAM® Junctional Tourniquet.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-15, 15 MAY 2021",
+          "section": "SAM® Junctional Tourniquet — step 08",
+          "pages": [
+            1
+          ],
+          "quote": "PULL brown handles away from each other firmly until the buckle is secured, ensuring all slack is removed before TCD inflation.",
+          "skillId": "TCCC-CMC-SC-15"
+        }
+      },
+      {
+        "text": "If possible, APPLY direct pressure to the source of the most active bleeding.",
+        "what": "Apply pressure — an instruction from the original SAM® Junctional Tourniquet card.",
+        "when": "At step 02 of SAM® Junctional Tourniquet. The question asks about step 08, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-15, 15 MAY 2021",
+          "section": "SAM® Junctional Tourniquet — step 02",
+          "pages": [
+            1
+          ],
+          "quote": "If possible, APPLY direct pressure to the source of the most active bleeding.",
+          "skillId": "TCCC-CMC-SC-15"
+        }
+      },
+      {
+        "text": "Use the hand pump to INFLATE the TCD(s) until the hemorrhage stops and a distal pulse is no longer present.",
+        "what": "Inflate — an instruction from the original SAM® Junctional Tourniquet card.",
+        "when": "At step 10 of SAM® Junctional Tourniquet. The question asks about step 08, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-15, 15 MAY 2021",
+          "section": "SAM® Junctional Tourniquet — step 10",
+          "pages": [
+            1
+          ],
+          "quote": "Use the hand pump to INFLATE the TCD(s) until the hemorrhage stops and a distal pulse is no longer present.",
+          "skillId": "TCCC-CMC-SC-15"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 08, Pull handles, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-15-CCP-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-15-CCP",
+    "scenario": "You are performing Casualty Collection Point and have reached step 03: Triangular – shared entry and exit.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "Casualty Collection Point: Linear CCP with shared entry and exit point.",
+        "what": "Linear – shared entry and exit — an instruction from the original Casualty Collection Point card.",
+        "when": "At step 02 of Casualty Collection Point. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 4: Principles and Application of TFC, printed as TCCC-CMC-SC-15, 30 MAY 2026",
+          "section": "Casualty Collection Point — step 02",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "Casualty Collection Point: Linear CCP with shared entry and exit point.",
+          "skillId": "TCCC-CMC-SC-15-CCP"
+        }
+      },
+      {
+        "text": "Casualty Collection Point: Building – Rooms.",
+        "what": "Building – rooms — an instruction from the original Casualty Collection Point card.",
+        "when": "At step 04 of Casualty Collection Point. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 4: Principles and Application of TFC, printed as TCCC-CMC-SC-15, 30 MAY 2026",
+          "section": "Casualty Collection Point — step 04",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "Casualty Collection Point: Building – Rooms.",
+          "skillId": "TCCC-CMC-SC-15-CCP"
+        }
+      },
+      {
+        "text": "Casualty Collection Point: Triangular CCP with shared entry and exit point.",
+        "what": "Triangular – shared entry and exit — an instruction from the original Casualty Collection Point card.",
+        "when": "At step 03 of Casualty Collection Point.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 4: Principles and Application of TFC, printed as TCCC-CMC-SC-15, 30 MAY 2026",
+          "section": "Casualty Collection Point — step 03",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "Casualty Collection Point: Triangular CCP with shared entry and exit point.",
+          "skillId": "TCCC-CMC-SC-15-CCP"
+        }
+      },
+      {
+        "text": "Casualty Collection Point: Building – Open hangar.",
+        "what": "Building – open hangar — an instruction from the original Casualty Collection Point card.",
+        "when": "At step 05 of Casualty Collection Point. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "CMC TCCC Module 4: Principles and Application of TFC, printed as TCCC-CMC-SC-15, 30 MAY 2026",
+          "section": "Casualty Collection Point — step 05",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "Casualty Collection Point: Building – Open hangar.",
+          "skillId": "TCCC-CMC-SC-15-CCP"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 03, Triangular – shared entry and exit, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-26-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-26",
+    "scenario": "You are performing Chest Seal and have reached step 08: Ensure adhesion.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "PLACE adhesive side directly over hole as casualty exhales, pressing firmly to vented chest seal.",
+        "what": "Place seal — an instruction from the original Chest Seal card.",
+        "when": "At step 07 of Chest Seal. The question asks about step 08, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-26, 30 APR 25",
+          "section": "Chest Seal — step 07",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PLACE adhesive side directly over hole as casualty exhales, pressing firmly to vented chest seal.",
+          "skillId": "TCCC-CMC-SC-26"
+        }
+      },
+      {
+        "text": "ASSESS the effectiveness of the vented chest seal when the casualty breathes.",
+        "what": "Assess — an instruction from the original Chest Seal card.",
+        "when": "At step 09 of Chest Seal. The question asks about step 08, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-26, 30 APR 25",
+          "section": "Chest Seal — step 09",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ASSESS the effectiveness of the vented chest seal when the casualty breathes.",
+          "skillId": "TCCC-CMC-SC-26"
+        }
+      },
+      {
+        "text": "CHECK/FEEL for additional open wounds (anterior, posterior, and axillary). Treat any additional wounds with vented chest seals if needed.",
+        "what": "Check/feel — an instruction from the original Chest Seal card.",
+        "when": "At step 10 of Chest Seal. The question asks about step 08, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-26, 30 APR 25",
+          "section": "Chest Seal — step 10",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "CHECK/FEEL for additional open wounds (anterior, posterior, and axillary). Treat any additional wounds with vented chest seals if needed.",
+          "skillId": "TCCC-CMC-SC-26"
+        }
+      },
+      {
+        "text": "ENSURE the adhesive surface of the vented chest seal is adhering to the skin.",
+        "what": "Ensure adhesion — an instruction from the original Chest Seal card.",
+        "when": "At step 08 of Chest Seal.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-26, 30 APR 25",
+          "section": "Chest Seal — step 08",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ENSURE the adhesive surface of the vented chest seal is adhering to the skin.",
+          "skillId": "TCCC-CMC-SC-26"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 08, Ensure adhesion, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-26-PAIN-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-26-PAIN",
+    "scenario": "A mission-capable casualty will receive suzetrigine from the analgesic medication card.",
+    "prompt": "Which pain-management dosage is listed for suzetrigine?",
+    "options": [
+      {
+        "text": "PAIN MANAGEMENT DOSAGE(S): 100 mg PO once (2 x 50mg tablets) repeat 50mg q 12 hours.",
+        "what": "Suzetrigine — an instruction from the original Analgesic Medications card.",
+        "when": "At step 3 of Analgesic Medications.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-26, 30 MAY 2026",
+          "section": "Analgesic Medications — step 3",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PAIN MANAGEMENT DOSAGE(S): 100 mg PO once (2 x 50mg tablets) repeat 50mg q 12 hours.",
+          "skillId": "TCCC-CMC-SC-26-PAIN"
+        }
+      },
+      {
+        "text": "DOSAGE(S): 1000 - 1300 mg PO q 8 hours.",
+        "what": "Acetaminophen — an instruction from the original Analgesic Medications card.",
+        "when": "At step 1 of Analgesic Medications. The question asks about step 3, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-26, 30 MAY 2026",
+          "section": "Analgesic Medications — step 1",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "DOSAGE(S): 1000 - 1300 mg PO q 8 hours.",
+          "skillId": "TCCC-CMC-SC-26-PAIN"
+        }
+      },
+      {
+        "text": "DOSAGE(S): 15 mg PO q 24 hours.",
+        "what": "Meloxicam — an instruction from the original Analgesic Medications card.",
+        "when": "At step 2 of Analgesic Medications. The question asks about step 3, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-26, 30 MAY 2026",
+          "section": "Analgesic Medications — step 2",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "DOSAGE(S): 15 mg PO q 24 hours.",
+          "skillId": "TCCC-CMC-SC-26-PAIN"
+        }
+      },
+      {
+        "text": "DOSAGE(S): 14 mg IN repeat q 30 minutes PRN or 28 mg IN repeat q 30 minutes PRN.",
+        "what": "Esketamine — an instruction from the original Analgesic Medications card.",
+        "when": "At step 5 of Analgesic Medications. The question asks about step 3, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-26, 30 MAY 2026",
+          "section": "Analgesic Medications — step 5",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "DOSAGE(S): 14 mg IN repeat q 30 minutes PRN or 28 mg IN repeat q 30 minutes PRN.",
+          "skillId": "TCCC-CMC-SC-26-PAIN"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 3, Suzetrigine, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-27-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-27",
+    "scenario": "You are performing Needle Decompression of the Chest (NDC) and have reached step 06: Insert.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "SECURE a 14-gauge or a 10-gauge, 3.25 in needle/catheter unit.",
+        "what": "Secure needle/catheter — an instruction from the original Needle Decompression of the Chest (NDC) card.",
+        "when": "At step 04 of Needle Decompression of the Chest (NDC). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-27, 30 APR 25",
+          "section": "Needle Decompression of the Chest (NDC) — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "SECURE a 14-gauge or a 10-gauge, 3.25 in needle/catheter unit.",
+          "skillId": "TCCC-CMC-SC-27"
+        }
+      },
+      {
+        "text": "INSERT the needle/catheter just over the top of the lower rib at the insertion site, at a 90-degree angle (perpendicular) to the chest wall, advancing it to the hub.",
+        "what": "Insert — an instruction from the original Needle Decompression of the Chest (NDC) card.",
+        "when": "At step 06 of Needle Decompression of the Chest (NDC).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-27, 30 APR 25",
+          "section": "Needle Decompression of the Chest (NDC) — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "INSERT the needle/catheter just over the top of the lower rib at the insertion site, at a 90-degree angle (perpendicular) to the chest wall, advancing it to the hub.",
+          "skillId": "TCCC-CMC-SC-27"
+        }
+      },
+      {
+        "text": "LEAVE the needle/catheter unit in place for 5–10 seconds to allow decompression to occur.",
+        "what": "Leave in place — an instruction from the original Needle Decompression of the Chest (NDC) card.",
+        "when": "At step 07a of Needle Decompression of the Chest (NDC). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-27, 30 APR 25",
+          "section": "Needle Decompression of the Chest (NDC) — step 07a",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "LEAVE the needle/catheter unit in place for 5–10 seconds to allow decompression to occur.",
+          "skillId": "TCCC-CMC-SC-27"
+        }
+      },
+      {
+        "text": "If the first NDC fails to improve the casualty’s signs/symptoms, then PERFORM a second NDC on the same side of the chest at whichever of the two recommended sites was not previously used.",
+        "what": "Perform second NDC — an instruction from the original Needle Decompression of the Chest (NDC) card.",
+        "when": "At step 09 of Needle Decompression of the Chest (NDC). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-27, 30 APR 25",
+          "section": "Needle Decompression of the Chest (NDC) — step 09",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "If the first NDC fails to improve the casualty’s signs/symptoms, then PERFORM a second NDC on the same side of the chest at whichever of the two recommended sites was not previously used.",
+          "skillId": "TCCC-CMC-SC-27"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 06, Insert, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-27-HT-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-27-HT",
+    "scenario": "You are performing Head-Tilt/Chin-Lift and have reached step 06: Position ear.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "PLACE fingertips of other hand under the bony part of lower jaw and lift, bringing the chin forward.",
+        "what": "Lift chin — an instruction from the original Head-Tilt/Chin-Lift card.",
+        "when": "At step 05 of Head-Tilt/Chin-Lift. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, printed as TCCC-CMC-SC-27, 30 APR 25",
+          "section": "Head-Tilt/Chin-Lift — step 05",
+          "pages": [
+            1
+          ],
+          "quote": "PLACE fingertips of other hand under the bony part of lower jaw and lift, bringing the chin forward.",
+          "skillId": "TCCC-CMC-SC-27-HT"
+        }
+      },
+      {
+        "text": "LOOK for the chest to rise and fall.",
+        "what": "Look — an instruction from the original Head-Tilt/Chin-Lift card.",
+        "when": "At step 07 of Head-Tilt/Chin-Lift. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, printed as TCCC-CMC-SC-27, 30 APR 25",
+          "section": "Head-Tilt/Chin-Lift — step 07",
+          "pages": [
+            1
+          ],
+          "quote": "LOOK for the chest to rise and fall.",
+          "skillId": "TCCC-CMC-SC-27-HT"
+        }
+      },
+      {
+        "text": "While maintaining the open airway, PLACE ear over mouth and nose, looking toward chest and stomach.",
+        "what": "Position ear — an instruction from the original Head-Tilt/Chin-Lift card.",
+        "when": "At step 06 of Head-Tilt/Chin-Lift.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, printed as TCCC-CMC-SC-27, 30 APR 25",
+          "section": "Head-Tilt/Chin-Lift — step 06",
+          "pages": [
+            1
+          ],
+          "quote": "While maintaining the open airway, PLACE ear over mouth and nose, looking toward chest and stomach.",
+          "skillId": "TCCC-CMC-SC-27-HT"
+        }
+      },
+      {
+        "text": "LISTEN for air escaping during exhalation.",
+        "what": "Listen — an instruction from the original Head-Tilt/Chin-Lift card.",
+        "when": "At step 08 of Head-Tilt/Chin-Lift. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, printed as TCCC-CMC-SC-27, 30 APR 25",
+          "section": "Head-Tilt/Chin-Lift — step 08",
+          "pages": [
+            1
+          ],
+          "quote": "LISTEN for air escaping during exhalation.",
+          "skillId": "TCCC-CMC-SC-27-HT"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 06, Position ear, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-27-RESUS-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-27-RESUS",
+    "scenario": "A casualty is anticipated to need significant blood transfusion, and tranexamic acid has been selected.",
+    "prompt": "Which TXA dosage is listed on the shock management card?",
+    "options": [
+      {
+        "text": "DOSAGE(S): 1 gm.",
+        "what": "Calcium — an instruction from the original Shock Management / Fluid Resuscitation card.",
+        "when": "At step 2 of Shock Management / Fluid Resuscitation. The question asks about step 1, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-27, 15 MAY 2025",
+          "section": "Shock Management / Fluid Resuscitation — step 2",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "DOSAGE(S): 1 gm.",
+          "skillId": "TCCC-CMC-SC-27-RESUS"
+        }
+      },
+      {
+        "text": "DOSAGE(S): 0.3 mg (0.3 ml of 1:1000 solution), repeated every 5 to 10 minutes as necessary.",
+        "what": "Epinephrine — an instruction from the original Shock Management / Fluid Resuscitation card.",
+        "when": "At step 3 of Shock Management / Fluid Resuscitation. The question asks about step 1, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-27, 15 MAY 2025",
+          "section": "Shock Management / Fluid Resuscitation — step 3",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "DOSAGE(S): 0.3 mg (0.3 ml of 1:1000 solution), repeated every 5 to 10 minutes as necessary.",
+          "skillId": "TCCC-CMC-SC-27-RESUS"
+        }
+      },
+      {
+        "text": "DOSAGE(S): 25 mg initial dose, may consider 50 mg based on clinical situation; repeat q 4-6 hr prn; max daily dose 300 mg.",
+        "what": "Diphenhydramine — an instruction from the original Shock Management / Fluid Resuscitation card.",
+        "when": "At step 4 of Shock Management / Fluid Resuscitation. The question asks about step 1, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-27, 15 MAY 2025",
+          "section": "Shock Management / Fluid Resuscitation — step 4",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "DOSAGE(S): 25 mg initial dose, may consider 50 mg based on clinical situation; repeat q 4-6 hr prn; max daily dose 300 mg.",
+          "skillId": "TCCC-CMC-SC-27-RESUS"
+        }
+      },
+      {
+        "text": "DOSAGE(S): 2 gm slow IV/IO push.",
+        "what": "Tranexamic Acid (TXA) — an instruction from the original Shock Management / Fluid Resuscitation card.",
+        "when": "At step 1 of Shock Management / Fluid Resuscitation.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-27, 15 MAY 2025",
+          "section": "Shock Management / Fluid Resuscitation — step 1",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "DOSAGE(S): 2 gm slow IV/IO push.",
+          "skillId": "TCCC-CMC-SC-27-RESUS"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 1, Tranexamic Acid (TXA), is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-28-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-28",
+    "scenario": "You are performing Jaw-Thrust Maneuver and have reached step 07: Pull and push.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "Using index fingers, PULL jaw up while using thumbs to PUSH casualty’s chin forward.",
+        "what": "Pull and push — an instruction from the original Jaw-Thrust Maneuver card.",
+        "when": "At step 07 of Jaw-Thrust Maneuver.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 APR 25",
+          "section": "Jaw-Thrust Maneuver — step 07",
+          "pages": [
+            1
+          ],
+          "quote": "Using index fingers, PULL jaw up while using thumbs to PUSH casualty’s chin forward.",
+          "skillId": "TCCC-CMC-SC-28"
+        }
+      },
+      {
+        "text": "STABILIZE casualty’s head with your forearms.",
+        "what": "Stabilize — an instruction from the original Jaw-Thrust Maneuver card.",
+        "when": "At step 06 of Jaw-Thrust Maneuver. The question asks about step 07, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 APR 25",
+          "section": "Jaw-Thrust Maneuver — step 06",
+          "pages": [
+            1
+          ],
+          "quote": "STABILIZE casualty’s head with your forearms.",
+          "skillId": "TCCC-CMC-SC-28"
+        }
+      },
+      {
+        "text": "Keeping airway open, PLACE ear over mouth and nose, looking toward chest and stomach.",
+        "what": "Place ear — an instruction from the original Jaw-Thrust Maneuver card.",
+        "when": "At step 08 of Jaw-Thrust Maneuver. The question asks about step 07, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 APR 25",
+          "section": "Jaw-Thrust Maneuver — step 08",
+          "pages": [
+            1
+          ],
+          "quote": "Keeping airway open, PLACE ear over mouth and nose, looking toward chest and stomach.",
+          "skillId": "TCCC-CMC-SC-28"
+        }
+      },
+      {
+        "text": "LOOK for the chest to rise and fall.",
+        "what": "Look — an instruction from the original Jaw-Thrust Maneuver card.",
+        "when": "At step 09 of Jaw-Thrust Maneuver. The question asks about step 07, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 APR 25",
+          "section": "Jaw-Thrust Maneuver — step 09",
+          "pages": [
+            1
+          ],
+          "quote": "LOOK for the chest to rise and fall.",
+          "skillId": "TCCC-CMC-SC-28"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 07, Pull and push, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-28-ABX-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-28-ABX",
+    "scenario": "A casualty with an open combat wound cannot take oral medication, and ceftriaxone has been selected.",
+    "prompt": "Which ceftriaxone dosage is listed?",
+    "options": [
+      {
+        "text": "DOSAGE(S): 1 GRAM q day.",
+        "what": "Cefadroxil — an instruction from the original Antibiotic Medications card.",
+        "when": "At step 1 of Antibiotic Medications. The question asks about step 3, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28_30 MAY 2026 (Antibiotic Medications)",
+          "section": "Antibiotic Medications — step 1",
+          "pages": [
+            1
+          ],
+          "quote": "DOSAGE(S): 1 GRAM q day.",
+          "skillId": "TCCC-CMC-SC-28-ABX"
+        }
+      },
+      {
+        "text": "DOSAGE(S): 2 GRAMS q day.",
+        "what": "Ceftriaxone — an instruction from the original Antibiotic Medications card.",
+        "when": "At step 3 of Antibiotic Medications.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28_30 MAY 2026 (Antibiotic Medications)",
+          "section": "Antibiotic Medications — step 3",
+          "pages": [
+            1
+          ],
+          "quote": "DOSAGE(S): 2 GRAMS q day.",
+          "skillId": "TCCC-CMC-SC-28-ABX"
+        }
+      },
+      {
+        "text": "DOSAGE(S): 500mg q 6 hours.",
+        "what": "Cephalexin — an instruction from the original Antibiotic Medications card.",
+        "when": "At step 2 of Antibiotic Medications. The question asks about step 3, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28_30 MAY 2026 (Antibiotic Medications)",
+          "section": "Antibiotic Medications — step 2",
+          "pages": [
+            1
+          ],
+          "quote": "DOSAGE(S): 500mg q 6 hours.",
+          "skillId": "TCCC-CMC-SC-28-ABX"
+        }
+      },
+      {
+        "text": "DOSAGE(S): 400mg q day.",
+        "what": "Moxifloxacin — an instruction from the original Antibiotic Medications card.",
+        "when": "At step 5 of Antibiotic Medications. The question asks about step 3, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28_30 MAY 2026 (Antibiotic Medications)",
+          "section": "Antibiotic Medications — step 5",
+          "pages": [
+            1
+          ],
+          "quote": "DOSAGE(S): 400mg q day.",
+          "skillId": "TCCC-CMC-SC-28-ABX"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 3, Ceftriaxone, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-28-TTA-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-28-TTA",
+    "scenario": "You have completed the general Tactical Field Care actions on the Tactical Trauma Assessment Guide.",
+    "prompt": "Which sequence does the card direct for the rest of the casualty assessment?",
+    "options": [
+      {
+        "text": "Splint fractures. Do not disrupt impaled objects. Recheck distal pulse, motor, and sensation.",
+        "what": "S – Splint fractures — an instruction from the original Tactical Trauma Assessment Guide (TTA) card.",
+        "when": "At step 11 of Tactical Trauma Assessment Guide (TTA). The question asks about step 02, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 MAY 2026",
+          "section": "Tactical Trauma Assessment Guide (TTA) — step 11",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "Splint fractures. Do not disrupt impaled objects. Recheck distal pulse, motor, and sensation.",
+          "skillId": "TCCC-CMC-SC-28-TTA"
+        }
+      },
+      {
+        "text": "Communicate with the casualty, if possible.",
+        "what": "Communicate — an instruction from the original Tactical Trauma Assessment Guide (TTA) card.",
+        "when": "At step 12 of Tactical Trauma Assessment Guide (TTA). The question asks about step 02, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 MAY 2026",
+          "section": "Tactical Trauma Assessment Guide (TTA) — step 12",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "Communicate with the casualty, if possible.",
+          "skillId": "TCCC-CMC-SC-28-TTA"
+        }
+      },
+      {
+        "text": "FOLLOW THE MARCH PAWS sequence to perform the rest of the casualty assessment.",
+        "what": "TFC general actions — an instruction from the original Tactical Trauma Assessment Guide (TTA) card.",
+        "when": "At step 02 of Tactical Trauma Assessment Guide (TTA).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 MAY 2026",
+          "section": "Tactical Trauma Assessment Guide (TTA) — step 02",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "FOLLOW THE MARCH PAWS sequence to perform the rest of the casualty assessment.",
+          "skillId": "TCCC-CMC-SC-28-TTA"
+        }
+      },
+      {
+        "text": "DOCUMENT ALL FINDINGS AND TREATMENTS ON A DD FORM 1380 TCCC CASUALTY CARD and attach it to the casualty.",
+        "what": "Document — an instruction from the original Tactical Trauma Assessment Guide (TTA) card.",
+        "when": "At step 14 of Tactical Trauma Assessment Guide (TTA). The question asks about step 02, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 MAY 2026",
+          "section": "Tactical Trauma Assessment Guide (TTA) — step 14",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "DOCUMENT ALL FINDINGS AND TREATMENTS ON A DD FORM 1380 TCCC CASUALTY CARD and attach it to the casualty.",
+          "skillId": "TCCC-CMC-SC-28-TTA"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 02, TFC general actions, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-29-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-29",
+    "scenario": "You are performing Nasopharyngeal Airway (NPA) and have reached step 06: Position.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "LUBRICATE end of NPA device with the sterile water-based lubricating jelly found in the JFAK or with water.",
+        "what": "Lubricate — an instruction from the original Nasopharyngeal Airway (NPA) card.",
+        "when": "At step 04 of Nasopharyngeal Airway (NPA). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-29, 30 APR 25",
+          "section": "Nasopharyngeal Airway (NPA) — step 04",
+          "pages": [
+            1
+          ],
+          "quote": "LUBRICATE end of NPA device with the sterile water-based lubricating jelly found in the JFAK or with water.",
+          "skillId": "TCCC-CMC-SC-29"
+        }
+      },
+      {
+        "text": "EXPOSE opening of casualty’s right nostril by pushing the tip of the nose upward gently.",
+        "what": "Expose — an instruction from the original Nasopharyngeal Airway (NPA) card.",
+        "when": "At step 05 of Nasopharyngeal Airway (NPA). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-29, 30 APR 25",
+          "section": "Nasopharyngeal Airway (NPA) — step 05",
+          "pages": [
+            1
+          ],
+          "quote": "EXPOSE opening of casualty’s right nostril by pushing the tip of the nose upward gently.",
+          "skillId": "TCCC-CMC-SC-29"
+        }
+      },
+      {
+        "text": "REASSESS breathing and respiration by using the LOOK, LISTEN, and FEEL technique.",
+        "what": "Reassess — an instruction from the original Nasopharyngeal Airway (NPA) card.",
+        "when": "At step 08 of Nasopharyngeal Airway (NPA). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-29, 30 APR 25",
+          "section": "Nasopharyngeal Airway (NPA) — step 08",
+          "pages": [
+            1
+          ],
+          "quote": "REASSESS breathing and respiration by using the LOOK, LISTEN, and FEEL technique.",
+          "skillId": "TCCC-CMC-SC-29"
+        }
+      },
+      {
+        "text": "POSITION tube so that the beveled (open) end faces toward the septum.",
+        "what": "Position — an instruction from the original Nasopharyngeal Airway (NPA) card.",
+        "when": "At step 06 of Nasopharyngeal Airway (NPA).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-29, 30 APR 25",
+          "section": "Nasopharyngeal Airway (NPA) — step 06",
+          "pages": [
+            1
+          ],
+          "quote": "POSITION tube so that the beveled (open) end faces toward the septum.",
+          "skillId": "TCCC-CMC-SC-29"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 06, Position, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-30-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-30",
+    "scenario": "You are performing One-Person Bag Valve Mask (BVM) and have reached step 06: Squeeze.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "SQUEEZE the bag with your other hand for 1–2 seconds while observing the chest rise to make certain lungs are inflating effectively.",
+        "what": "Squeeze — an instruction from the original One-Person Bag Valve Mask (BVM) card.",
+        "when": "At step 06 of One-Person Bag Valve Mask (BVM).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-30, 30 APR 25",
+          "section": "One-Person Bag Valve Mask (BVM) — step 06",
+          "pages": [
+            1
+          ],
+          "quote": "SQUEEZE the bag with your other hand for 1–2 seconds while observing the chest rise to make certain lungs are inflating effectively.",
+          "skillId": "TCCC-CMC-SC-30"
+        }
+      },
+      {
+        "text": "MAINTAIN a leakproof mask seal with one hand using firm pressure to hold the mask in position and seal over the patient’s mouth.",
+        "what": "Maintain — an instruction from the original One-Person Bag Valve Mask (BVM) card.",
+        "when": "At step 05 of One-Person Bag Valve Mask (BVM). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-30, 30 APR 25",
+          "section": "One-Person Bag Valve Mask (BVM) — step 05",
+          "pages": [
+            1
+          ],
+          "quote": "MAINTAIN a leakproof mask seal with one hand using firm pressure to hold the mask in position and seal over the patient’s mouth.",
+          "skillId": "TCCC-CMC-SC-30"
+        }
+      },
+      {
+        "text": "CONTINUE SQUEEZING the bag once every 5–6 seconds (10–12 breaths/minute).",
+        "what": "Continue squeezing — an instruction from the original One-Person Bag Valve Mask (BVM) card.",
+        "when": "At step 07 of One-Person Bag Valve Mask (BVM). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-30, 30 APR 25",
+          "section": "One-Person Bag Valve Mask (BVM) — step 07",
+          "pages": [
+            1
+          ],
+          "quote": "CONTINUE SQUEEZING the bag once every 5–6 seconds (10–12 breaths/minute).",
+          "skillId": "TCCC-CMC-SC-30"
+        }
+      },
+      {
+        "text": "CONTINUE ventilation, observe for spontaneous respirations, and periodically check the pulse.",
+        "what": "Continue — an instruction from the original One-Person Bag Valve Mask (BVM) card.",
+        "when": "At step 08 of One-Person Bag Valve Mask (BVM). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-30, 30 APR 25",
+          "section": "One-Person Bag Valve Mask (BVM) — step 08",
+          "pages": [
+            1
+          ],
+          "quote": "CONTINUE ventilation, observe for spontaneous respirations, and periodically check the pulse.",
+          "skillId": "TCCC-CMC-SC-30"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 06, Squeeze, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-31-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-31",
+    "scenario": "You are performing Two-Person Bag Valve Mask (BVM) and have reached step 10: Squeeze.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "OBSERVE for rise and fall of the patient’s chest. (a) If the chest does not rise, reposition the mask to ensure a good seal. Tilt the head and lift the chin to open the airway. (b) If the chest rises and falls, continue with step 12.",
+        "what": "Observe — an instruction from the original Two-Person Bag Valve Mask (BVM) card.",
+        "when": "At step 11 of Two-Person Bag Valve Mask (BVM). The question asks about step 10, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-31, 30 APR 25",
+          "section": "Two-Person Bag Valve Mask (BVM) — step 11",
+          "pages": [
+            1
+          ],
+          "quote": "OBSERVE for rise and fall of the patient’s chest. (a) If the chest does not rise, reposition the mask to ensure a good seal. Tilt the head and lift the chin to open the airway. (b) If the chest rises and falls, continue with step 12.",
+          "skillId": "TCCC-CMC-SC-31"
+        }
+      },
+      {
+        "text": "Second rescuer slowly SQUEEZES BVM with two hands for 1–2 secs until the chest rises.",
+        "what": "Squeeze — an instruction from the original Two-Person Bag Valve Mask (BVM) card.",
+        "when": "At step 10 of Two-Person Bag Valve Mask (BVM).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-31, 30 APR 25",
+          "section": "Two-Person Bag Valve Mask (BVM) — step 10",
+          "pages": [
+            1
+          ],
+          "quote": "Second rescuer slowly SQUEEZES BVM with two hands for 1–2 secs until the chest rises.",
+          "skillId": "TCCC-CMC-SC-31"
+        }
+      },
+      {
+        "text": "SQUEEZE once every 5–6 secs (10–12 breaths/min).",
+        "what": "Squeeze — an instruction from the original Two-Person Bag Valve Mask (BVM) card.",
+        "when": "At step 12 of Two-Person Bag Valve Mask (BVM). The question asks about step 10, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-31, 30 APR 25",
+          "section": "Two-Person Bag Valve Mask (BVM) — step 12",
+          "pages": [
+            1
+          ],
+          "quote": "SQUEEZE once every 5–6 secs (10–12 breaths/min).",
+          "skillId": "TCCC-CMC-SC-31"
+        }
+      },
+      {
+        "text": "CONTINUE ventilations, observe for spontaneous respirations, and periodically check the pulse.",
+        "what": "Continue — an instruction from the original Two-Person Bag Valve Mask (BVM) card.",
+        "when": "At step 13 of Two-Person Bag Valve Mask (BVM). The question asks about step 10, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-31, 30 APR 25",
+          "section": "Two-Person Bag Valve Mask (BVM) — step 13",
+          "pages": [
+            1
+          ],
+          "quote": "CONTINUE ventilations, observe for spontaneous respirations, and periodically check the pulse.",
+          "skillId": "TCCC-CMC-SC-31"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 10, Squeeze, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-31-REC-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-31-REC",
+    "scenario": "You are performing Recovery Position and have reached step 05: Reach across.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "Keep your hand there to GUIDE and SUPPORT the casualty’s head as you roll them over.",
+        "what": "Guide — an instruction from the original Recovery Position card.",
+        "when": "At step 04 of Recovery Position. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-31, 22 APR 2021",
+          "section": "Recovery Position — step 04",
+          "pages": [
+            1
+          ],
+          "quote": "Keep your hand there to GUIDE and SUPPORT the casualty’s head as you roll them over.",
+          "skillId": "TCCC-CMC-SC-31-REC"
+        }
+      },
+      {
+        "text": "Gently PULL the casualty’s knee toward you so the casualty rolls over onto their side facing you.",
+        "what": "Pull — an instruction from the original Recovery Position card.",
+        "when": "At step 06 of Recovery Position. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-31, 22 APR 2021",
+          "section": "Recovery Position — step 06",
+          "pages": [
+            1
+          ],
+          "quote": "Gently PULL the casualty’s knee toward you so the casualty rolls over onto their side facing you.",
+          "skillId": "TCCC-CMC-SC-31-REC"
+        }
+      },
+      {
+        "text": "Use your other arm to REACH ACROSS to the casualty’s knee that is further from you, and PULL casualty’s knee up so that the leg is bent and foot rests on its side.",
+        "what": "Reach across — an instruction from the original Recovery Position card.",
+        "when": "At step 05 of Recovery Position.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-31, 22 APR 2021",
+          "section": "Recovery Position — step 05",
+          "pages": [
+            1
+          ],
+          "quote": "Use your other arm to REACH ACROSS to the casualty’s knee that is further from you, and PULL casualty’s knee up so that the leg is bent and foot rests on its side.",
+          "skillId": "TCCC-CMC-SC-31-REC"
+        }
+      },
+      {
+        "text": "MOVE bent leg that is nearer to you, in front of the casualty’s body so that it is resting on the floor.",
+        "what": "Move — an instruction from the original Recovery Position card.",
+        "when": "At step 07 of Recovery Position. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-31, 22 APR 2021",
+          "section": "Recovery Position — step 07",
+          "pages": [
+            1
+          ],
+          "quote": "MOVE bent leg that is nearer to you, in front of the casualty’s body so that it is resting on the floor.",
+          "skillId": "TCCC-CMC-SC-31-REC"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 05, Reach across, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-37-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-37",
+    "scenario": "You are performing Tourniquet Reposition and have reached step 04: Apply second.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "CHECK for distal pulse.",
+        "what": "Check pulse — an instruction from the original Tourniquet Reposition card.",
+        "when": "At step 03 of Tourniquet Reposition. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-37, 30 MAY 26",
+          "section": "Tourniquet Reposition — step 03",
+          "pages": [
+            1
+          ],
+          "quote": "CHECK for distal pulse.",
+          "skillId": "TCCC-CMC-SC-37"
+        }
+      },
+      {
+        "text": "WATCH the area where bleeding originally took place, ensuring no bleeding reoccurs.",
+        "what": "Watch — an instruction from the original Tourniquet Reposition card.",
+        "when": "At step 06 of Tourniquet Reposition. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-37, 30 MAY 26",
+          "section": "Tourniquet Reposition — step 06",
+          "pages": [
+            1
+          ],
+          "quote": "WATCH the area where bleeding originally took place, ensuring no bleeding reoccurs.",
+          "skillId": "TCCC-CMC-SC-37"
+        }
+      },
+      {
+        "text": "ASSESS to ensure distal pulse is absent, and bleeding is still controlled.",
+        "what": "Assess — an instruction from the original Tourniquet Reposition card.",
+        "when": "At step 07 of Tourniquet Reposition. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-37, 30 MAY 26",
+          "section": "Tourniquet Reposition — step 07",
+          "pages": [
+            1
+          ],
+          "quote": "ASSESS to ensure distal pulse is absent, and bleeding is still controlled.",
+          "skillId": "TCCC-CMC-SC-37"
+        }
+      },
+      {
+        "text": "APPLY a second CoTCCC-recommended tourniquet directly on skin 2-3” above the bleeding site if possible (see Tourniquet Application Instructions).",
+        "what": "Apply second — an instruction from the original Tourniquet Reposition card.",
+        "when": "At step 04 of Tourniquet Reposition.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-37, 30 MAY 26",
+          "section": "Tourniquet Reposition — step 04",
+          "pages": [
+            1
+          ],
+          "quote": "APPLY a second CoTCCC-recommended tourniquet directly on skin 2-3” above the bleeding site if possible (see Tourniquet Application Instructions).",
+          "skillId": "TCCC-CMC-SC-37"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 04, Apply second, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-38-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-38",
+    "scenario": "You are performing Pelvic Compression Device (PCD) and have reached step 06: Pull.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "PULL opposing straps firmly in the opposite direction until you hear and feel the buckle click.",
+        "what": "Pull — an instruction from the original Pelvic Compression Device (PCD) card.",
+        "when": "At step 06 of Pelvic Compression Device (PCD).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-38, 30 APR 25",
+          "section": "Pelvic Compression Device (PCD) — step 06",
+          "pages": [
+            1
+          ],
+          "quote": "PULL opposing straps firmly in the opposite direction until you hear and feel the buckle click.",
+          "skillId": "TCCC-CMC-SC-38"
+        }
+      },
+      {
+        "text": "PLACE the strap through the buckle and pull completely through.",
+        "what": "Place — an instruction from the original Pelvic Compression Device (PCD) card.",
+        "when": "At step 05 of Pelvic Compression Device (PCD). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-38, 30 APR 25",
+          "section": "Pelvic Compression Device (PCD) — step 05",
+          "pages": [
+            1
+          ],
+          "quote": "PLACE the strap through the buckle and pull completely through.",
+          "skillId": "TCCC-CMC-SC-38"
+        }
+      },
+      {
+        "text": "MAINTAIN tension and immediately press free end of the strap onto the surface of the PCD.",
+        "what": "Maintain — an instruction from the original Pelvic Compression Device (PCD) card.",
+        "when": "At step 07 of Pelvic Compression Device (PCD). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-38, 30 APR 25",
+          "section": "Pelvic Compression Device (PCD) — step 07",
+          "pages": [
+            1
+          ],
+          "quote": "MAINTAIN tension and immediately press free end of the strap onto the surface of the PCD.",
+          "skillId": "TCCC-CMC-SC-38"
+        }
+      },
+      {
+        "text": "MONITOR the casualty for effective hemorrhage control by assessing for shock (altered mental status in the absence of brain injury and/or weak or absent radial pulse), as these are signs of internal bleeding that may not be visible.",
+        "what": "Monitor — an instruction from the original Pelvic Compression Device (PCD) card.",
+        "when": "At step 09 of Pelvic Compression Device (PCD). The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-38, 30 APR 25",
+          "section": "Pelvic Compression Device (PCD) — step 09",
+          "pages": [
+            1
+          ],
+          "quote": "MONITOR the casualty for effective hemorrhage control by assessing for shock (altered mental status in the absence of brain injury and/or weak or absent radial pulse), as these are signs of internal bleeding that may not be visible.",
+          "skillId": "TCCC-CMC-SC-38"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 06, Pull, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-38-TQC-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-38-TQC",
+    "scenario": "You are performing Tourniquet Conversion and have reached step 05: Apply pressure.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "STEP 3 NOTE: Fill and pack the whole wound cavity tightly while keeping firm pressure on the wound. More than one hemostatic dressing or gauze may be required.",
+        "what": "Fill the cavity — an instruction from the original Tourniquet Conversion card.",
+        "when": "At step 03b of Tourniquet Conversion. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-38, 30 MAY 2026",
+          "section": "Tourniquet Conversion — step 03b",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "STEP 3 NOTE: Fill and pack the whole wound cavity tightly while keeping firm pressure on the wound. More than one hemostatic dressing or gauze may be required.",
+          "skillId": "TCCC-CMC-SC-38-TQC"
+        }
+      },
+      {
+        "text": "AFTER packing, continue to apply firm, manual pressure for a minimum of 3 minutes.",
+        "what": "Apply pressure — an instruction from the original Tourniquet Conversion card.",
+        "when": "At step 05 of Tourniquet Conversion.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-38, 30 MAY 2026",
+          "section": "Tourniquet Conversion — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "AFTER packing, continue to apply firm, manual pressure for a minimum of 3 minutes.",
+          "skillId": "TCCC-CMC-SC-38-TQC"
+        }
+      },
+      {
+        "text": "ENSURE the hemostatic dressing or gauze extends 1–2” above the skin.",
+        "what": "Ensure — an instruction from the original Tourniquet Conversion card.",
+        "when": "At step 04 of Tourniquet Conversion. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-38, 30 MAY 2026",
+          "section": "Tourniquet Conversion — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ENSURE the hemostatic dressing or gauze extends 1–2” above the skin.",
+          "skillId": "TCCC-CMC-SC-38-TQC"
+        }
+      },
+      {
+        "text": "ANNOTATE the time of tourniquet release on the DD Form 1380 TCCC Casualty Card.",
+        "what": "Annotate — an instruction from the original Tourniquet Conversion card.",
+        "when": "At step 11 of Tourniquet Conversion. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-38, 30 MAY 2026",
+          "section": "Tourniquet Conversion — step 11",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ANNOTATE the time of tourniquet release on the DD Form 1380 TCCC Casualty Card.",
+          "skillId": "TCCC-CMC-SC-38-TQC"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 05, Apply pressure, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-40-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-40",
+    "scenario": "You are performing Tibia Intraosseous (EZ-IO®) and have reached step 09: Position.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "LOCATE the proper site for EZ-IO insertion, one finger width medial to the proximal tibial tuberosity (usually found 3 cm below the patella).",
+        "what": "Locate site — an instruction from the original Tibia Intraosseous (EZ-IO®) card.",
+        "when": "At step 04 of Tibia Intraosseous (EZ-IO®). The question asks about step 09, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-40, 30 APR 25",
+          "section": "Tibia Intraosseous (EZ-IO®) — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "LOCATE the proper site for EZ-IO insertion, one finger width medial to the proximal tibial tuberosity (usually found 3 cm below the patella).",
+          "skillId": "TCCC-CMC-SC-40"
+        }
+      },
+      {
+        "text": "CONNECT primed extension set through the 90-degree IO tubing to the Luer lock EZ-IO hub.",
+        "what": "Connect — an instruction from the original Tibia Intraosseous (EZ-IO®) card.",
+        "when": "At step 15 of Tibia Intraosseous (EZ-IO®). The question asks about step 09, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-40, 30 APR 25",
+          "section": "Tibia Intraosseous (EZ-IO®) — step 15",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "CONNECT primed extension set through the 90-degree IO tubing to the Luer lock EZ-IO hub.",
+          "skillId": "TCCC-CMC-SC-40"
+        }
+      },
+      {
+        "text": "POSITION the driver or the needle set at the insertion site with the needle at a 90-degree angle to the surface of the bone.",
+        "what": "Position — an instruction from the original Tibia Intraosseous (EZ-IO®) card.",
+        "when": "At step 09 of Tibia Intraosseous (EZ-IO®).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-40, 30 APR 25",
+          "section": "Tibia Intraosseous (EZ-IO®) — step 09",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "POSITION the driver or the needle set at the insertion site with the needle at a 90-degree angle to the surface of the bone.",
+          "skillId": "TCCC-CMC-SC-40"
+        }
+      },
+      {
+        "text": "ASPIRATE to confirm needle is in the marrow (should see flash of blood-tinged material) and flush catheter with 10 ml flush using a rapid infusion.",
+        "what": "Aspirate — an instruction from the original Tibia Intraosseous (EZ-IO®) card.",
+        "when": "At step 16 of Tibia Intraosseous (EZ-IO®). The question asks about step 09, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-40, 30 APR 25",
+          "section": "Tibia Intraosseous (EZ-IO®) — step 16",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ASPIRATE to confirm needle is in the marrow (should see flash of blood-tinged material) and flush catheter with 10 ml flush using a rapid infusion.",
+          "skillId": "TCCC-CMC-SC-40"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 09, Position, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-41-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-41",
+    "scenario": "You are performing Sternal Intraosseous (FAST1® IO) and have reached step 07: Remove cap.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "LOCATE suprasternal notch landmark.",
+        "what": "Locate — an instruction from the original Sternal Intraosseous (FAST1® IO) card.",
+        "when": "At step 03 of Sternal Intraosseous (FAST1® IO). The question asks about step 07, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-41, 30 APR 25",
+          "section": "Sternal Intraosseous (FAST1® IO) — step 03",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "LOCATE suprasternal notch landmark.",
+          "skillId": "TCCC-CMC-SC-41"
+        }
+      },
+      {
+        "text": "APPLY increasing pressure along the introducer axis until release is felt and heard.",
+        "what": "Apply pressure — an instruction from the original Sternal Intraosseous (FAST1® IO) card.",
+        "when": "At step 09 of Sternal Intraosseous (FAST1® IO). The question asks about step 07, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-41, 30 APR 25",
+          "section": "Sternal Intraosseous (FAST1® IO) — step 09",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "APPLY increasing pressure along the introducer axis until release is felt and heard.",
+          "skillId": "TCCC-CMC-SC-41"
+        }
+      },
+      {
+        "text": "CONNECT the syringe, aspirate to confirm needle is in the marrow (should see flash of blood-tinged material) and flush the infusion tube with 5 ml of sterile IV solution.",
+        "what": "Aspirate & flush — an instruction from the original Sternal Intraosseous (FAST1® IO) card.",
+        "when": "At step 13 of Sternal Intraosseous (FAST1® IO). The question asks about step 07, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-41, 30 APR 25",
+          "section": "Sternal Intraosseous (FAST1® IO) — step 13",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "CONNECT the syringe, aspirate to confirm needle is in the marrow (should see flash of blood-tinged material) and flush the infusion tube with 5 ml of sterile IV solution.",
+          "skillId": "TCCC-CMC-SC-41"
+        }
+      },
+      {
+        "text": "REMOVE the cap from the FAST1 device and place the bone needle cluster into the target zone of the target patch.",
+        "what": "Remove cap — an instruction from the original Sternal Intraosseous (FAST1® IO) card.",
+        "when": "At step 07 of Sternal Intraosseous (FAST1® IO).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-41, 30 APR 25",
+          "section": "Sternal Intraosseous (FAST1® IO) — step 07",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "REMOVE the cap from the FAST1 device and place the bone needle cluster into the target zone of the target patch.",
+          "skillId": "TCCC-CMC-SC-41"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 07, Remove cap, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-42-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-42",
+    "scenario": "You are performing Hypothermia Prevention and Treatment and have reached step 06: Improvise vapor barrier.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "If commercial vapor barrier shell is not available, PLACE the casualty centered on an impermeable vapor barrier (space blanket, survival blanket, plastic tarp, waterproof sleeping bag shell, body bag, etc.).",
+        "what": "Improvise vapor barrier — an instruction from the original Hypothermia Prevention and Treatment card.",
+        "when": "At step 06 of Hypothermia Prevention and Treatment.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-42, 16 MAY 2021",
+          "section": "Hypothermia Prevention and Treatment — step 06",
+          "pages": [
+            1
+          ],
+          "quote": "If commercial vapor barrier shell is not available, PLACE the casualty centered on an impermeable vapor barrier (space blanket, survival blanket, plastic tarp, waterproof sleeping bag shell, body bag, etc.).",
+          "skillId": "TCCC-CMC-SC-42"
+        }
+      },
+      {
+        "text": "If an active warming device is available, open the active warming device package, REMOVE the device, and EXPOSE to air (per manufacturer’s guidance).",
+        "what": "Prepare active warming — an instruction from the original Hypothermia Prevention and Treatment card.",
+        "when": "At step 07 of Hypothermia Prevention and Treatment. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-42, 16 MAY 2021",
+          "section": "Hypothermia Prevention and Treatment — step 07",
+          "pages": [
+            1
+          ],
+          "quote": "If an active warming device is available, open the active warming device package, REMOVE the device, and EXPOSE to air (per manufacturer’s guidance).",
+          "skillId": "TCCC-CMC-SC-42"
+        }
+      },
+      {
+        "text": "APPLY the active warming device on the casualty’s anterior torso and under the arms in the axillae.",
+        "what": "Apply active warming — an instruction from the original Hypothermia Prevention and Treatment card.",
+        "when": "At step 08 of Hypothermia Prevention and Treatment. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-42, 16 MAY 2021",
+          "section": "Hypothermia Prevention and Treatment — step 08",
+          "pages": [
+            1
+          ],
+          "quote": "APPLY the active warming device on the casualty’s anterior torso and under the arms in the axillae.",
+          "skillId": "TCCC-CMC-SC-42"
+        }
+      },
+      {
+        "text": "If an active warming device is not available, WRAP passive warming materials (blanket, etc.) under and around the casualty, including the head.",
+        "what": "Apply passive warming — an instruction from the original Hypothermia Prevention and Treatment card.",
+        "when": "At step 09 of Hypothermia Prevention and Treatment. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-42, 16 MAY 2021",
+          "section": "Hypothermia Prevention and Treatment — step 09",
+          "pages": [
+            1
+          ],
+          "quote": "If an active warming device is not available, WRAP passive warming materials (blanket, etc.) under and around the casualty, including the head.",
+          "skillId": "TCCC-CMC-SC-42"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 06, Improvise vapor barrier, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-42-ELDON-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-42-ELDON",
+    "scenario": "You are performing Tactical Field Care Blood Typing Instruction and have reached step 11: Tilt card.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "SQUEEZE THE FINGERTIP at the puncture site, use one of the EldonSticks to scoop up a small amount of the donor’s blood.",
+        "what": "Collect blood — an instruction from the original Tactical Field Care Blood Typing Instruction card.",
+        "when": "At step 09 of Tactical Field Care Blood Typing Instruction. The question asks about step 11, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, printed as TCCC-CMC-SC-42, 30 APR 25",
+          "section": "Tactical Field Care Blood Typing Instruction — step 09",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "SQUEEZE THE FINGERTIP at the puncture site, use one of the EldonSticks to scoop up a small amount of the donor’s blood.",
+          "skillId": "TCCC-CMC-SC-42-ELDON"
+        }
+      },
+      {
+        "text": "TILT THE CARD gently at each plane for 10 seconds. All four planes will be tilted for a total of 40 seconds to encourage mixing/agglutination.",
+        "what": "Tilt card — an instruction from the original Tactical Field Care Blood Typing Instruction card.",
+        "when": "At step 11 of Tactical Field Care Blood Typing Instruction.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, printed as TCCC-CMC-SC-42, 30 APR 25",
+          "section": "Tactical Field Care Blood Typing Instruction — step 11",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "TILT THE CARD gently at each plane for 10 seconds. All four planes will be tilted for a total of 40 seconds to encourage mixing/agglutination.",
+          "skillId": "TCCC-CMC-SC-42-ELDON"
+        }
+      },
+      {
+        "text": "ANNOTATE A-B-O and Rh blood type on the EldonCard.",
+        "what": "Annotate blood type — an instruction from the original Tactical Field Care Blood Typing Instruction card.",
+        "when": "At step 14 of Tactical Field Care Blood Typing Instruction. The question asks about step 11, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, printed as TCCC-CMC-SC-42, 30 APR 25",
+          "section": "Tactical Field Care Blood Typing Instruction — step 14",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ANNOTATE A-B-O and Rh blood type on the EldonCard.",
+          "skillId": "TCCC-CMC-SC-42-ELDON"
+        }
+      },
+      {
+        "text": "PLACE the plastic cover over the used EldonCard and ensure it accompanies the DD 1380.",
+        "what": "Cover card — an instruction from the original Tactical Field Care Blood Typing Instruction card.",
+        "when": "At step 15 of Tactical Field Care Blood Typing Instruction. The question asks about step 11, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, printed as TCCC-CMC-SC-42, 30 APR 25",
+          "section": "Tactical Field Care Blood Typing Instruction — step 15",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PLACE the plastic cover over the used EldonCard and ensure it accompanies the DD 1380.",
+          "skillId": "TCCC-CMC-SC-42-ELDON"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 11, Tilt card, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-44-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-44",
+    "scenario": "You are performing Rigid Eye Shield and have reached step 05: Secure.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "EXAMINE the eyes for any deformities, contusions, abrasions, penetrating objects, bruising (black eye(s)), lacerations, or swelling.",
+        "what": "Examine — an instruction from the original Rigid Eye Shield card.",
+        "when": "At step 02 of Rigid Eye Shield. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-44, 15 MAY 25",
+          "section": "Rigid Eye Shield — step 02",
+          "pages": [
+            1
+          ],
+          "quote": "EXAMINE the eyes for any deformities, contusions, abrasions, penetrating objects, bruising (black eye(s)), lacerations, or swelling.",
+          "skillId": "TCCC-CMC-SC-44"
+        }
+      },
+      {
+        "text": "PERFORM a rapid field test of visual acuity (see Eye Trauma Visual Acuity Test Instruction).",
+        "what": "Perform — an instruction from the original Rigid Eye Shield card.",
+        "when": "At step 03 of Rigid Eye Shield. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-44, 15 MAY 25",
+          "section": "Rigid Eye Shield — step 03",
+          "pages": [
+            1
+          ],
+          "quote": "PERFORM a rapid field test of visual acuity (see Eye Trauma Visual Acuity Test Instruction).",
+          "skillId": "TCCC-CMC-SC-44"
+        }
+      },
+      {
+        "text": "SECURE the rigid eye shield with tape at a 45-degree angle across the forehead and cheek.",
+        "what": "Secure — an instruction from the original Rigid Eye Shield card.",
+        "when": "At step 05 of Rigid Eye Shield.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-44, 15 MAY 25",
+          "section": "Rigid Eye Shield — step 05",
+          "pages": [
+            1
+          ],
+          "quote": "SECURE the rigid eye shield with tape at a 45-degree angle across the forehead and cheek.",
+          "skillId": "TCCC-CMC-SC-44"
+        }
+      },
+      {
+        "text": "COVER the casualty’s injured eye with a rigid eye shield (not a pressure patch).",
+        "what": "Cover — an instruction from the original Rigid Eye Shield card.",
+        "when": "At step 04 of Rigid Eye Shield. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-44, 15 MAY 25",
+          "section": "Rigid Eye Shield — step 04",
+          "pages": [
+            1
+          ],
+          "quote": "COVER the casualty’s injured eye with a rigid eye shield (not a pressure patch).",
+          "skillId": "TCCC-CMC-SC-44"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 05, Secure, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-45-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-45",
+    "scenario": "You are performing Rapid Visual Acuity Testing and have reached step 04: Determine.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "(c) IDENTIFY hand motion.",
+        "what": "Hand motion — an instruction from the original Rapid Visual Acuity Testing card.",
+        "when": "At step 02c of Rapid Visual Acuity Testing. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-45, 15 MAY 25",
+          "section": "Rapid Visual Acuity Testing — step 02c",
+          "pages": [
+            1
+          ],
+          "quote": "(c) IDENTIFY hand motion.",
+          "skillId": "TCCC-CMC-SC-45"
+        }
+      },
+      {
+        "text": "(d) IDENTIFY light versus dark by covering and uncovering the eye.",
+        "what": "Light vs dark — an instruction from the original Rapid Visual Acuity Testing card.",
+        "when": "At step 02d of Rapid Visual Acuity Testing. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-45, 15 MAY 25",
+          "section": "Rapid Visual Acuity Testing — step 02d",
+          "pages": [
+            1
+          ],
+          "quote": "(d) IDENTIFY light versus dark by covering and uncovering the eye.",
+          "skillId": "TCCC-CMC-SC-45"
+        }
+      },
+      {
+        "text": "REPEAT the procedure for the other eye.",
+        "what": "Repeat — an instruction from the original Rapid Visual Acuity Testing card.",
+        "when": "At step 03 of Rapid Visual Acuity Testing. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-45, 15 MAY 25",
+          "section": "Rapid Visual Acuity Testing — step 03",
+          "pages": [
+            1
+          ],
+          "quote": "REPEAT the procedure for the other eye.",
+          "skillId": "TCCC-CMC-SC-45"
+        }
+      },
+      {
+        "text": "DETERMINE acuity assessment findings based on what the casualty can see (e.g., can read text or count fingers at 2 feet).",
+        "what": "Determine — an instruction from the original Rapid Visual Acuity Testing card.",
+        "when": "At step 04 of Rapid Visual Acuity Testing.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-45, 15 MAY 25",
+          "section": "Rapid Visual Acuity Testing — step 04",
+          "pages": [
+            1
+          ],
+          "quote": "DETERMINE acuity assessment findings based on what the casualty can see (e.g., can read text or count fingers at 2 feet).",
+          "skillId": "TCCC-CMC-SC-45"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 04, Determine, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-48-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-48",
+    "scenario": "You are performing Open Abdominal Wound and have reached step 10: Secure.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "SECURE the impermeable dressing to the patient using adhesive bandage (examples: 3M™ Ioban™, chest seal).",
+        "what": "Secure — an instruction from the original Open Abdominal Wound card.",
+        "when": "At step 10 of Open Abdominal Wound.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-48, 15 MAY 25",
+          "section": "Open Abdominal Wound — step 10",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "SECURE the impermeable dressing to the patient using adhesive bandage (examples: 3M™ Ioban™, chest seal).",
+          "skillId": "TCCC-CMC-SC-48"
+        }
+      },
+      {
+        "text": "APPLY combat gauze or CoTCCC-recommended hemostatic dressing to any uncontrolled bleeding.",
+        "what": "Apply — an instruction from the original Open Abdominal Wound card.",
+        "when": "At step 04 of Open Abdominal Wound. The question asks about step 10, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-48, 15 MAY 25",
+          "section": "Open Abdominal Wound — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "APPLY combat gauze or CoTCCC-recommended hemostatic dressing to any uncontrolled bleeding.",
+          "skillId": "TCCC-CMC-SC-48"
+        }
+      },
+      {
+        "text": "STABILIZE any protruding objects (see Impaled Object Skill Card).",
+        "what": "Stabilize — an instruction from the original Open Abdominal Wound card.",
+        "when": "At step 07 of Open Abdominal Wound. The question asks about step 10, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-48, 15 MAY 25",
+          "section": "Open Abdominal Wound — step 07",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "STABILIZE any protruding objects (see Impaled Object Skill Card).",
+          "skillId": "TCCC-CMC-SC-48"
+        }
+      },
+      {
+        "text": "COVER the dressed, eviscerated organs with water impermeable non-adhesive material (preferably transparent to allow re-assessment for ongoing bleeding). Examples include the sterile side of a plastic wrapper, IV bag, clear food wrap, etc.",
+        "what": "Cover — an instruction from the original Open Abdominal Wound card.",
+        "when": "At step 09 of Open Abdominal Wound. The question asks about step 10, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-48, 15 MAY 25",
+          "section": "Open Abdominal Wound — step 09",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "COVER the dressed, eviscerated organs with water impermeable non-adhesive material (preferably transparent to allow re-assessment for ongoing bleeding). Examples include the sterile side of a plastic wrapper, IV bag, clear food wrap, etc.",
+          "skillId": "TCCC-CMC-SC-48"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 10, Secure, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-49-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-49",
+    "scenario": "You are performing Impaled Object and have reached step 04: Direct.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "If the impaled object is PROTRUDING from an extremity, check the pulse distal to the wound to determine if circulation is impaired.",
+        "what": "Check pulse — an instruction from the original Impaled Object card.",
+        "when": "At step 02 of Impaled Object. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-49, 15 MAY 25",
+          "section": "Impaled Object — step 02",
+          "pages": [
+            1
+          ],
+          "quote": "If the impaled object is PROTRUDING from an extremity, check the pulse distal to the wound to determine if circulation is impaired.",
+          "skillId": "TCCC-CMC-SC-49"
+        }
+      },
+      {
+        "text": "DIRECT the CLS or another first responder to manually stabilize the impaled object while you dress the wound.",
+        "what": "Direct — an instruction from the original Impaled Object card.",
+        "when": "At step 04 of Impaled Object.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-49, 15 MAY 25",
+          "section": "Impaled Object — step 04",
+          "pages": [
+            1
+          ],
+          "quote": "DIRECT the CLS or another first responder to manually stabilize the impaled object while you dress the wound.",
+          "skillId": "TCCC-CMC-SC-49"
+        }
+      },
+      {
+        "text": "ASSESS wound, and if serious bleeding present, apply direct pressure to control bleeding, ensuring not to apply pressure to the impaled object.",
+        "what": "Assess — an instruction from the original Impaled Object card.",
+        "when": "At step 03 of Impaled Object. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-49, 15 MAY 25",
+          "section": "Impaled Object — step 03",
+          "pages": [
+            1
+          ],
+          "quote": "ASSESS wound, and if serious bleeding present, apply direct pressure to control bleeding, ensuring not to apply pressure to the impaled object.",
+          "skillId": "TCCC-CMC-SC-49"
+        }
+      },
+      {
+        "text": "APPLY additional dressings, if needed, by building up the area around the impaled object to further protect and stabilize the impaled object.",
+        "what": "Apply — an instruction from the original Impaled Object card.",
+        "when": "At step 06 of Impaled Object. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-49, 15 MAY 25",
+          "section": "Impaled Object — step 06",
+          "pages": [
+            1
+          ],
+          "quote": "APPLY additional dressings, if needed, by building up the area around the impaled object to further protect and stabilize the impaled object.",
+          "skillId": "TCCC-CMC-SC-49"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 04, Direct, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-50-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-50",
+    "scenario": "You are performing Amputation Bandaging and have reached step 03: Apply wrap.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "EXPOSE the injury and assess the bleeding source.",
+        "what": "Expose — an instruction from the original Amputation Bandaging card.",
+        "when": "At step 01 of Amputation Bandaging. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-50, 15 MAY 25",
+          "section": "Amputation Bandaging — step 01",
+          "pages": [
+            1
+          ],
+          "quote": "EXPOSE the injury and assess the bleeding source.",
+          "skillId": "TCCC-CMC-SC-50"
+        }
+      },
+      {
+        "text": "PLACE and loosely wrap the amputated body part, if found, in saline-moistened sterile gauze.",
+        "what": "Place — an instruction from the original Amputation Bandaging card.",
+        "when": "At step 04 of Amputation Bandaging. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-50, 15 MAY 25",
+          "section": "Amputation Bandaging — step 04",
+          "pages": [
+            1
+          ],
+          "quote": "PLACE and loosely wrap the amputated body part, if found, in saline-moistened sterile gauze.",
+          "skillId": "TCCC-CMC-SC-50"
+        }
+      },
+      {
+        "text": "APPLY elastic wrap or cravats over the gauze, extending 4 inches above the wound.",
+        "what": "Apply wrap — an instruction from the original Amputation Bandaging card.",
+        "when": "At step 03 of Amputation Bandaging.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-50, 15 MAY 25",
+          "section": "Amputation Bandaging — step 03",
+          "pages": [
+            1
+          ],
+          "quote": "APPLY elastic wrap or cravats over the gauze, extending 4 inches above the wound.",
+          "skillId": "TCCC-CMC-SC-50"
+        }
+      },
+      {
+        "text": "SEAL the amputated body part inside a plastic bag or wrap it in a cravat.",
+        "what": "Seal — an instruction from the original Amputation Bandaging card.",
+        "when": "At step 05 of Amputation Bandaging. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-50, 15 MAY 25",
+          "section": "Amputation Bandaging — step 05",
+          "pages": [
+            1
+          ],
+          "quote": "SEAL the amputated body part inside a plastic bag or wrap it in a cravat.",
+          "skillId": "TCCC-CMC-SC-50"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 03, Apply wrap, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-52-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-52",
+    "scenario": "You are performing Burn Treatment and have reached step 07: Initiate fluid resuscitation.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "ESTIMATE total body surface area (TBSA) burned to the nearest 10%.",
+        "what": "Estimate TBSA — an instruction from the original Burn Treatment card.",
+        "when": "At step 03 of Burn Treatment. The question asks about step 07, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-52, 15 MAY 25",
+          "section": "Burn Treatment — step 03",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ESTIMATE total body surface area (TBSA) burned to the nearest 10%.",
+          "skillId": "TCCC-CMC-SC-52"
+        }
+      },
+      {
+        "text": "KEEP the casualty warm and prevent hypothermia.",
+        "what": "Keep warm — an instruction from the original Burn Treatment card.",
+        "when": "At step 06 of Burn Treatment. The question asks about step 07, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-52, 15 MAY 25",
+          "section": "Burn Treatment — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "KEEP the casualty warm and prevent hypothermia.",
+          "skillId": "TCCC-CMC-SC-52"
+        }
+      },
+      {
+        "text": "ANALGESIA MAY BE ADMINISTERED to treat burn pain.",
+        "what": "Analgesia — an instruction from the original Burn Treatment card.",
+        "when": "At step 08 of Burn Treatment. The question asks about step 07, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-52, 15 MAY 25",
+          "section": "Burn Treatment — step 08",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ANALGESIA MAY BE ADMINISTERED to treat burn pain.",
+          "skillId": "TCCC-CMC-SC-52"
+        }
+      },
+      {
+        "text": "For burns greater than 20% total body surface area (TBSA), initiate FLUID RESUSCITATION according to the USAISR Rule of Ten.",
+        "what": "Initiate fluid resuscitation — an instruction from the original Burn Treatment card.",
+        "when": "At step 07 of Burn Treatment.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-52, 15 MAY 25",
+          "section": "Burn Treatment — step 07",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "For burns greater than 20% total body surface area (TBSA), initiate FLUID RESUSCITATION according to the USAISR Rule of Ten.",
+          "skillId": "TCCC-CMC-SC-52"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 07, Initiate fluid resuscitation, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-53-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-53",
+    "scenario": "You are performing Malleable Splint Instruction and have reached step 09: Tie.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "TIE cravats or cloth strips (and ensure that knots are tied over splinting material, not on the arm) or wrap elastic bandages around the splint to secure it in place.",
+        "what": "Tie — an instruction from the original Malleable Splint Instruction card.",
+        "when": "At step 09 of Malleable Splint Instruction.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-53, 22 APR 25",
+          "section": "Malleable Splint Instruction — step 09",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "TIE cravats or cloth strips (and ensure that knots are tied over splinting material, not on the arm) or wrap elastic bandages around the splint to secure it in place.",
+          "skillId": "TCCC-CMC-SC-53"
+        }
+      },
+      {
+        "text": "ASSESS pulse, motor, and sensory (PMS) function distal to fracture.",
+        "what": "Assess — an instruction from the original Malleable Splint Instruction card.",
+        "when": "At step 02 of Malleable Splint Instruction. The question asks about step 09, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-53, 22 APR 25",
+          "section": "Malleable Splint Instruction — step 02",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ASSESS pulse, motor, and sensory (PMS) function distal to fracture.",
+          "skillId": "TCCC-CMC-SC-53"
+        }
+      },
+      {
+        "text": "ENSURE that any open injuries are bandaged and bleeding has been controlled.",
+        "what": "Ensure — an instruction from the original Malleable Splint Instruction card.",
+        "when": "At step 04 of Malleable Splint Instruction. The question asks about step 09, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-53, 22 APR 25",
+          "section": "Malleable Splint Instruction — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ENSURE that any open injuries are bandaged and bleeding has been controlled.",
+          "skillId": "TCCC-CMC-SC-53"
+        }
+      },
+      {
+        "text": "TUCK in the ends of the cravats so that they will not get caught on obstacles during movement.",
+        "what": "Tuck — an instruction from the original Malleable Splint Instruction card.",
+        "when": "At step 10 of Malleable Splint Instruction. The question asks about step 09, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-53, 22 APR 25",
+          "section": "Malleable Splint Instruction — step 10",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "TUCK in the ends of the cravats so that they will not get caught on obstacles during movement.",
+          "skillId": "TCCC-CMC-SC-53"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 09, Tie, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-54-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-54",
+    "scenario": "You are performing Rigid Splint Instruction and have reached step 09: Tie.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "ASSESS pulse, motor, and sensory (PMS) function distal to fracture.",
+        "what": "Assess — an instruction from the original Rigid Splint Instruction card.",
+        "when": "At step 02 of Rigid Splint Instruction. The question asks about step 09, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-54, 22 APR 25",
+          "section": "Rigid Splint Instruction — step 02",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ASSESS pulse, motor, and sensory (PMS) function distal to fracture.",
+          "skillId": "TCCC-CMC-SC-54"
+        }
+      },
+      {
+        "text": "TIE cravats or cloth strips (and ensure that knots are tied over splinting material, not on the arm) or wrap elastic bandages around the splint to secure it in place.",
+        "what": "Tie — an instruction from the original Rigid Splint Instruction card.",
+        "when": "At step 09 of Rigid Splint Instruction.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-54, 22 APR 25",
+          "section": "Rigid Splint Instruction — step 09",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "TIE cravats or cloth strips (and ensure that knots are tied over splinting material, not on the arm) or wrap elastic bandages around the splint to secure it in place.",
+          "skillId": "TCCC-CMC-SC-54"
+        }
+      },
+      {
+        "text": "ENSURE that any open injuries are bandaged and bleeding has been controlled.",
+        "what": "Ensure — an instruction from the original Rigid Splint Instruction card.",
+        "when": "At step 04 of Rigid Splint Instruction. The question asks about step 09, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-54, 22 APR 25",
+          "section": "Rigid Splint Instruction — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "ENSURE that any open injuries are bandaged and bleeding has been controlled.",
+          "skillId": "TCCC-CMC-SC-54"
+        }
+      },
+      {
+        "text": "TUCK in the ends of the cravats so that they will not get caught on obstacles during movement.",
+        "what": "Tuck — an instruction from the original Rigid Splint Instruction card.",
+        "when": "At step 10 of Rigid Splint Instruction. The question asks about step 09, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-54, 22 APR 25",
+          "section": "Rigid Splint Instruction — step 10",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "TUCK in the ends of the cravats so that they will not get caught on obstacles during movement.",
+          "skillId": "TCCC-CMC-SC-54"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 09, Tie, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-56-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-56",
+    "scenario": "You are performing Radial Pulse Assessment and have reached step 05: Count.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "PLACE your fingers next to the ligament on the same side as the casualty’s thumb.",
+        "what": "Place — an instruction from the original Radial Pulse Assessment card.",
+        "when": "At step 03 of Radial Pulse Assessment. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-56, 30 AUG 2025",
+          "section": "Radial Pulse Assessment — step 03",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PLACE your fingers next to the ligament on the same side as the casualty’s thumb.",
+          "skillId": "TCCC-CMC-SC-56"
+        }
+      },
+      {
+        "text": "PRESS your fingers into the hollow space to feel the radial artery beneath the skin.",
+        "what": "Press — an instruction from the original Radial Pulse Assessment card.",
+        "when": "At step 04 of Radial Pulse Assessment. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-56, 30 AUG 2025",
+          "section": "Radial Pulse Assessment — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PRESS your fingers into the hollow space to feel the radial artery beneath the skin.",
+          "skillId": "TCCC-CMC-SC-56"
+        }
+      },
+      {
+        "text": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+        "what": "Count — an instruction from the original Radial Pulse Assessment card.",
+        "when": "At step 05 of Radial Pulse Assessment.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-56, 30 AUG 2025",
+          "section": "Radial Pulse Assessment — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+          "skillId": "TCCC-CMC-SC-56"
+        }
+      },
+      {
+        "text": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+        "what": "Multiply — an instruction from the original Radial Pulse Assessment card.",
+        "when": "At step 06 of Radial Pulse Assessment. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-56, 30 AUG 2025",
+          "section": "Radial Pulse Assessment — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+          "skillId": "TCCC-CMC-SC-56"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 05, Count, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-56-CAROTID-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-56-CAROTID",
+    "scenario": "You are performing Carotid Pulse Assessment and have reached step 04: Count.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "PLACE your middle and index finger on the side of the casualty’s neck, to the side of the trachea, to find the carotid artery.",
+        "what": "Place — an instruction from the original Carotid Pulse Assessment card.",
+        "when": "At step 02 of Carotid Pulse Assessment. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-56, 30 AUG 2025",
+          "section": "Carotid Pulse Assessment — step 02",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PLACE your middle and index finger on the side of the casualty’s neck, to the side of the trachea, to find the carotid artery.",
+          "skillId": "TCCC-CMC-SC-56-CAROTID"
+        }
+      },
+      {
+        "text": "Press your fingers into the hollow space to feel the carotid artery beneath the skin.",
+        "what": "Press — an instruction from the original Carotid Pulse Assessment card.",
+        "when": "At step 03 of Carotid Pulse Assessment. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-56, 30 AUG 2025",
+          "section": "Carotid Pulse Assessment — step 03",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "Press your fingers into the hollow space to feel the carotid artery beneath the skin.",
+          "skillId": "TCCC-CMC-SC-56-CAROTID"
+        }
+      },
+      {
+        "text": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+        "what": "Multiply — an instruction from the original Carotid Pulse Assessment card.",
+        "when": "At step 05 of Carotid Pulse Assessment. The question asks about step 04, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-56, 30 AUG 2025",
+          "section": "Carotid Pulse Assessment — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+          "skillId": "TCCC-CMC-SC-56-CAROTID"
+        }
+      },
+      {
+        "text": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+        "what": "Count — an instruction from the original Carotid Pulse Assessment card.",
+        "when": "At step 04 of Carotid Pulse Assessment.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-56, 30 AUG 2025",
+          "section": "Carotid Pulse Assessment — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+          "skillId": "TCCC-CMC-SC-56-CAROTID"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 04, Count, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-57-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-57",
+    "scenario": "You are performing Posterior Tibial Pulse Assessment and have reached step 05: Count.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+        "what": "Count — an instruction from the original Posterior Tibial Pulse Assessment card.",
+        "when": "At step 05 of Posterior Tibial Pulse Assessment.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-57, 30 AUG 2025",
+          "section": "Posterior Tibial Pulse Assessment — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+          "skillId": "TCCC-CMC-SC-57"
+        }
+      },
+      {
+        "text": "PLACE your fingers, on the inside of the foot, between the bony part of the ankle bone and the Achilles tendon.",
+        "what": "Place — an instruction from the original Posterior Tibial Pulse Assessment card.",
+        "when": "At step 03 of Posterior Tibial Pulse Assessment. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-57, 30 AUG 2025",
+          "section": "Posterior Tibial Pulse Assessment — step 03",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PLACE your fingers, on the inside of the foot, between the bony part of the ankle bone and the Achilles tendon.",
+          "skillId": "TCCC-CMC-SC-57"
+        }
+      },
+      {
+        "text": "PRESS your fingers into the hollow space to feel the posterior tibial artery beneath the skin.",
+        "what": "Press — an instruction from the original Posterior Tibial Pulse Assessment card.",
+        "when": "At step 04 of Posterior Tibial Pulse Assessment. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-57, 30 AUG 2025",
+          "section": "Posterior Tibial Pulse Assessment — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PRESS your fingers into the hollow space to feel the posterior tibial artery beneath the skin.",
+          "skillId": "TCCC-CMC-SC-57"
+        }
+      },
+      {
+        "text": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+        "what": "Multiply — an instruction from the original Posterior Tibial Pulse Assessment card.",
+        "when": "At step 06 of Posterior Tibial Pulse Assessment. The question asks about step 05, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-57, 30 AUG 2025",
+          "section": "Posterior Tibial Pulse Assessment — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+          "skillId": "TCCC-CMC-SC-57"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 05, Count, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-58-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-58",
+    "scenario": "You are performing Dorsalis Pedis Pulse Assessment and have reached step 06: Count.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "PLACE fingers just lateral to the extensor tendon (the firm ridge formed by the extensor tendon) of the great toe.",
+        "what": "Place — an instruction from the original Dorsalis Pedis Pulse Assessment card.",
+        "when": "At step 04 of Dorsalis Pedis Pulse Assessment. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-58, 30 AUG 2025",
+          "section": "Dorsalis Pedis Pulse Assessment — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PLACE fingers just lateral to the extensor tendon (the firm ridge formed by the extensor tendon) of the great toe.",
+          "skillId": "TCCC-CMC-SC-58"
+        }
+      },
+      {
+        "text": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+        "what": "Count — an instruction from the original Dorsalis Pedis Pulse Assessment card.",
+        "when": "At step 06 of Dorsalis Pedis Pulse Assessment.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-58, 30 AUG 2025",
+          "section": "Dorsalis Pedis Pulse Assessment — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+          "skillId": "TCCC-CMC-SC-58"
+        }
+      },
+      {
+        "text": "PRESS your fingers into the hollow space to feel the dorsalis pedis artery beneath the skin.",
+        "what": "Press — an instruction from the original Dorsalis Pedis Pulse Assessment card.",
+        "when": "At step 05 of Dorsalis Pedis Pulse Assessment. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-58, 30 AUG 2025",
+          "section": "Dorsalis Pedis Pulse Assessment — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PRESS your fingers into the hollow space to feel the dorsalis pedis artery beneath the skin.",
+          "skillId": "TCCC-CMC-SC-58"
+        }
+      },
+      {
+        "text": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+        "what": "Multiply — an instruction from the original Dorsalis Pedis Pulse Assessment card.",
+        "when": "At step 07 of Dorsalis Pedis Pulse Assessment. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-58, 30 AUG 2025",
+          "section": "Dorsalis Pedis Pulse Assessment — step 07",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+          "skillId": "TCCC-CMC-SC-58"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step 06, Count, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-59-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-59",
+    "scenario": "You are performing Femoral Pulse Assessment and have reached step 06: Count.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "PLACE your fingers halfway between the pubis symphysis and the anterior iliac spine (or slightly medial to that) and press in and up toward the head (just past the inguinal gutter).",
+        "what": "Place — an instruction from the original Femoral Pulse Assessment card.",
+        "when": "At step 04 of Femoral Pulse Assessment. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-59, 30 AUG 2025",
+          "section": "Femoral Pulse Assessment — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PLACE your fingers halfway between the pubis symphysis and the anterior iliac spine (or slightly medial to that) and press in and up toward the head (just past the inguinal gutter).",
+          "skillId": "TCCC-CMC-SC-59"
+        }
+      },
+      {
+        "text": "PRESS on the artery gently with your two fingers to feel a pulse.",
+        "what": "Press — an instruction from the original Femoral Pulse Assessment card.",
+        "when": "At step 05 of Femoral Pulse Assessment. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-59, 30 AUG 2025",
+          "section": "Femoral Pulse Assessment — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "PRESS on the artery gently with your two fingers to feel a pulse.",
+          "skillId": "TCCC-CMC-SC-59"
+        }
+      },
+      {
+        "text": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+        "what": "Count — an instruction from the original Femoral Pulse Assessment card.",
+        "when": "At step 06 of Femoral Pulse Assessment.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-59, 30 AUG 2025",
+          "section": "Femoral Pulse Assessment — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "With a timing device, COUNT the beats of the pulse for 15 seconds.",
+          "skillId": "TCCC-CMC-SC-59"
+        }
+      },
+      {
+        "text": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+        "what": "Multiply — an instruction from the original Femoral Pulse Assessment card.",
+        "when": "At step 07 of Femoral Pulse Assessment. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-59, 30 AUG 2025",
+          "section": "Femoral Pulse Assessment — step 07",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "MULTIPLY that number by four and you will have the casualty’s pulse rate (in beats/minute).",
+          "skillId": "TCCC-CMC-SC-59"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 06, Count, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-60-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-60",
+    "scenario": "You are transmitting line 01 of a 9-Line MEDEVAC request.",
+    "prompt": "Which pickup-site information belongs to line 01?",
+    "options": [
+      {
+        "text": "Give the following in the clear, “I HAVE A MEDEVAC REQUEST, OVER”. Wait 1 to 3 seconds for a response.",
+        "what": "Request — an instruction from the original 9-Line MEDEVAC and MIST Preparation card.",
+        "when": "At step 02 of 9-Line MEDEVAC and MIST Preparation. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-60, 14 MAY 2021",
+          "section": "9-Line MEDEVAC and MIST Preparation — step 02",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "Give the following in the clear, “I HAVE A MEDEVAC REQUEST, OVER”. Wait 1 to 3 seconds for a response.",
+          "skillId": "TCCC-CMC-SC-60"
+        }
+      },
+      {
+        "text": "LINE 02 Radio frequency, call sign, and suffix: Encrypt the frequency of the radio at the pick up site, not a relay frequency.",
+        "what": "Transmit — an instruction from the original 9-Line MEDEVAC and MIST Preparation card.",
+        "when": "At step 03 of 9-Line MEDEVAC and MIST Preparation. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-60, 14 MAY 2021",
+          "section": "9-Line MEDEVAC and MIST Preparation — step 03",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "LINE 02 Radio frequency, call sign, and suffix: Encrypt the frequency of the radio at the pick up site, not a relay frequency.",
+          "skillId": "TCCC-CMC-SC-60"
+        }
+      },
+      {
+        "text": "Provide a MIST report for each casualty at the conclusion of the 9-Line MEDEVAC request.",
+        "what": "MIST report — an instruction from the original 9-Line MEDEVAC and MIST Preparation card.",
+        "when": "At step 05 of 9-Line MEDEVAC and MIST Preparation. The question asks about step 03, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-60, 14 MAY 2021",
+          "section": "9-Line MEDEVAC and MIST Preparation — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "Provide a MIST report for each casualty at the conclusion of the 9-Line MEDEVAC request.",
+          "skillId": "TCCC-CMC-SC-60"
+        }
+      },
+      {
+        "text": "LINE 01 Location of the pickup site: Encrypt 8-digit grid coordinates.",
+        "what": "Transmit — an instruction from the original 9-Line MEDEVAC and MIST Preparation card.",
+        "when": "At step 03 of 9-Line MEDEVAC and MIST Preparation.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-60, 14 MAY 2021",
+          "section": "9-Line MEDEVAC and MIST Preparation — step 03",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "LINE 01 Location of the pickup site: Encrypt 8-digit grid coordinates.",
+          "skillId": "TCCC-CMC-SC-60"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 03, Transmit, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-61-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-61",
+    "scenario": "You are performing End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector and have reached step 06: Assess placement.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "To assess proper airway placement, ATTACH a bag valve mask (BVM) to the ETCO2 detector, deliver six breaths, and compare the color change in the center indicator of the detector to the color ranges on the detector cover.",
+        "what": "Assess placement — an instruction from the original End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector card.",
+        "when": "At step 06 of End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-61, 15 MAY 2025",
+          "section": "End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector — step 06",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "To assess proper airway placement, ATTACH a bag valve mask (BVM) to the ETCO2 detector, deliver six breaths, and compare the color change in the center indicator of the detector to the color ranges on the detector cover.",
+          "skillId": "TCCC-CMC-SC-61"
+        }
+      },
+      {
+        "text": "CONNECT the distal end of the device (15mm outer diameter connector), which is identical to an advanced airway connector, to the standard oxygen delivery equipment.",
+        "what": "Connect oxygen — an instruction from the original End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector card.",
+        "when": "At step 04 of End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-61, 15 MAY 2025",
+          "section": "End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector — step 04",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "CONNECT the distal end of the device (15mm outer diameter connector), which is identical to an advanced airway connector, to the standard oxygen delivery equipment.",
+          "skillId": "TCCC-CMC-SC-61"
+        }
+      },
+      {
+        "text": "If the device has a PULL TAB, pull the red tab from the device to activate the ETCO2 detection function.",
+        "what": "Pull tab — an instruction from the original End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector card.",
+        "when": "At step 05 of End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-61, 15 MAY 2025",
+          "section": "End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector — step 05",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "If the device has a PULL TAB, pull the red tab from the device to activate the ETCO2 detection function.",
+          "skillId": "TCCC-CMC-SC-61"
+        }
+      },
+      {
+        "text": "If there is no color change or an inadequate color change in the ETCO2 detector, the advanced airway should be repositioned and placement should be reassessed with the ETCO2 detector and a BVM.",
+        "what": "Reposition if needed — an instruction from the original End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector card.",
+        "when": "At step 07 of End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector. The question asks about step 06, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, TCCC-CMC-SC-61, 15 MAY 2025",
+          "section": "End-Tidal Carbon Dioxide (ETCO2) Monitoring – Colorimetric Detector — step 07",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "If there is no color change or an inadequate color change in the ETCO2 detector, the advanced airway should be repositioned and placement should be reassessed with the ETCO2 detector and a BVM.",
+          "skillId": "TCCC-CMC-SC-61"
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "Step 06, Assess placement, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-66-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-66",
+    "scenario": "You have administered an analgesic and are completing the DD Form 1380 Casualty Card.",
+    "prompt": "Which medication documentation is required?",
+    "options": [
+      {
+        "text": "Make a record of vital signs (pulse rate and location, blood pressure, respiratory rate, oxygen saturation) indicating time of reading above.",
+        "what": "Signs & symptoms — an instruction from the original DD Form 1380 Casualty Card card.",
+        "when": "At step C of DD Form 1380 Casualty Card. The question asks about step F, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-66, 30 MAY 2026",
+          "section": "DD Form 1380 Casualty Card — step C",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "Make a record of vital signs (pulse rate and location, blood pressure, respiratory rate, oxygen saturation) indicating time of reading above.",
+          "skillId": "TCCC-CMC-SC-66"
+        }
+      },
+      {
+        "text": "Document any medications given. Write name, dose, route, and time of any analgesics, antibiotics, or other medications given.",
+        "what": "Medications — an instruction from the original DD Form 1380 Casualty Card card.",
+        "when": "At step F of DD Form 1380 Casualty Card.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-66, 30 MAY 2026",
+          "section": "DD Form 1380 Casualty Card — step F",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "Document any medications given. Write name, dose, route, and time of any analgesics, antibiotics, or other medications given.",
+          "skillId": "TCCC-CMC-SC-66"
+        }
+      },
+      {
+        "text": "Use this space to record any other pertinent information and/or clarifications.",
+        "what": "Notes — an instruction from the original DD Form 1380 Casualty Card card.",
+        "when": "At step G of DD Form 1380 Casualty Card. The question asks about step F, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-66, 30 MAY 2026",
+          "section": "DD Form 1380 Casualty Card — step G",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "Use this space to record any other pertinent information and/or clarifications.",
+          "skillId": "TCCC-CMC-SC-66"
+        }
+      },
+      {
+        "text": "Fill in responder’s personal details including last four numbers of their Social Security number.",
+        "what": "Responder details — an instruction from the original DD Form 1380 Casualty Card card.",
+        "when": "At step H of DD Form 1380 Casualty Card. The question asks about step F, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-66, 30 MAY 2026",
+          "section": "DD Form 1380 Casualty Card — step H",
+          "pages": [
+            1,
+            2
+          ],
+          "quote": "Fill in responder’s personal details including last four numbers of their Social Security number.",
+          "skillId": "TCCC-CMC-SC-66"
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "Step F, Medications, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-66-CRIC-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-66-CRIC",
+    "scenario": "You are performing Cricothyroidotomy (Open Surgical) and have reached step 19: Assess.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "TURN the scalpel horizontally and poke through the cricothyroid membrane, making a 1/2-inch incision.",
+        "what": "Turn scalpel — an instruction from the original Cricothyroidotomy (Open Surgical) card.",
+        "when": "At step 10 of Cricothyroidotomy (Open Surgical). The question asks about step 19, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-66, 09 AUG 2023",
+          "section": "Cricothyroidotomy (Open Surgical) — step 10",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "TURN the scalpel horizontally and poke through the cricothyroid membrane, making a 1/2-inch incision.",
+          "skillId": "TCCC-CMC-SC-66-CRIC"
+        }
+      },
+      {
+        "text": "INFLATE the cuff with 10 ml of air.",
+        "what": "Inflate — an instruction from the original Cricothyroidotomy (Open Surgical) card.",
+        "when": "At step 16 of Cricothyroidotomy (Open Surgical). The question asks about step 19, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-66, 09 AUG 2023",
+          "section": "Cricothyroidotomy (Open Surgical) — step 16",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "INFLATE the cuff with 10 ml of air.",
+          "skillId": "TCCC-CMC-SC-66-CRIC"
+        }
+      },
+      {
+        "text": "ASSESS the casualty for spontaneous respirations (must count for 10 seconds at a minimum) and attach the pulse oximeter to the casualty (if available).",
+        "what": "Assess — an instruction from the original Cricothyroidotomy (Open Surgical) card.",
+        "when": "At step 19 of Cricothyroidotomy (Open Surgical).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-66, 09 AUG 2023",
+          "section": "Cricothyroidotomy (Open Surgical) — step 19",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "ASSESS the casualty for spontaneous respirations (must count for 10 seconds at a minimum) and attach the pulse oximeter to the casualty (if available).",
+          "skillId": "TCCC-CMC-SC-66-CRIC"
+        }
+      },
+      {
+        "text": "If respirations are <8 or >30 or the pulse oximeter reading is <90%, VENTILATE the casualty with a BVM.",
+        "what": "Ventilate — an instruction from the original Cricothyroidotomy (Open Surgical) card.",
+        "when": "At step 20 of Cricothyroidotomy (Open Surgical). The question asks about step 19, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-66, 09 AUG 2023",
+          "section": "Cricothyroidotomy (Open Surgical) — step 20",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "If respirations are <8 or >30 or the pulse oximeter reading is <90%, VENTILATE the casualty with a BVM.",
+          "skillId": "TCCC-CMC-SC-66-CRIC"
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "Step 19, Assess, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  },
+  {
+    "id": "tccc-skill-TCCC-CMC-SC-67-1",
+    "source": "tccc",
+    "topicId": "skill:TCCC-CMC-SC-67",
+    "scenario": "You are performing Cricothyroidotomy (Bougie Aided) and have reached step 19: Assess.",
+    "prompt": "Which instruction belongs to this step on the original Skill Card?",
+    "options": [
+      {
+        "text": "TURN the scalpel horizontally and poke through the cricothyroid membrane, making a 1/2-inch incision.",
+        "what": "Turn scalpel — an instruction from the original Cricothyroidotomy (Bougie Aided) card.",
+        "when": "At step 10 of Cricothyroidotomy (Bougie Aided). The question asks about step 19, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-67, 14 AUG 2023",
+          "section": "Cricothyroidotomy (Bougie Aided) — step 10",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "TURN the scalpel horizontally and poke through the cricothyroid membrane, making a 1/2-inch incision.",
+          "skillId": "TCCC-CMC-SC-67"
+        }
+      },
+      {
+        "text": "INSERT the tracheostomy tube over the bougie and advance it into the trachea, at least 1/4 to 1 inch beyond the cuff.",
+        "what": "Insert tube — an instruction from the original Cricothyroidotomy (Bougie Aided) card.",
+        "when": "At step 14 of Cricothyroidotomy (Bougie Aided). The question asks about step 19, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-67, 14 AUG 2023",
+          "section": "Cricothyroidotomy (Bougie Aided) — step 14",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "INSERT the tracheostomy tube over the bougie and advance it into the trachea, at least 1/4 to 1 inch beyond the cuff.",
+          "skillId": "TCCC-CMC-SC-67"
+        }
+      },
+      {
+        "text": "If respirations are <8 or >30 or the pulse oximeter reading is <90%, VENTILATE the casualty with a BVM.",
+        "what": "Ventilate — an instruction from the original Cricothyroidotomy (Bougie Aided) card.",
+        "when": "At step 20 of Cricothyroidotomy (Bougie Aided). The question asks about step 19, not this step.",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-67, 14 AUG 2023",
+          "section": "Cricothyroidotomy (Bougie Aided) — step 20",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "If respirations are <8 or >30 or the pulse oximeter reading is <90%, VENTILATE the casualty with a BVM.",
+          "skillId": "TCCC-CMC-SC-67"
+        }
+      },
+      {
+        "text": "ASSESS the casualty for spontaneous respirations (must count for 10 seconds at a minimum) and attach the pulse oximeter to the casualty (if available).",
+        "what": "Assess — an instruction from the original Cricothyroidotomy (Bougie Aided) card.",
+        "when": "At step 19 of Cricothyroidotomy (Bougie Aided).",
+        "citation": {
+          "source": "tccc",
+          "document": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-67, 14 AUG 2023",
+          "section": "Cricothyroidotomy (Bougie Aided) — step 19",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "quote": "ASSESS the casualty for spontaneous respirations (must count for 10 seconds at a minimum) and attach the pulse oximeter to the casualty (if available).",
+          "skillId": "TCCC-CMC-SC-67"
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "Step 19, Assess, is the requested step. Its quoted instruction is the correct choice; the other choices are real instructions from different steps or medications on the same card."
+  }
+]

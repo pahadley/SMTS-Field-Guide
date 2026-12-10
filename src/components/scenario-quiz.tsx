@@ -7,7 +7,7 @@ import { SourceViewer } from "@/components/source-viewer";
 import { useStudy } from "@/components/study-context";
 import { scenarioQuestions } from "@/data/quizzes";
 import type { QuizCitation, ScenarioOption } from "@/data/quizzes";
-import { answerScenario, newScenarioRun, scenarioRunKey } from "@/lib/scenario-progress";
+import { answerScenario, newScenarioRun, restoreScenarioRun, scenarioRunKey } from "@/lib/scenario-progress";
 import { quizTopics } from "@/lib/quiz-topics";
 
 function Citation({ citation, showOriginal = false }: { readonly citation: QuizCitation; readonly showOriginal?: boolean }): ReactElement {
@@ -37,7 +37,7 @@ export function ScenarioQuiz({ requestedTopic }: { readonly requestedTopic: stri
   const topic = training.topics[source.id];
   const questions = scenarioQuestions.filter((question) => question.source === source.id && (topic === "all" || question.topicId === topic));
   const key = scenarioRunKey(source.id, topic, training.missedOnly);
-  const run = training.runs[key] ?? newScenarioRun(questions, training, training.missedOnly);
+  const run = restoreScenarioRun(questions, training, training.missedOnly, training.runs[key]);
   const questionId = run.ids[run.index];
   const question = questions.find((item) => item.id === questionId);
   const selected = question === undefined ? undefined : run.answers[question.id];
@@ -48,7 +48,7 @@ export function ScenarioQuiz({ requestedTopic }: { readonly requestedTopic: stri
   }).length;
   const missed = questions.filter((item) => training.attempts[item.id]?.correct === false).length;
   const completed = questions.filter((item) => training.attempts[item.id] !== undefined).length;
-  const readyTopics = topics.filter((item) => item.count === 3).length;
+  const readyTopics = topics.filter((item) => item.count === 1).length;
 
   useEffect(() => {
     if (!progressReady || requestedTopic.length === 0 || appliedRequest.current === requestedTopic || !topics.some((item) => item.id === requestedTopic)) { return; }
@@ -68,7 +68,7 @@ export function ScenarioQuiz({ requestedTopic }: { readonly requestedTopic: stri
       }} className="mt-2 w-full rounded-md border border-input bg-card px-3 py-3 text-sm text-foreground">
         <option value="all">All ready topics · {scenarioQuestions.filter((item) => item.source === source.id).length} questions</option>
         {[...new Set(topics.map((item) => item.group))].map((group) => <optgroup key={group} label={group}>
-          {topics.filter((item) => item.group === group).map((item) => <option key={item.id} value={item.id} disabled={item.count === 0}>{item.title} · {item.count}/3</option>)}
+          {topics.filter((item) => item.group === group).map((item) => <option key={item.id} value={item.id} disabled={item.count === 0}>{item.title} · {item.count}/1</option>)}
         </optgroup>)}
       </select>
       <div className="mt-3 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground">

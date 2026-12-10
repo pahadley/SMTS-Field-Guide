@@ -1,0 +1,2570 @@
+[
+  {
+    "id": "tccc-section-field-1-1",
+    "source": "tccc",
+    "topicId": "section:field-1",
+    "scenario": "Your team has reached a casualty in Tactical Field Care and must protect the treatment site.",
+    "prompt": "Which action opens the Tactical Field Care basic management plan?",
+    "options": [
+      {
+        "text": "Establish a security perimeter in accordance with unit tactical standard operating procedures and/or battle drills.",
+        "what": "A Security perimeter rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Security perimeter",
+          "pages": [
+            2
+          ],
+          "quote": "Establish a security perimeter in accordance with unit tactical standard operating procedures and/or battle drills."
+        }
+      },
+      {
+        "text": "Apply a limb tourniquet high and tight over the uniform, then move to cover.",
+        "what": "Rapid limb hemorrhage control when the bleeding site cannot be readily identified.",
+        "when": "Care Under Fire, when life-threatening limb bleeding is anatomically amenable to a tourniquet and its site is not readily apparent. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Care Under Fire / Threat",
+          "pages": [
+            1
+          ],
+          "quote": "If the site of the life-threatening bleeding is not readily apparent, place the tourniquet “high and tight” (as proximal as possible) on the injured limb and move the casualty to cover."
+        }
+      },
+      {
+        "text": "Triage casualties as required.",
+        "what": "A Triage rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Triage instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Triage",
+          "pages": [
+            2
+          ],
+          "quote": "Triage casualties as required."
+        }
+      },
+      {
+        "text": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained.",
+        "what": "A Tactical Evacuation Care rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Tactical Evacuation Care instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Tactical Evacuation Care",
+          "pages": [
+            15,
+            16
+          ],
+          "quote": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained."
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "The Security perimeter rule directly answers the scenario. The other choices are sourced from Care Under Fire / Threat, Triage, Tactical Evacuation Care and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-2-1",
+    "source": "tccc",
+    "topicId": "section:field-2",
+    "scenario": "Several casualties need care in Tactical Field Care, and treatment resources must be prioritized.",
+    "prompt": "What does the guideline direct for this situation?",
+    "options": [
+      {
+        "text": "Establish a security perimeter in accordance with unit tactical standard operating procedures and/or battle drills.",
+        "what": "A Security perimeter rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Security perimeter instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Security perimeter",
+          "pages": [
+            2
+          ],
+          "quote": "Establish a security perimeter in accordance with unit tactical standard operating procedures and/or battle drills."
+        }
+      },
+      {
+        "text": "Triage casualties as required.",
+        "what": "A Triage rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Triage",
+          "pages": [
+            2
+          ],
+          "quote": "Triage casualties as required."
+        }
+      },
+      {
+        "text": "However, casualties with torso trauma or polytrauma who have no pulse or respirations during TFC should have bilateral needle decompression performed to ensure they do not have a tension pneumothorax prior to discontinuation of care.",
+        "what": "A Cardiopulmonary resuscitation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Cardiopulmonary resuscitation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Cardiopulmonary resuscitation",
+          "pages": [
+            13
+          ],
+          "quote": "However, casualties with torso trauma or polytrauma who have no pulse or respirations during TFC should have bilateral needle decompression performed to ensure they do not have a tension pneumothorax prior to discontinuation of care."
+        }
+      },
+      {
+        "text": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained.",
+        "what": "A Tactical Evacuation Care rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Tactical Evacuation Care instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Tactical Evacuation Care",
+          "pages": [
+            15,
+            16
+          ],
+          "quote": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained."
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "The Triage rule directly answers the scenario. The other choices are sourced from Security perimeter, Cardiopulmonary resuscitation, Tactical Evacuation Care and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-5-1",
+    "source": "tccc",
+    "topicId": "section:field-5",
+    "scenario": "A casualty with significant torso trauma has progressive respiratory distress and suspected tension pneumothorax. Needle decompression is indicated.",
+    "prompt": "Which needle/catheter and target side match the initial treatment?",
+    "options": [
+      {
+        "text": "Place the casualty in the recovery position, head tilted back and chin away from the chest.",
+        "what": "Positioning an unconscious casualty to protect airway patency.",
+        "when": "An unconscious casualty in Tactical Field Care. That context differs from the finding in this scenario. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Tactical Field Care — Airway Management",
+          "pages": [
+            3
+          ],
+          "quote": "Place unconscious casualty in the recovery position, head tilted back; chin away from chest."
+        }
+      },
+      {
+        "text": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route.",
+        "what": "A Circulation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Circulation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Circulation",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route."
+        }
+      },
+      {
+        "text": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit.",
+        "what": "A Respiration / Breathing rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Respiration / Breathing",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "quote": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit."
+        }
+      },
+      {
+        "text": "However, casualties with torso trauma or polytrauma who have no pulse or respirations during TFC should have bilateral needle decompression performed to ensure they do not have a tension pneumothorax prior to discontinuation of care.",
+        "what": "A Cardiopulmonary resuscitation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Cardiopulmonary resuscitation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Cardiopulmonary resuscitation",
+          "pages": [
+            13
+          ],
+          "quote": "However, casualties with torso trauma or polytrauma who have no pulse or respirations during TFC should have bilateral needle decompression performed to ensure they do not have a tension pneumothorax prior to discontinuation of care."
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "The Respiration / Breathing rule directly answers the scenario. The other choices are sourced from Airway management, Circulation, Cardiopulmonary resuscitation and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-6-1",
+    "source": "tccc",
+    "topicId": "section:field-6",
+    "scenario": "A casualty needs vascular access, but IV access is not quickly obtainable.",
+    "prompt": "Which route does the Circulation section specify?",
+    "options": [
+      {
+        "text": "Expose the bleeding site and apply a limb tourniquet directly to skin 2–3 inches above it.",
+        "what": "Deliberate placement proximal to an identified limb bleeding site.",
+        "when": "Tactical Field Care for life-threatening external hemorrhage amenable to a limb tourniquet or a traumatic amputation. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Tactical Field Care — Massive Hemorrhage",
+          "pages": [
+            2,
+            3
+          ],
+          "quote": "Apply directly to the skin 2-3 inches above the bleeding site."
+        }
+      },
+      {
+        "text": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation.",
+        "what": "A Analgesia rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Analgesia instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Analgesia",
+          "pages": [
+            10,
+            11
+          ],
+          "quote": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation."
+        }
+      },
+      {
+        "text": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit.",
+        "what": "A Respiration / Breathing rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Respiration / Breathing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Respiration / Breathing",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "quote": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit."
+        }
+      },
+      {
+        "text": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route.",
+        "what": "A Circulation rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Circulation",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route."
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "The Circulation rule directly answers the scenario. The other choices are sourced from Massive hemorrhage, Analgesia, Respiration / Breathing and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-7-1",
+    "source": "tccc",
+    "topicId": "section:field-7",
+    "scenario": "A trauma casualty is lying on a cold surface, and you are beginning hypothermia prevention.",
+    "prompt": "Which action limits conductive heat loss to the surface?",
+    "options": [
+      {
+        "text": "Place insulation material between the casualty and any cold surface as soon as possible.",
+        "what": "A Hypothermia prevention rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Hypothermia prevention",
+          "pages": [
+            8
+          ],
+          "quote": "Place insulation material between the casualty and any cold surface as soon as possible."
+        }
+      },
+      {
+        "text": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg.",
+        "what": "A Burns rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Burns instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Burns",
+          "pages": [
+            12,
+            13
+          ],
+          "quote": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg."
+        }
+      },
+      {
+        "text": "Complete and secure the TCCC Card (DD 1380) to the casualty.",
+        "what": "A Prepare for evacuation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Prepare for evacuation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Prepare for evacuation",
+          "pages": [
+            14
+          ],
+          "quote": "Complete and secure the TCCC Card (DD 1380) to the casualty."
+        }
+      },
+      {
+        "text": "Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5).",
+        "what": "A Traumatic brain injury rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Traumatic brain injury instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Traumatic brain injury",
+          "pages": [
+            9,
+            10
+          ],
+          "quote": "Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5)."
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "The Hypothermia prevention rule directly answers the scenario. The other choices are sourced from Burns, Prepare for evacuation, Traumatic brain injury and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-8-1",
+    "source": "tccc",
+    "topicId": "section:field-8",
+    "scenario": "A casualty has suspected moderate or severe traumatic brain injury. You are preventing secondary brain injury.",
+    "prompt": "Which oxygenation goal is stated?",
+    "options": [
+      {
+        "text": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit.",
+        "what": "A Respiration / Breathing rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Respiration / Breathing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Respiration / Breathing",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "quote": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit."
+        }
+      },
+      {
+        "text": "Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5).",
+        "what": "A Traumatic brain injury rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Traumatic brain injury",
+          "pages": [
+            9,
+            10
+          ],
+          "quote": "Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5)."
+        }
+      },
+      {
+        "text": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route.",
+        "what": "A Circulation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Circulation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Circulation",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route."
+        }
+      },
+      {
+        "text": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation.",
+        "what": "A Analgesia rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Analgesia instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Analgesia",
+          "pages": [
+            10,
+            11
+          ],
+          "quote": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation."
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "The Traumatic brain injury rule directly answers the scenario. The other choices are sourced from Respiration / Breathing, Circulation, Analgesia and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-9-1",
+    "source": "tccc",
+    "topicId": "section:field-9",
+    "scenario": "A penetrating eye injury is suspected after visual acuity has been checked.",
+    "prompt": "Which eye covering is specified?",
+    "options": [
+      {
+        "text": "The casualty should remain NPO.",
+        "what": "A Inspect & dress known wounds rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Inspect & dress known wounds instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Inspect & dress known wounds",
+          "pages": [
+            11,
+            12
+          ],
+          "quote": "The casualty should remain NPO."
+        }
+      },
+      {
+        "text": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg.",
+        "what": "A Burns rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Burns instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Burns",
+          "pages": [
+            12,
+            13
+          ],
+          "quote": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg."
+        }
+      },
+      {
+        "text": "Cover the eye with a rigid eye shield (NOT a pressure patch).",
+        "what": "A Penetrating eye trauma rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Penetrating eye trauma",
+          "pages": [
+            10
+          ],
+          "quote": "Cover the eye with a rigid eye shield (NOT a pressure patch)."
+        }
+      },
+      {
+        "text": "Antibiotics recommended for all open combat wounds and invasive procedures.",
+        "what": "A Antibiotics rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Antibiotics instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Antibiotics",
+          "pages": [
+            11
+          ],
+          "quote": "Antibiotics recommended for all open combat wounds and invasive procedures."
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "The Penetrating eye trauma rule directly answers the scenario. The other choices are sourced from Inspect & dress known wounds, Burns, Antibiotics and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-10-1",
+    "source": "tccc",
+    "topicId": "section:field-10",
+    "scenario": "Monitoring equipment is available, and the casualty has an indication for advanced monitoring.",
+    "prompt": "What does the Monitoring section direct?",
+    "options": [
+      {
+        "text": "Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5).",
+        "what": "A Traumatic brain injury rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Traumatic brain injury instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Traumatic brain injury",
+          "pages": [
+            9,
+            10
+          ],
+          "quote": "Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5)."
+        }
+      },
+      {
+        "text": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit.",
+        "what": "A Respiration / Breathing rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Respiration / Breathing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Respiration / Breathing",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "quote": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit."
+        }
+      },
+      {
+        "text": "Document clinical assessments, treatments rendered, and changes in the casualty’s status on a TCCC Card (DD Form 1380).",
+        "what": "A Documentation of care rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Documentation of care instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Documentation of care",
+          "pages": [
+            14
+          ],
+          "quote": "Document clinical assessments, treatments rendered, and changes in the casualty’s status on a TCCC Card (DD Form 1380)."
+        }
+      },
+      {
+        "text": "Initiate advanced electronic monitoring if indicated and if monitoring equipment is available.",
+        "what": "A Monitoring rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Monitoring",
+          "pages": [
+            10
+          ],
+          "quote": "Initiate advanced electronic monitoring if indicated and if monitoring equipment is available."
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "The Monitoring rule directly answers the scenario. The other choices are sourced from Traumatic brain injury, Respiration / Breathing, Documentation of care and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-11-1",
+    "source": "tccc",
+    "topicId": "section:field-11",
+    "scenario": "You are setting the treatment goal for battlefield analgesia.",
+    "prompt": "Which goal best preserves casualty safety according to the guideline?",
+    "options": [
+      {
+        "text": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation.",
+        "what": "A Analgesia rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Analgesia",
+          "pages": [
+            10,
+            11
+          ],
+          "quote": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation."
+        }
+      },
+      {
+        "text": "Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5).",
+        "what": "A Traumatic brain injury rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Traumatic brain injury instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Traumatic brain injury",
+          "pages": [
+            9,
+            10
+          ],
+          "quote": "Prevent hypoxemia (goal oxygen saturation ≥ 92%) and provide airway and respiratory interventions per TCCC Guidelines in Section (4) and (5)."
+        }
+      },
+      {
+        "text": "The casualty should remain NPO.",
+        "what": "A Inspect & dress known wounds rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Inspect & dress known wounds instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Inspect & dress known wounds",
+          "pages": [
+            11,
+            12
+          ],
+          "quote": "The casualty should remain NPO."
+        }
+      },
+      {
+        "text": "Antibiotics recommended for all open combat wounds and invasive procedures.",
+        "what": "A Antibiotics rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Antibiotics instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Antibiotics",
+          "pages": [
+            11
+          ],
+          "quote": "Antibiotics recommended for all open combat wounds and invasive procedures."
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "The Analgesia rule directly answers the scenario. The other choices are sourced from Traumatic brain injury, Inspect & dress known wounds, Antibiotics and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-12-1",
+    "source": "tccc",
+    "topicId": "section:field-12",
+    "scenario": "A casualty has an open combat wound. You are deciding whether antibiotic coverage is recommended.",
+    "prompt": "Which wounds and procedures are included in the antibiotic recommendation?",
+    "options": [
+      {
+        "text": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg.",
+        "what": "A Burns rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Burns instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Burns",
+          "pages": [
+            12,
+            13
+          ],
+          "quote": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg."
+        }
+      },
+      {
+        "text": "Antibiotics recommended for all open combat wounds and invasive procedures.",
+        "what": "A Antibiotics rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Antibiotics",
+          "pages": [
+            11
+          ],
+          "quote": "Antibiotics recommended for all open combat wounds and invasive procedures."
+        }
+      },
+      {
+        "text": "Cover the eye with a rigid eye shield (NOT a pressure patch).",
+        "what": "A Penetrating eye trauma rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Penetrating eye trauma instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Penetrating eye trauma",
+          "pages": [
+            10
+          ],
+          "quote": "Cover the eye with a rigid eye shield (NOT a pressure patch)."
+        }
+      },
+      {
+        "text": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation.",
+        "what": "A Analgesia rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Analgesia instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Analgesia",
+          "pages": [
+            10,
+            11
+          ],
+          "quote": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation."
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "The Antibiotics rule directly answers the scenario. The other choices are sourced from Burns, Penetrating eye trauma, Analgesia and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-13-1",
+    "source": "tccc",
+    "topicId": "section:field-13",
+    "scenario": "You are managing an abdominal evisceration after addressing bleeding and covering exposed bowel.",
+    "prompt": "Which oral-intake instruction applies to this casualty?",
+    "options": [
+      {
+        "text": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route.",
+        "what": "A Circulation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Circulation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Circulation",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route."
+        }
+      },
+      {
+        "text": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg.",
+        "what": "A Burns rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Burns instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Burns",
+          "pages": [
+            12,
+            13
+          ],
+          "quote": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg."
+        }
+      },
+      {
+        "text": "The casualty should remain NPO.",
+        "what": "A Inspect & dress known wounds rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Inspect & dress known wounds",
+          "pages": [
+            11,
+            12
+          ],
+          "quote": "The casualty should remain NPO."
+        }
+      },
+      {
+        "text": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation.",
+        "what": "A Analgesia rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Analgesia instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Analgesia",
+          "pages": [
+            10,
+            11
+          ],
+          "quote": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation."
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "The Inspect & dress known wounds rule directly answers the scenario. The other choices are sourced from Circulation, Burns, Analgesia and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-14-1",
+    "source": "tccc",
+    "topicId": "section:field-14",
+    "scenario": "Known wounds have been dressed during Tactical Field Care, and you are continuing the secondary assessment.",
+    "prompt": "Which action comes next in the basic management plan?",
+    "options": [
+      {
+        "text": "The casualty should remain NPO.",
+        "what": "A Inspect & dress known wounds rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Inspect & dress known wounds instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Inspect & dress known wounds",
+          "pages": [
+            11,
+            12
+          ],
+          "quote": "The casualty should remain NPO."
+        }
+      },
+      {
+        "text": "Splint fractures and re-check pulses.",
+        "what": "A Splint fractures & re-check pulses rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Splint fractures & re-check pulses instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Splint fractures & re-check pulses",
+          "pages": [
+            13
+          ],
+          "quote": "Splint fractures and re-check pulses."
+        }
+      },
+      {
+        "text": "Complete and secure the TCCC Card (DD 1380) to the casualty.",
+        "what": "A Prepare for evacuation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Prepare for evacuation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Prepare for evacuation",
+          "pages": [
+            14
+          ],
+          "quote": "Complete and secure the TCCC Card (DD 1380) to the casualty."
+        }
+      },
+      {
+        "text": "Check for additional wounds.",
+        "what": "A Check for additional wounds rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Check for additional wounds",
+          "pages": [
+            12
+          ],
+          "quote": "Check for additional wounds."
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "The Check for additional wounds rule directly answers the scenario. The other choices are sourced from Inspect & dress known wounds, Splint fractures & re-check pulses, Prepare for evacuation and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-15-1",
+    "source": "tccc",
+    "topicId": "section:field-15",
+    "scenario": "An adult burn casualty weighs within the 40–80 kg range and needs an initial IV/IO burn fluid rate.",
+    "prompt": "Which Rule of Ten calculation is stated?",
+    "options": [
+      {
+        "text": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg.",
+        "what": "A Burns rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Burns",
+          "pages": [
+            12,
+            13
+          ],
+          "quote": "Initial IV/IO fluid rate is calculated as %TBSA x 10 ml/hr for adults weighing 40- 80 kg."
+        }
+      },
+      {
+        "text": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route.",
+        "what": "A Circulation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Circulation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Circulation",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route."
+        }
+      },
+      {
+        "text": "Place insulation material between the casualty and any cold surface as soon as possible.",
+        "what": "A Hypothermia prevention rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Hypothermia prevention instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Hypothermia prevention",
+          "pages": [
+            8
+          ],
+          "quote": "Place insulation material between the casualty and any cold surface as soon as possible."
+        }
+      },
+      {
+        "text": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation.",
+        "what": "A Analgesia rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Analgesia instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Analgesia",
+          "pages": [
+            10,
+            11
+          ],
+          "quote": "The goal of battlefield pain management is to achieve tolerable pain levels that preserve airway patency, respiratory drive, and mentation, rather than pursuing complete pain elimination or total sedation."
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "The Burns rule directly answers the scenario. The other choices are sourced from Circulation, Hypothermia prevention, Analgesia and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-16-1",
+    "source": "tccc",
+    "topicId": "section:field-16",
+    "scenario": "You have identified fractures during Tactical Field Care.",
+    "prompt": "Which paired actions complete this section’s instruction?",
+    "options": [
+      {
+        "text": "Check for additional wounds.",
+        "what": "A Check for additional wounds rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Check for additional wounds instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Check for additional wounds",
+          "pages": [
+            12
+          ],
+          "quote": "Check for additional wounds."
+        }
+      },
+      {
+        "text": "Splint fractures and re-check pulses.",
+        "what": "A Splint fractures & re-check pulses rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Splint fractures & re-check pulses",
+          "pages": [
+            13
+          ],
+          "quote": "Splint fractures and re-check pulses."
+        }
+      },
+      {
+        "text": "Complete and secure the TCCC Card (DD 1380) to the casualty.",
+        "what": "A Prepare for evacuation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Prepare for evacuation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Prepare for evacuation",
+          "pages": [
+            14
+          ],
+          "quote": "Complete and secure the TCCC Card (DD 1380) to the casualty."
+        }
+      },
+      {
+        "text": "The casualty should remain NPO.",
+        "what": "A Inspect & dress known wounds rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Inspect & dress known wounds instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Inspect & dress known wounds",
+          "pages": [
+            11,
+            12
+          ],
+          "quote": "The casualty should remain NPO."
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "The Splint fractures & re-check pulses rule directly answers the scenario. The other choices are sourced from Check for additional wounds, Prepare for evacuation, Inspect & dress known wounds and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-17-1",
+    "source": "tccc",
+    "topicId": "section:field-17",
+    "scenario": "A casualty with torso trauma or polytrauma has no pulse or respirations during Tactical Field Care. Care may be discontinued after reversible causes are addressed.",
+    "prompt": "Which intervention is required before discontinuation to address possible tension pneumothorax?",
+    "options": [
+      {
+        "text": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit.",
+        "what": "A Respiration / Breathing rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Respiration / Breathing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Respiration / Breathing",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "quote": "Decompress the chest on the side of the injury with a 14-gauge or a 10-gauge, 3.25-inch needle/catheter unit."
+        }
+      },
+      {
+        "text": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route.",
+        "what": "A Circulation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Circulation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Circulation",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route."
+        }
+      },
+      {
+        "text": "However, casualties with torso trauma or polytrauma who have no pulse or respirations during TFC should have bilateral needle decompression performed to ensure they do not have a tension pneumothorax prior to discontinuation of care.",
+        "what": "A Cardiopulmonary resuscitation rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Cardiopulmonary resuscitation",
+          "pages": [
+            13
+          ],
+          "quote": "However, casualties with torso trauma or polytrauma who have no pulse or respirations during TFC should have bilateral needle decompression performed to ensure they do not have a tension pneumothorax prior to discontinuation of care."
+        }
+      },
+      {
+        "text": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained.",
+        "what": "A Tactical Evacuation Care rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Tactical Evacuation Care instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Tactical Evacuation Care",
+          "pages": [
+            15,
+            16
+          ],
+          "quote": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained."
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "The Cardiopulmonary resuscitation rule directly answers the scenario. The other choices are sourced from Respiration / Breathing, Circulation, Tactical Evacuation Care and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-18-1",
+    "source": "tccc",
+    "topicId": "section:field-18",
+    "scenario": "The casualty is awake and anxious while you provide Tactical Field Care.",
+    "prompt": "Which communication with the casualty is specified?",
+    "options": [
+      {
+        "text": "Document clinical assessments, treatments rendered, and changes in the casualty’s status on a TCCC Card (DD Form 1380).",
+        "what": "A Documentation of care rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Documentation of care instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Documentation of care",
+          "pages": [
+            14
+          ],
+          "quote": "Document clinical assessments, treatments rendered, and changes in the casualty’s status on a TCCC Card (DD Form 1380)."
+        }
+      },
+      {
+        "text": "Complete and secure the TCCC Card (DD 1380) to the casualty.",
+        "what": "A Prepare for evacuation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Prepare for evacuation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Prepare for evacuation",
+          "pages": [
+            14
+          ],
+          "quote": "Complete and secure the TCCC Card (DD 1380) to the casualty."
+        }
+      },
+      {
+        "text": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained.",
+        "what": "A Tactical Evacuation Care rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Tactical Evacuation Care instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Tactical Evacuation Care",
+          "pages": [
+            15,
+            16
+          ],
+          "quote": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained."
+        }
+      },
+      {
+        "text": "Communicate with the casualty if possible. Encourage, reassure and explain care.",
+        "what": "A Communication rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Communication",
+          "pages": [
+            13
+          ],
+          "quote": "Communicate with the casualty if possible. Encourage, reassure and explain care."
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "The Communication rule directly answers the scenario. The other choices are sourced from Documentation of care, Prepare for evacuation, Tactical Evacuation Care and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-19-1",
+    "source": "tccc",
+    "topicId": "section:field-19",
+    "scenario": "You have completed assessments and treatments and need to record changes in casualty status.",
+    "prompt": "Where does the guideline say to document this information?",
+    "options": [
+      {
+        "text": "Document clinical assessments, treatments rendered, and changes in the casualty’s status on a TCCC Card (DD Form 1380).",
+        "what": "A Documentation of care rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Documentation of care",
+          "pages": [
+            14
+          ],
+          "quote": "Document clinical assessments, treatments rendered, and changes in the casualty’s status on a TCCC Card (DD Form 1380)."
+        }
+      },
+      {
+        "text": "Communicate with the casualty if possible. Encourage, reassure and explain care.",
+        "what": "A Communication rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Communication instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Communication",
+          "pages": [
+            13
+          ],
+          "quote": "Communicate with the casualty if possible. Encourage, reassure and explain care."
+        }
+      },
+      {
+        "text": "Complete and secure the TCCC Card (DD 1380) to the casualty.",
+        "what": "A Prepare for evacuation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Prepare for evacuation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Prepare for evacuation",
+          "pages": [
+            14
+          ],
+          "quote": "Complete and secure the TCCC Card (DD 1380) to the casualty."
+        }
+      },
+      {
+        "text": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route.",
+        "what": "A Circulation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Circulation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Circulation",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "quote": "If vascular access is needed but not quickly obtainable via the IV route, use the IO route."
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "The Documentation of care rule directly answers the scenario. The other choices are sourced from Communication, Prepare for evacuation, Circulation and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-field-20-1",
+    "source": "tccc",
+    "topicId": "section:field-20",
+    "scenario": "You are preparing a casualty for evacuation and have completed the TCCC Card.",
+    "prompt": "What should be done with the card?",
+    "options": [
+      {
+        "text": "Document clinical assessments, treatments rendered, and changes in the casualty’s status on a TCCC Card (DD Form 1380).",
+        "what": "A Documentation of care rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Documentation of care instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Documentation of care",
+          "pages": [
+            14
+          ],
+          "quote": "Document clinical assessments, treatments rendered, and changes in the casualty’s status on a TCCC Card (DD Form 1380)."
+        }
+      },
+      {
+        "text": "Complete and secure the TCCC Card (DD 1380) to the casualty.",
+        "what": "A Prepare for evacuation rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Prepare for evacuation",
+          "pages": [
+            14
+          ],
+          "quote": "Complete and secure the TCCC Card (DD 1380) to the casualty."
+        }
+      },
+      {
+        "text": "Place insulation material between the casualty and any cold surface as soon as possible.",
+        "what": "A Hypothermia prevention rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Hypothermia prevention instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Hypothermia prevention",
+          "pages": [
+            8
+          ],
+          "quote": "Place insulation material between the casualty and any cold surface as soon as possible."
+        }
+      },
+      {
+        "text": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained.",
+        "what": "A Tactical Evacuation Care rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Tactical Evacuation Care instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Tactical Evacuation Care",
+          "pages": [
+            15,
+            16
+          ],
+          "quote": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained."
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "The Prepare for evacuation rule directly answers the scenario. The other choices are sourced from Documentation of care, Hypothermia prevention, Tactical Evacuation Care and address different clinical situations."
+  },
+  {
+    "id": "tccc-section-tactical-evacuation-1",
+    "source": "tccc",
+    "topicId": "section:tactical-evacuation",
+    "scenario": "A trained provider is managing an airway during Tactical Evacuation Care and is considering alternatives to cricothyroidotomy.",
+    "prompt": "Which additional airway technique may be considered in this phase?",
+    "options": [
+      {
+        "text": "Place the casualty in the recovery position, head tilted back and chin away from the chest.",
+        "what": "Positioning an unconscious casualty to protect airway patency.",
+        "when": "An unconscious casualty in Tactical Field Care. That context differs from the finding in this scenario. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Tactical Field Care — Airway Management",
+          "pages": [
+            3
+          ],
+          "quote": "Place unconscious casualty in the recovery position, head tilted back; chin away from chest."
+        }
+      },
+      {
+        "text": "However, casualties with torso trauma or polytrauma who have no pulse or respirations during TFC should have bilateral needle decompression performed to ensure they do not have a tension pneumothorax prior to discontinuation of care.",
+        "what": "A Cardiopulmonary resuscitation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Cardiopulmonary resuscitation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Cardiopulmonary resuscitation",
+          "pages": [
+            13
+          ],
+          "quote": "However, casualties with torso trauma or polytrauma who have no pulse or respirations during TFC should have bilateral needle decompression performed to ensure they do not have a tension pneumothorax prior to discontinuation of care."
+        }
+      },
+      {
+        "text": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained.",
+        "what": "A Tactical Evacuation Care rule from the TCCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Tactical Evacuation Care",
+          "pages": [
+            15,
+            16
+          ],
+          "quote": "Endotracheal intubation may be considered in lieu of cricothyroidotomy if trained."
+        }
+      },
+      {
+        "text": "Complete and secure the TCCC Card (DD 1380) to the casualty.",
+        "what": "A Prepare for evacuation rule from the TCCC guideline.",
+        "when": "When the conditions stated in this Prepare for evacuation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "tccc",
+          "document": "TCCC Guidelines, 01 May 2026",
+          "section": "Prepare for evacuation",
+          "pages": [
+            14
+          ],
+          "quote": "Complete and secure the TCCC Card (DD 1380) to the casualty."
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "The Tactical Evacuation Care rule directly answers the scenario. The other choices are sourced from Airway management, Cardiopulmonary resuscitation, Prepare for evacuation and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-background-1",
+    "source": "pcc",
+    "topicId": "section:pcc-background",
+    "scenario": "A medic has effectively performed the initial TCCC interventions and is preparing for an extended care period.",
+    "prompt": "What does the PCC guidance prepare the Service Member to consider next?",
+    "options": [
+      {
+        "text": "Record and trend vital signs.",
+        "what": "A PCC principles rule from the PCC guideline.",
+        "when": "When the conditions stated in this PCC principles instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "PCC principles",
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "quote": "Record and trend vital signs."
+        }
+      },
+      {
+        "text": "Tier 3 (Combat Medics/Corpsmen [CMC]): Those who are trained medics/corpsmen are expected to meet the medical standards for this tier.",
+        "what": "A Guideline user notes rule from the PCC guideline.",
+        "when": "When the conditions stated in this Guideline user notes instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Guideline user notes",
+          "pages": [
+            8,
+            9
+          ],
+          "quote": "Tier 3 (Combat Medics/Corpsmen [CMC]): Those who are trained medics/corpsmen are expected to meet the medical standards for this tier."
+        }
+      },
+      {
+        "text": "Report should give highlights, expected course, and possible complications during transport.",
+        "what": "A Logistics rule from the PCC guideline.",
+        "when": "When the conditions stated in this Logistics instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Logistics",
+          "pages": [
+            54,
+            55,
+            56
+          ],
+          "quote": "Report should give highlights, expected course, and possible complications during transport."
+        }
+      },
+      {
+        "text": "The PCC guidelines prepare the Service Member for “what to consider next” after all TCCC interventions have been effectively performed and should only be trained after having mastering the principles and techniques of TCCC.",
+        "what": "A Prolonged casualty care background rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Prolonged casualty care background",
+          "pages": [
+            5,
+            6
+          ],
+          "quote": "The PCC guidelines prepare the Service Member for “what to consider next” after all TCCC interventions have been effectively performed and should only be trained after having mastering the principles and techniques of TCCC."
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "The Prolonged casualty care background rule directly answers the scenario. The other choices are sourced from PCC principles, Guideline user notes, Logistics and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-principles-1",
+    "source": "pcc",
+    "topicId": "section:pcc-principles",
+    "scenario": "You have an early set of vital signs and will follow the casualty over a prolonged period.",
+    "prompt": "Which PCC principle makes the baseline comparable with later measurements?",
+    "options": [
+      {
+        "text": "Record and trend vital signs.",
+        "what": "A PCC principles rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "PCC principles",
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "quote": "Record and trend vital signs."
+        }
+      },
+      {
+        "text": "Minimum - Documentation of care on the TCCC card (DD1380).",
+        "what": "A Communication and documentation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Communication and documentation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Communication and documentation",
+          "pages": [
+            20,
+            21,
+            22
+          ],
+          "quote": "Minimum - Documentation of care on the TCCC card (DD1380)."
+        }
+      },
+      {
+        "text": "Continue serial neurologic checks including GCS and pupil exam at least hourly.",
+        "what": "A Head injury / TBI rule from the PCC guideline.",
+        "when": "When the conditions stated in this Head injury / TBI instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Head injury / TBI",
+          "pages": [
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "quote": "Continue serial neurologic checks including GCS and pupil exam at least hourly."
+        }
+      },
+      {
+        "text": "Report should give highlights, expected course, and possible complications during transport.",
+        "what": "A Logistics rule from the PCC guideline.",
+        "when": "When the conditions stated in this Logistics instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Logistics",
+          "pages": [
+            54,
+            55,
+            56
+          ],
+          "quote": "Report should give highlights, expected course, and possible complications during transport."
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "The PCC principles rule directly answers the scenario. The other choices are sourced from Communication and documentation, Head injury / TBI, Logistics and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-user-notes-1",
+    "source": "pcc",
+    "topicId": "section:pcc-user-notes",
+    "scenario": "You are assigning an expectation to a trained Combat Medic/Corpsman using the PCC role-based tables.",
+    "prompt": "Which tier identifies that role?",
+    "options": [
+      {
+        "text": "Record and trend vital signs.",
+        "what": "A PCC principles rule from the PCC guideline.",
+        "when": "When the conditions stated in this PCC principles instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "PCC principles",
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "quote": "Record and trend vital signs."
+        }
+      },
+      {
+        "text": "Tier 3 (Combat Medics/Corpsmen [CMC]): Those who are trained medics/corpsmen are expected to meet the medical standards for this tier.",
+        "what": "A Guideline user notes rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Guideline user notes",
+          "pages": [
+            8,
+            9
+          ],
+          "quote": "Tier 3 (Combat Medics/Corpsmen [CMC]): Those who are trained medics/corpsmen are expected to meet the medical standards for this tier."
+        }
+      },
+      {
+        "text": "The PCC guidelines prepare the Service Member for “what to consider next” after all TCCC interventions have been effectively performed and should only be trained after having mastering the principles and techniques of TCCC.",
+        "what": "A Prolonged casualty care background rule from the PCC guideline.",
+        "when": "When the conditions stated in this Prolonged casualty care background instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Prolonged casualty care background",
+          "pages": [
+            5,
+            6
+          ],
+          "quote": "The PCC guidelines prepare the Service Member for “what to consider next” after all TCCC interventions have been effectively performed and should only be trained after having mastering the principles and techniques of TCCC."
+        }
+      },
+      {
+        "text": "Triage is a continuous process and should be repeated as often as is clinically and operationally practical.",
+        "what": "A MASCAL / triage rule from the PCC guideline.",
+        "when": "When the conditions stated in this MASCAL / triage instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "MASCAL / triage",
+          "pages": [
+            9,
+            10,
+            11
+          ],
+          "quote": "Triage is a continuous process and should be repeated as often as is clinically and operationally practical."
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "The Guideline user notes rule directly answers the scenario. The other choices are sourced from PCC principles, Prolonged casualty care background, MASCAL / triage and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-mascal-1",
+    "source": "pcc",
+    "topicId": "section:pcc-mascal",
+    "scenario": "Casualty needs and available resources continue to change during a prolonged MASCAL response.",
+    "prompt": "How often should triage be repeated?",
+    "options": [
+      {
+        "text": "Consider tourniquet conversion (> 2 hours but before 6 hours).",
+        "what": "A Massive hemorrhage rule from the PCC guideline.",
+        "when": "When the conditions stated in this Massive hemorrhage instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Massive hemorrhage",
+          "pages": [
+            11,
+            12,
+            13
+          ],
+          "quote": "Consider tourniquet conversion (> 2 hours but before 6 hours)."
+        }
+      },
+      {
+        "text": "Minimum - Documentation of care on the TCCC card (DD1380).",
+        "what": "A Communication and documentation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Communication and documentation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Communication and documentation",
+          "pages": [
+            20,
+            21,
+            22
+          ],
+          "quote": "Minimum - Documentation of care on the TCCC card (DD1380)."
+        }
+      },
+      {
+        "text": "Triage is a continuous process and should be repeated as often as is clinically and operationally practical.",
+        "what": "A MASCAL / triage rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "MASCAL / triage",
+          "pages": [
+            9,
+            10,
+            11
+          ],
+          "quote": "Triage is a continuous process and should be repeated as often as is clinically and operationally practical."
+        }
+      },
+      {
+        "text": "Report should give highlights, expected course, and possible complications during transport.",
+        "what": "A Logistics rule from the PCC guideline.",
+        "when": "When the conditions stated in this Logistics instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Logistics",
+          "pages": [
+            54,
+            55,
+            56
+          ],
+          "quote": "Report should give highlights, expected course, and possible complications during transport."
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "The MASCAL / triage rule directly answers the scenario. The other choices are sourced from Massive hemorrhage, Communication and documentation, Logistics and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-hemorrhage-1",
+    "source": "pcc",
+    "topicId": "section:pcc-hemorrhage",
+    "scenario": "A PCC casualty has had a tourniquet in place long enough to consider conversion within the guideline’s stated window.",
+    "prompt": "Which time window is listed for considering tourniquet conversion?",
+    "options": [
+      {
+        "text": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker.",
+        "what": "A Circulation and resuscitation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Circulation and resuscitation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Circulation and resuscitation",
+          "pages": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "quote": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker."
+        }
+      },
+      {
+        "text": "Minimum: Turn to opposite side, pad with clothing or textiles.",
+        "what": "A Wound care and nursing rule from the PCC guideline.",
+        "when": "When the conditions stated in this Wound care and nursing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Wound care and nursing",
+          "pages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "quote": "Minimum: Turn to opposite side, pad with clothing or textiles."
+        }
+      },
+      {
+        "text": "Triage is a continuous process and should be repeated as often as is clinically and operationally practical.",
+        "what": "A MASCAL / triage rule from the PCC guideline.",
+        "when": "When the conditions stated in this MASCAL / triage instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "MASCAL / triage",
+          "pages": [
+            9,
+            10,
+            11
+          ],
+          "quote": "Triage is a continuous process and should be repeated as often as is clinically and operationally practical."
+        }
+      },
+      {
+        "text": "Consider tourniquet conversion (> 2 hours but before 6 hours).",
+        "what": "A Massive hemorrhage rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Massive hemorrhage",
+          "pages": [
+            11,
+            12,
+            13
+          ],
+          "quote": "Consider tourniquet conversion (> 2 hours but before 6 hours)."
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "The Massive hemorrhage rule directly answers the scenario. The other choices are sourced from Circulation and resuscitation, Wound care and nursing, MASCAL / triage and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-respiration-1",
+    "source": "pcc",
+    "topicId": "section:pcc-respiration",
+    "scenario": "You are monitoring ventilation during PCC and want to maintain the stated end-tidal carbon dioxide range.",
+    "prompt": "Which ETCO2 target is listed?",
+    "options": [
+      {
+        "text": "Use end-tidal carbon dioxide monitor and maintain ETCO2 between 35-45 mmHg.",
+        "what": "A Respiration and ventilation rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Respiration and ventilation",
+          "pages": [
+            15,
+            16,
+            17
+          ],
+          "quote": "Use end-tidal carbon dioxide monitor and maintain ETCO2 between 35-45 mmHg."
+        }
+      },
+      {
+        "text": "Use a PEEP valve with the bag valve mask.",
+        "what": "Positive end-expiratory pressure support during bag valve mask use.",
+        "when": "Anytime a bag valve mask is being used under the PCC airway guidance. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Airway Management — Table 3",
+          "pages": [
+            13,
+            14,
+            15
+          ],
+          "quote": "Positive end-expiratory pressure (PEEP) valves should be used anytime you are using a bag valve mask."
+        }
+      },
+      {
+        "text": "Continue serial neurologic checks including GCS and pupil exam at least hourly.",
+        "what": "A Head injury / TBI rule from the PCC guideline.",
+        "when": "When the conditions stated in this Head injury / TBI instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Head injury / TBI",
+          "pages": [
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "quote": "Continue serial neurologic checks including GCS and pupil exam at least hourly."
+        }
+      },
+      {
+        "text": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker.",
+        "what": "A Circulation and resuscitation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Circulation and resuscitation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Circulation and resuscitation",
+          "pages": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "quote": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker."
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "The Respiration and ventilation rule directly answers the scenario. The other choices are sourced from Airway management, Head injury / TBI, Circulation and resuscitation and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-circulation-1",
+    "source": "pcc",
+    "topicId": "section:pcc-circulation",
+    "scenario": "A PCC casualty is receiving blood products for resuscitation.",
+    "prompt": "What should happen after each unit of blood?",
+    "options": [
+      {
+        "text": "Consider tourniquet conversion (> 2 hours but before 6 hours).",
+        "what": "A Massive hemorrhage rule from the PCC guideline.",
+        "when": "When the conditions stated in this Massive hemorrhage instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Massive hemorrhage",
+          "pages": [
+            11,
+            12,
+            13
+          ],
+          "quote": "Consider tourniquet conversion (> 2 hours but before 6 hours)."
+        }
+      },
+      {
+        "text": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker.",
+        "what": "A Circulation and resuscitation rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Circulation and resuscitation",
+          "pages": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "quote": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker."
+        }
+      },
+      {
+        "text": "Minimum - Documentation of care on the TCCC card (DD1380).",
+        "what": "A Communication and documentation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Communication and documentation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Communication and documentation",
+          "pages": [
+            20,
+            21,
+            22
+          ],
+          "quote": "Minimum - Documentation of care on the TCCC card (DD1380)."
+        }
+      },
+      {
+        "text": "Record and trend vital signs.",
+        "what": "A PCC principles rule from the PCC guideline.",
+        "when": "When the conditions stated in this PCC principles instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "PCC principles",
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "quote": "Record and trend vital signs."
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "The Circulation and resuscitation rule directly answers the scenario. The other choices are sourced from Massive hemorrhage, Communication and documentation, PCC principles and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-communication-1",
+    "source": "pcc",
+    "topicId": "section:pcc-communication",
+    "scenario": "You are choosing the minimum level of PCC documentation.",
+    "prompt": "Which form satisfies that minimum?",
+    "options": [
+      {
+        "text": "Report should give highlights, expected course, and possible complications during transport.",
+        "what": "A Logistics rule from the PCC guideline.",
+        "when": "When the conditions stated in this Logistics instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Logistics",
+          "pages": [
+            54,
+            55,
+            56
+          ],
+          "quote": "Report should give highlights, expected course, and possible complications during transport."
+        }
+      },
+      {
+        "text": "Record and trend vital signs.",
+        "what": "A PCC principles rule from the PCC guideline.",
+        "when": "When the conditions stated in this PCC principles instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "PCC principles",
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "quote": "Record and trend vital signs."
+        }
+      },
+      {
+        "text": "Minimum - Documentation of care on the TCCC card (DD1380).",
+        "what": "A Communication and documentation rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Communication and documentation",
+          "pages": [
+            20,
+            21,
+            22
+          ],
+          "quote": "Minimum - Documentation of care on the TCCC card (DD1380)."
+        }
+      },
+      {
+        "text": "Triage is a continuous process and should be repeated as often as is clinically and operationally practical.",
+        "what": "A MASCAL / triage rule from the PCC guideline.",
+        "when": "When the conditions stated in this MASCAL / triage instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "MASCAL / triage",
+          "pages": [
+            9,
+            10,
+            11
+          ],
+          "quote": "Triage is a continuous process and should be repeated as often as is clinically and operationally practical."
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "The Communication and documentation rule directly answers the scenario. The other choices are sourced from Logistics, PCC principles, MASCAL / triage and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-hypothermia-1",
+    "source": "pcc",
+    "topicId": "section:pcc-hypothermia",
+    "scenario": "An active external heating blanket is available for a casualty with areas of poor blood flow and pressure.",
+    "prompt": "Which placement caution is stated?",
+    "options": [
+      {
+        "text": "Note - Superficial (First-degree burns) are NOT used in the TBSA calculation.",
+        "what": "A Burn treatment rule from the PCC guideline.",
+        "when": "When the conditions stated in this Burn treatment instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Burn treatment",
+          "pages": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "quote": "Note - Superficial (First-degree burns) are NOT used in the TBSA calculation."
+        }
+      },
+      {
+        "text": "Minimum: Turn to opposite side, pad with clothing or textiles.",
+        "what": "A Wound care and nursing rule from the PCC guideline.",
+        "when": "When the conditions stated in this Wound care and nursing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Wound care and nursing",
+          "pages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "quote": "Minimum: Turn to opposite side, pad with clothing or textiles."
+        }
+      },
+      {
+        "text": "Symptoms: Hyperthermia + mental status changes. Heat stroke requires immediate cooling.",
+        "what": "A Hyperthermia rule from the PCC guideline.",
+        "when": "When the conditions stated in this Hyperthermia instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Hyperthermia",
+          "pages": [
+            24,
+            25,
+            26
+          ],
+          "quote": "Symptoms: Hyperthermia + mental status changes. Heat stroke requires immediate cooling."
+        }
+      },
+      {
+        "text": "Caution: DO NOT place any active external heating directly on the skin or in areas of skin which are under pressure or have poor blood flow as this increases risk of injury and/or skin burns.",
+        "what": "A Hypothermia rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Hypothermia",
+          "pages": [
+            22,
+            23,
+            24
+          ],
+          "quote": "Caution: DO NOT place any active external heating directly on the skin or in areas of skin which are under pressure or have poor blood flow as this increases risk of injury and/or skin burns."
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "The Hypothermia rule directly answers the scenario. The other choices are sourced from Burn treatment, Wound care and nursing, Hyperthermia and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-hyperthermia-1",
+    "source": "pcc",
+    "topicId": "section:pcc-hyperthermia",
+    "scenario": "A casualty has hyperthermia with mental status changes.",
+    "prompt": "Which condition and immediate treatment does the guideline identify?",
+    "options": [
+      {
+        "text": "Symptoms: Hyperthermia + mental status changes. Heat stroke requires immediate cooling.",
+        "what": "A Hyperthermia rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Hyperthermia",
+          "pages": [
+            24,
+            25,
+            26
+          ],
+          "quote": "Symptoms: Hyperthermia + mental status changes. Heat stroke requires immediate cooling."
+        }
+      },
+      {
+        "text": "Caution: DO NOT place any active external heating directly on the skin or in areas of skin which are under pressure or have poor blood flow as this increases risk of injury and/or skin burns.",
+        "what": "A Hypothermia rule from the PCC guideline.",
+        "when": "When the conditions stated in this Hypothermia instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Hypothermia",
+          "pages": [
+            22,
+            23,
+            24
+          ],
+          "quote": "Caution: DO NOT place any active external heating directly on the skin or in areas of skin which are under pressure or have poor blood flow as this increases risk of injury and/or skin burns."
+        }
+      },
+      {
+        "text": "Continue serial neurologic checks including GCS and pupil exam at least hourly.",
+        "what": "A Head injury / TBI rule from the PCC guideline.",
+        "when": "When the conditions stated in this Head injury / TBI instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Head injury / TBI",
+          "pages": [
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "quote": "Continue serial neurologic checks including GCS and pupil exam at least hourly."
+        }
+      },
+      {
+        "text": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker.",
+        "what": "A Circulation and resuscitation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Circulation and resuscitation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Circulation and resuscitation",
+          "pages": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "quote": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker."
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "The Hyperthermia rule directly answers the scenario. The other choices are sourced from Hypothermia, Head injury / TBI, Circulation and resuscitation and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-head-injury-1",
+    "source": "pcc",
+    "topicId": "section:pcc-head-injury",
+    "scenario": "You are continuing serial neurologic assessment of a PCC casualty with head injury.",
+    "prompt": "Which minimum assessment interval is stated for GCS and pupil checks?",
+    "options": [
+      {
+        "text": "Record and trend vital signs.",
+        "what": "A PCC principles rule from the PCC guideline.",
+        "when": "When the conditions stated in this PCC principles instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "PCC principles",
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "quote": "Record and trend vital signs."
+        }
+      },
+      {
+        "text": "Continue serial neurologic checks including GCS and pupil exam at least hourly.",
+        "what": "A Head injury / TBI rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Head injury / TBI",
+          "pages": [
+            26,
+            27,
+            28,
+            29,
+            30
+          ],
+          "quote": "Continue serial neurologic checks including GCS and pupil exam at least hourly."
+        }
+      },
+      {
+        "text": "Use end-tidal carbon dioxide monitor and maintain ETCO2 between 35-45 mmHg.",
+        "what": "A Respiration and ventilation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Respiration and ventilation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Respiration and ventilation",
+          "pages": [
+            15,
+            16,
+            17
+          ],
+          "quote": "Use end-tidal carbon dioxide monitor and maintain ETCO2 between 35-45 mmHg."
+        }
+      },
+      {
+        "text": "Minimum: Turn to opposite side, pad with clothing or textiles.",
+        "what": "A Wound care and nursing rule from the PCC guideline.",
+        "when": "When the conditions stated in this Wound care and nursing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Wound care and nursing",
+          "pages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "quote": "Minimum: Turn to opposite side, pad with clothing or textiles."
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "The Head injury / TBI rule directly answers the scenario. The other choices are sourced from PCC principles, Respiration and ventilation, Wound care and nursing and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-antibiotics-1",
+    "source": "pcc",
+    "topicId": "section:pcc-antibiotics",
+    "scenario": "MARCH and pain management have been addressed after an injury requiring antibiotics.",
+    "prompt": "When should antibiotics be given, and what administration details should be documented?",
+    "options": [
+      {
+        "text": "Control the competing life-threatening priority before giving analgesia or sedation.",
+        "what": "Prioritizing survival over analgesia or sedation when another care priority is present.",
+        "when": "When other priorities of care, such as hemorrhage control, remain unresolved. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Pain management — priorities and general principles",
+          "pages": [
+            30,
+            31,
+            32
+          ],
+          "quote": "Keep the casualty alive. DO NOT give analgesia and/or sedation if there are other priorities of care (e.g., hemorrhage control)."
+        }
+      },
+      {
+        "text": "Minimum - Documentation of care on the TCCC card (DD1380).",
+        "what": "A Communication and documentation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Communication and documentation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Communication and documentation",
+          "pages": [
+            20,
+            21,
+            22
+          ],
+          "quote": "Minimum - Documentation of care on the TCCC card (DD1380)."
+        }
+      },
+      {
+        "text": "Antibiotics should be given immediately after injury or as soon as possible after the management of MARCH and Pain Management and appropriately documented (medication administered, dose, route and time).",
+        "what": "A Antibiotics, sepsis, and other drugs rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Antibiotics, sepsis, and other drugs",
+          "pages": [
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "quote": "Antibiotics should be given immediately after injury or as soon as possible after the management of MARCH and Pain Management and appropriately documented (medication administered, dose, route and time)."
+        }
+      },
+      {
+        "text": "Minimum: Turn to opposite side, pad with clothing or textiles.",
+        "what": "A Wound care and nursing rule from the PCC guideline.",
+        "when": "When the conditions stated in this Wound care and nursing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Wound care and nursing",
+          "pages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "quote": "Minimum: Turn to opposite side, pad with clothing or textiles."
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "The Antibiotics, sepsis, and other drugs rule directly answers the scenario. The other choices are sourced from Pain management (analgesia and sedation), Communication and documentation, Wound care and nursing and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-wounds-1",
+    "source": "pcc",
+    "topicId": "section:pcc-wounds",
+    "scenario": "You are performing the scheduled minimum repositioning and padding intervention with clothing or textiles.",
+    "prompt": "Which technique is listed?",
+    "options": [
+      {
+        "text": "Re-check all pulses after splint placement",
+        "what": "A Splinting and fracture management rule from the PCC guideline.",
+        "when": "When the conditions stated in this Splinting and fracture management instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Splinting and fracture management",
+          "pages": [
+            46,
+            47
+          ],
+          "quote": "Re-check all pulses after splint placement"
+        }
+      },
+      {
+        "text": "Caution: DO NOT place any active external heating directly on the skin or in areas of skin which are under pressure or have poor blood flow as this increases risk of injury and/or skin burns.",
+        "what": "A Hypothermia rule from the PCC guideline.",
+        "when": "When the conditions stated in this Hypothermia instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Hypothermia",
+          "pages": [
+            22,
+            23,
+            24
+          ],
+          "quote": "Caution: DO NOT place any active external heating directly on the skin or in areas of skin which are under pressure or have poor blood flow as this increases risk of injury and/or skin burns."
+        }
+      },
+      {
+        "text": "Report should give highlights, expected course, and possible complications during transport.",
+        "what": "A Logistics rule from the PCC guideline.",
+        "when": "When the conditions stated in this Logistics instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Logistics",
+          "pages": [
+            54,
+            55,
+            56
+          ],
+          "quote": "Report should give highlights, expected course, and possible complications during transport."
+        }
+      },
+      {
+        "text": "Minimum: Turn to opposite side, pad with clothing or textiles.",
+        "what": "A Wound care and nursing rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Wound care and nursing",
+          "pages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "quote": "Minimum: Turn to opposite side, pad with clothing or textiles."
+        }
+      }
+    ],
+    "answer": 3,
+    "explanation": "The Wound care and nursing rule directly answers the scenario. The other choices are sourced from Splinting and fracture management, Hypothermia, Logistics and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-splinting-1",
+    "source": "pcc",
+    "topicId": "section:pcc-splinting",
+    "scenario": "A splint has just been placed during prolonged casualty care.",
+    "prompt": "Which circulation check must follow splint placement?",
+    "options": [
+      {
+        "text": "Re-check all pulses after splint placement",
+        "what": "A Splinting and fracture management rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Splinting and fracture management",
+          "pages": [
+            46,
+            47
+          ],
+          "quote": "Re-check all pulses after splint placement"
+        }
+      },
+      {
+        "text": "Minimum: Turn to opposite side, pad with clothing or textiles.",
+        "what": "A Wound care and nursing rule from the PCC guideline.",
+        "when": "When the conditions stated in this Wound care and nursing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Wound care and nursing",
+          "pages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "quote": "Minimum: Turn to opposite side, pad with clothing or textiles."
+        }
+      },
+      {
+        "text": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker.",
+        "what": "A Circulation and resuscitation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Circulation and resuscitation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Circulation and resuscitation",
+          "pages": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "quote": "Re-assess the casualty after each unit of blood and note on PCC FC vitals tracker."
+        }
+      },
+      {
+        "text": "Report should give highlights, expected course, and possible complications during transport.",
+        "what": "A Logistics rule from the PCC guideline.",
+        "when": "When the conditions stated in this Logistics instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Logistics",
+          "pages": [
+            54,
+            55,
+            56
+          ],
+          "quote": "Report should give highlights, expected course, and possible complications during transport."
+        }
+      }
+    ],
+    "answer": 0,
+    "explanation": "The Splinting and fracture management rule directly answers the scenario. The other choices are sourced from Wound care and nursing, Circulation and resuscitation, Logistics and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-burns-1",
+    "source": "pcc",
+    "topicId": "section:pcc-burns",
+    "scenario": "You are estimating burn size for a casualty who also has superficial first-degree burns.",
+    "prompt": "How are those first-degree burns handled in the TBSA calculation?",
+    "options": [
+      {
+        "text": "Caution: DO NOT place any active external heating directly on the skin or in areas of skin which are under pressure or have poor blood flow as this increases risk of injury and/or skin burns.",
+        "what": "A Hypothermia rule from the PCC guideline.",
+        "when": "When the conditions stated in this Hypothermia instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Hypothermia",
+          "pages": [
+            22,
+            23,
+            24
+          ],
+          "quote": "Caution: DO NOT place any active external heating directly on the skin or in areas of skin which are under pressure or have poor blood flow as this increases risk of injury and/or skin burns."
+        }
+      },
+      {
+        "text": "Note - Superficial (First-degree burns) are NOT used in the TBSA calculation.",
+        "what": "A Burn treatment rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Burn treatment",
+          "pages": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "quote": "Note - Superficial (First-degree burns) are NOT used in the TBSA calculation."
+        }
+      },
+      {
+        "text": "Antibiotics should be given immediately after injury or as soon as possible after the management of MARCH and Pain Management and appropriately documented (medication administered, dose, route and time).",
+        "what": "A Antibiotics, sepsis, and other drugs rule from the PCC guideline.",
+        "when": "When the conditions stated in this Antibiotics, sepsis, and other drugs instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Antibiotics, sepsis, and other drugs",
+          "pages": [
+            38,
+            39,
+            40,
+            41,
+            42
+          ],
+          "quote": "Antibiotics should be given immediately after injury or as soon as possible after the management of MARCH and Pain Management and appropriately documented (medication administered, dose, route and time)."
+        }
+      },
+      {
+        "text": "Minimum: Turn to opposite side, pad with clothing or textiles.",
+        "what": "A Wound care and nursing rule from the PCC guideline.",
+        "when": "When the conditions stated in this Wound care and nursing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Wound care and nursing",
+          "pages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "quote": "Minimum: Turn to opposite side, pad with clothing or textiles."
+        }
+      }
+    ],
+    "answer": 1,
+    "explanation": "The Burn treatment rule directly answers the scenario. The other choices are sourced from Hypothermia, Antibiotics, sepsis, and other drugs, Wound care and nursing and address different clinical situations."
+  },
+  {
+    "id": "pcc-section-pcc-logistics-1",
+    "source": "pcc",
+    "topicId": "section:pcc-logistics",
+    "scenario": "You are preparing a handoff report for a critical patient transfer.",
+    "prompt": "Which content should the report include?",
+    "options": [
+      {
+        "text": "Minimum - Documentation of care on the TCCC card (DD1380).",
+        "what": "A Communication and documentation rule from the PCC guideline.",
+        "when": "When the conditions stated in this Communication and documentation instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Communication and documentation",
+          "pages": [
+            20,
+            21,
+            22
+          ],
+          "quote": "Minimum - Documentation of care on the TCCC card (DD1380)."
+        }
+      },
+      {
+        "text": "Record and trend vital signs.",
+        "what": "A PCC principles rule from the PCC guideline.",
+        "when": "When the conditions stated in this PCC principles instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "PCC principles",
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "quote": "Record and trend vital signs."
+        }
+      },
+      {
+        "text": "Report should give highlights, expected course, and possible complications during transport.",
+        "what": "A Logistics rule from the PCC guideline.",
+        "when": "In this scenario, because this instruction directly addresses the stated finding.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Logistics",
+          "pages": [
+            54,
+            55,
+            56
+          ],
+          "quote": "Report should give highlights, expected course, and possible complications during transport."
+        }
+      },
+      {
+        "text": "Minimum: Turn to opposite side, pad with clothing or textiles.",
+        "what": "A Wound care and nursing rule from the PCC guideline.",
+        "when": "When the conditions stated in this Wound care and nursing instruction are present. That context differs from the finding in this scenario.",
+        "citation": {
+          "source": "pcc",
+          "document": "JTS Prolonged Casualty Care Guidelines, CPG ID:91, 21 Dec 2021",
+          "section": "Wound care and nursing",
+          "pages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "quote": "Minimum: Turn to opposite side, pad with clothing or textiles."
+        }
+      }
+    ],
+    "answer": 2,
+    "explanation": "The Logistics rule directly answers the scenario. The other choices are sourced from Communication and documentation, PCC principles, Wound care and nursing and address different clinical situations."
+  }
+]

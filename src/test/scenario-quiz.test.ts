@@ -2,15 +2,16 @@ import { describe, expect, it } from "vitest";
 import { scenarioQuestions } from "@/data/quizzes";
 import { getSkillCard } from "@/data/skills";
 import { sources } from "@/lib/sources";
-import { answerScenario, emptyTraining, newScenarioRun, scenarioRunKey } from "@/lib/scenario-progress";
+import { answerScenario, emptyTraining, newScenarioRun, restoreScenarioRun, scenarioRunKey } from "@/lib/scenario-progress";
 import { emptyProgress, parseProgress } from "@/lib/study-progress";
 import { quizTopics } from "@/lib/quiz-topics";
 
 describe("Source-derived scenario bank", () => {
-  it("has exactly three scenarios per ready section or Skill Card", () => {
-    const topics = [...quizTopics("tccc"), ...quizTopics("pcc")].filter((topic) => topic.count > 0);
-    expect(topics).toHaveLength(6);
-    for (const topic of topics) { expect(topic.count).toBe(3); }
+  it("has exactly one scenario for every guideline section and Skill Card", () => {
+    const topics = [...quizTopics("tccc"), ...quizTopics("pcc")];
+    expect(topics).toHaveLength(88);
+    expect(scenarioQuestions).toHaveLength(88);
+    for (const topic of topics) { expect(topic.count).toBe(1); }
   });
   it("has four unique choices and a valid answer for every scenario", () => {
     expect(new Set(scenarioQuestions.map((q) => q.id)).size).toBe(scenarioQuestions.length);
@@ -66,6 +67,15 @@ describe("Scenario progress and missed review", () => {
     const savedRun = first.runs["test"];
     if (savedRun === undefined) { throw new Error("Missing saved run"); }
     expect(answerScenario(first, "test", savedRun, question, (question.answer + 1) % 4)).toBe(first);
+  });
+  it("drops retired duplicate questions from a saved session without losing its current question", () => {
+    const question = scenarioQuestions[0];
+    if (question === undefined) { throw new Error("Missing scenario fixture"); }
+    const training = emptyTraining();
+    const restored = restoreScenarioRun([question], training, false, { ids: ["retired-question", question.id], index: 1, answers: { "retired-question": 2 } });
+    expect(restored.ids).toEqual([question.id]);
+    expect(restored.index).toBe(0);
+    expect(restored.answers["retired-question"]).toBe(2);
   });
   it("restores scenario answers without changing settled old scores", () => {
     const progress = emptyProgress();
