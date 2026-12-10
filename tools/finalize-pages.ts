@@ -1,6 +1,7 @@
 import { access, copyFile, readFile, writeFile } from "node:fs/promises";
 import { z } from "zod";
 import { pagesBasePath, pagesRoutes } from "./pages-config";
+import { pagesAssets } from "./pages-assets";
 
 // Fail deployment rather than publish a directory containing only JavaScript.
 await Promise.all(pagesRoutes().map(async (route): Promise<void> => {
@@ -17,6 +18,9 @@ await Promise.all(pagesRoutes().map(async (route): Promise<void> => {
 }));
 await access(".output/public/skill-data/sc-01-one-handed-tourniquet.json");
 await access(".output/public/sw.js");
+await Promise.all(pagesAssets().map(async (asset): Promise<void> => {
+  await access(`.output/public${asset.url}`);
+}));
 const base = pagesBasePath(true, process.env["PAGES_BASE_PATH"]);
 const manifest = z.object({
   start_url: z.literal(base), scope: z.literal(base), id: z.literal(base),

@@ -11,16 +11,11 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { VitePWA } from "vite-plugin-pwa";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { z } from "zod";
 import type { Plugin } from "vite";
 import { pagesAssetPattern, pagesBasePath, pagesNavigationPattern, pagesRoutes } from "./tools/pages-config";
+import { pagesAssets } from "./tools/pages-assets";
 
-const assets = readdirSync("src/assets")
-  .filter((file) => file.endsWith(".asset.json"))
-  .map((file) => {
-    const asset = z.object({ url: z.string() }).parse(JSON.parse(readFileSync(join("src/assets", file), "utf8")));
-    return { url: asset.url, revision: null };
-  });
+const assets = pagesAssets().map((asset) => ({ url: asset.url, revision: null }));
 
 const skillDataFiles = readdirSync("src/data/skills").filter((file) => file.endsWith(".json"));
 
