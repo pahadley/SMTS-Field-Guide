@@ -65,6 +65,7 @@ function SkillCardPage() {
   const [zoom, setZoom] = useState<string | null>(null);
   const [touchStart, setTouchStart] = useState<number | null>(null);
   const total = card.steps.length;
+  const originalPages = card.sourcePages ?? (card.sourceImage === undefined ? [] : [card.sourceImage]);
   function toggle(index: number): void {
     setDone(done.includes(index) ? done.filter((item) => item !== index) : [...done, index]);
     pulse();
@@ -116,12 +117,14 @@ function SkillCardPage() {
             </div>
           </div>
         )}
-        {card.sourceImage === undefined ? null : (
+        {originalPages.length === 0 ? null : (
           <details className="mt-6 rounded-lg border border-border bg-card p-4">
             <summary className="cursor-pointer font-semibold">View original skill card</summary>
-            <button type="button" className="skill-step-image mt-3" onClick={() => { if (card.sourceImage !== undefined) { setZoom(assetSrc(card.sourceImage)); } }} aria-label="Zoom original skill card">
-              <img src={assetSrc(card.sourceImage)} alt={`Original ${card.skillId} skill card`} loading="lazy" />
-            </button>
+            {originalPages.map((page, index) => (
+              <button key={page} type="button" className="skill-step-image mt-3" onClick={() => { setZoom(assetSrc(page)); }} aria-label={`Zoom original skill card page ${index + 1}`}>
+                <img src={assetSrc(page)} alt={`Original ${card.skillId} skill card, page ${index + 1}`} loading="lazy" />
+              </button>
+            ))}
           </details>
         )}
         <p className="mt-4 text-xs text-muted-foreground">Source: {card.citation}</p>

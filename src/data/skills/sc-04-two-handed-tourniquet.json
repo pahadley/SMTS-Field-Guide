@@ -1,0 +1,72 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-04",
+    "marchCategory": "M",
+    "marchLabel": "Massive Hemorrhage",
+    "title": "Two-Handed (Windlass) Tourniquet Application",
+    "indication": "Care Under Fire (CUF)",
+    "equipment": [
+      "Tourniquet (from the JFAK and/or carrying pouch)"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Remove",
+        "instruction": "REMOVE tourniquet from the JFAK and/or carrying pouch."
+      },
+      {
+        "step": "02a",
+        "title": "Insert",
+        "instruction": "INSERT wounded extremity through the loop of the self-adhering band (looped)."
+      },
+      {
+        "step": "02b",
+        "title": "Route (or)",
+        "instruction": "OR: ROUTE band around limb; pass the tip through the slit of the routing buckle."
+      },
+      {
+        "step": "03",
+        "title": "Position",
+        "instruction": "POSITION the tourniquet above the bleeding site, high on the extremity over the clothing/uniform."
+      },
+      {
+        "step": "04a",
+        "title": "Ensure",
+        "instruction": "ENSURE all the slack in the self-adhering band is pulled through the routing buckle before the band is fastened back on itself and the windlass is twisted."
+      },
+      {
+        "step": "04b",
+        "title": "Fasten",
+        "instruction": "FASTEN the self-adhering band back on itself all the way around the limb, but not over the windlass rod clips."
+      },
+      {
+        "step": "05",
+        "title": "Twist",
+        "instruction": "TWIST the windlass rod until bleeding has stopped (complete steps 1-5 in under 1 min)."
+      },
+      {
+        "step": "06",
+        "title": "Lock",
+        "instruction": "LOCK the windlass rod in place with the windlass clip."
+      },
+      {
+        "step": "07",
+        "title": "Route",
+        "instruction": "ROUTE self-adhering band around rod and between clips."
+      },
+      {
+        "step": "08",
+        "title": "Secure",
+        "instruction": "SECURE with the windlass safety strap.",
+        "warning": "STEP 8 NOTE: Do not document tourniquet application time until the Tactical Field Care phase."
+      },
+      {
+        "step": "09",
+        "title": "Move to cover",
+        "instruction": "If no other major bleeding is present, MOVE CASUALTY TO COVER."
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-04, 4 MAY 2021",
+    "sourceImage": "/__l5e/assets-v1/86b6e758-95d4-4a21-b514-c1c4e1c0917a/skill-2h-wtq-page-1.jpg"
+  }
+]

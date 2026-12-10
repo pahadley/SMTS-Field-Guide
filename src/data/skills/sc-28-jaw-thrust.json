@@ -1,0 +1,86 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-28",
+    "marchCategory": "A",
+    "marchLabel": "Airway",
+    "title": "Jaw-Thrust Maneuver",
+    "indication": "Use when neck/spine injury is suspected",
+    "equipment": [
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Roll",
+        "instruction": "ROLL the casualty onto their back, if necessary, and place them on a hard, flat surface.",
+        "warning": "CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. CAUTION: Neck and/or spine injuries are suspected in obvious head or neck trauma and in blast injuries or motor vehicle accidents."
+      },
+      {
+        "step": "02",
+        "title": "Kneel",
+        "instruction": "KNEEL above the casualty’s head (looking toward the casualty’s feet)."
+      },
+      {
+        "step": "03",
+        "title": "Open and look",
+        "instruction": "OPEN mouth and LOOK for visible airway obstructions (e.g., lacerations, obstructions, broken teeth, burns, or swelling or other debris, such as vomit).",
+        "warning": "STEP 3 NOTE: If foreign material or vomit is in mouth, remove as quickly as possible. STEP 3 NOTE: NO blind finger sweeps."
+      },
+      {
+        "step": "04",
+        "title": "Rest",
+        "instruction": "REST your elbows on the ground or floor."
+      },
+      {
+        "step": "05",
+        "title": "Place",
+        "instruction": "PLACE one hand on each side of the casualty’s lower jaw at the angle of the jaw, below the ears."
+      },
+      {
+        "step": "06",
+        "title": "Stabilize",
+        "instruction": "STABILIZE casualty’s head with your forearms.",
+        "warning": "NOTE: DO NOT tilt or rotate the casualty’s head."
+      },
+      {
+        "step": "07",
+        "title": "Pull and push",
+        "instruction": "Using index fingers, PULL jaw up while using thumbs to PUSH casualty’s chin forward.",
+        "warning": "NOTE: If casualty’s lips are still closed after jaw has been moved forward, use your thumbs to retract lower lip and allow air to enter the casualty’s mouth."
+      },
+      {
+        "step": "08",
+        "title": "Place ear",
+        "instruction": "Keeping airway open, PLACE ear over mouth and nose, looking toward chest and stomach.",
+        "warning": "STEP 8 NOTE: Avoid gross manipulation of the head and neck if tactically feasible. A second rescuer may be needed to maintain the jaw-thrust maneuver (if time and tactics dictate) as the primary rescuer continues to assess and treat the casualty."
+      },
+      {
+        "step": "09",
+        "title": "Look",
+        "instruction": "LOOK for the chest to rise and fall."
+      },
+      {
+        "step": "10",
+        "title": "Listen",
+        "instruction": "LISTEN for air escaping during exhalation."
+      },
+      {
+        "step": "11",
+        "title": "Feel",
+        "instruction": "FEEL for the flow of air on the side of your face."
+      },
+      {
+        "step": "12",
+        "title": "Measure",
+        "instruction": "MEASURE the respiratory rate."
+      },
+      {
+        "step": "13",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on the DD Form 1380 TCCC Casualty Card and attach it to the casualty."
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-28, 30 APR 25",
+    "sourceImage": "/__l5e/assets-v1/67627066-1bb7-45d9-aa45-4bcae4174636/skill-jt-page-1.jpg"
+  }
+]

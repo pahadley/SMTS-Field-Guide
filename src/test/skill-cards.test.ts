@@ -7,9 +7,14 @@ describe("Skill cards", () => {
     expect(card?.steps.map((step) => step.step)).toEqual(["01", "02", "03", "04a", "04b", "05", "06", "07", "08", "09"]);
     expect(card?.steps.find((step) => step.step === "08")?.warning).toContain("Tactical Field Care");
   });
+  it("loads the junctional and tourniquet cards with their branch steps", () => {
+    expect(skillCards.map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-01", "TCCC-CMC-SC-04", "TCCC-CMC-SC-11", "TCCC-CMC-SC-12", "TCCC-CMC-SC-13", "TCCC-CMC-SC-14", "TCCC-CMC-SC-28"]);
+    expect(getSkillCard("TCCC-CMC-SC-12")?.steps.map((step) => step.step)).toContain("09b");
+    expect(getSkillCard("TCCC-CMC-SC-13")?.sourcePages).toHaveLength(2);
+  });
   it("filters by MARCH category and search text", () => {
-    expect(filterSkillCards("M", "")).toHaveLength(skillCards.length);
-    expect(filterSkillCards("A", "")).toHaveLength(0);
-    expect(filterSkillCards("all", "windlass clip").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-01"]);
+    expect(filterSkillCards("M", "")).toHaveLength(skillCards.length - 1);
+    expect(filterSkillCards("A", "").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-28"]);
+    expect(filterSkillCards("all", "windlass clip").map((card) => card.skillId)).toEqual(["TCCC-CMC-SC-01", "TCCC-CMC-SC-04"]);
   });
 });

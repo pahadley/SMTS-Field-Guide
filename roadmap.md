@@ -29,4 +29,4 @@
 
 - [x] Remove CMC Modules and Walkthrough; navigation is Skill Cards, TCCC | PCC, Quizzes.
 - [x] Add Skill Cards (search, MARCH-PAWS filter, scroll/swipe steps, zoom) with SC-01 from the uploaded card.
-- [ ] Add the remaining 54 skill cards — waiting on their PDFs.
+- 48 remaining TCCC-CMC skill cards — waiting on their PDFs.

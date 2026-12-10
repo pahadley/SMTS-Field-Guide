@@ -28,6 +28,7 @@ const skillSchema = z.object({
   indication: z.string(),
   equipment: z.array(z.string()),
   sourceImage: z.string().optional(),
+  sourcePages: z.array(z.string()).optional(),
   steps: z.array(stepSchema).min(1),
   citation: z.string(),
 });

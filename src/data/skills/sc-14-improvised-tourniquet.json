@@ -1,0 +1,86 @@
+[
+  {
+    "skillId": "TCCC-CMC-SC-14",
+    "marchCategory": "M",
+    "marchLabel": "Massive Hemorrhage",
+    "title": "Improvised Limb Tourniquet",
+    "indication": "Last resort when a CoTCCC-recommended tourniquet is NOT available",
+    "equipment": [
+      "Strap, cloth, or flexible material greater than 40 inches in length and folded to at least 2 inches in width (cravat, bandana, strip of trouser leg or towel, necktie)",
+      "Rigid object for windlass device 1/4–1 inch in diameter and 4–6 inches in length (wooden dowel/stick, broom/mop handle, weapons cleaning rod, freshly cut tree limb)",
+      "Optional locking ring (keyring, ring seal of commercial liquid bottle, heavy rubber band, or hairband)",
+      "Second cravat, tape, or strip of cloth",
+      "DD Form 1380 TCCC Casualty Card"
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Expose",
+        "instruction": "EXPOSE the injury and assess the bleeding source.",
+        "warning": "CAUTION: An improvised tourniquet should be used only as a last resort when a CoTCCC-recommended tourniquet is NOT available. CONSIDER body substance isolation. NOTE: If a Combat Lifesaver is available, direct them to assist. NOTE: Clothing may need to be cut away to properly expose the injury."
+      },
+      {
+        "step": "02",
+        "title": "Apply direct pressure",
+        "instruction": "APPLY direct pressure while gathering materials for an improvised tourniquet."
+      },
+      {
+        "step": "03",
+        "title": "Gather",
+        "instruction": "Rapidly GATHER and PREPARE appropriate improvised tourniquet materials.",
+        "warning": "Inappropriate materials include electric cords, belts, wire, or material less than 2 inches wide; single pens/pencils, ground clutter wood, polished metal objects, boot/shoelaces, zip ties."
+      },
+      {
+        "step": "04",
+        "title": "Identify",
+        "instruction": "IDENTIFY application site 2–3” above the bleeding site. If bleeding is at the joint, application site is 2–3” above the joint."
+      },
+      {
+        "step": "05",
+        "title": "Route",
+        "instruction": "ROUTE the strap under the limb at the application site. (If using an optional locking ring, then route the strap through the ring.)"
+      },
+      {
+        "step": "06",
+        "title": "Tie",
+        "instruction": "TIE the first half of a square knot tightly and evenly (if using optional locking ring, ensure the ring device is approximately 2” away from the knot)."
+      },
+      {
+        "step": "07",
+        "title": "Hold",
+        "instruction": "HOLD the windlass device over the center of the half knot and complete the square-knot tightening down over the windlass device."
+      },
+      {
+        "step": "08",
+        "title": "Twist",
+        "instruction": "TWIST the windlass device in one direction until the bleeding has stopped and no distal pulse is palpable."
+      },
+      {
+        "step": "09",
+        "title": "Tie off",
+        "instruction": "While holding the windlass device in place, tightly tie the tails of the original square knot to the windlass device to secure it in place. (If using the optional ring, then insert the windlass device into the ring.)"
+      },
+      {
+        "step": "10",
+        "title": "Secure",
+        "instruction": "SECURE the tourniquet in place by using the second cravat, tape, or strip of cloth (if not using the optional ring)."
+      },
+      {
+        "step": "11",
+        "title": "Document time",
+        "instruction": "DOCUMENT the time of tourniquet application on the casualty’s forehead."
+      },
+      {
+        "step": "12",
+        "title": "Document",
+        "instruction": "DOCUMENT all findings and treatments on a DD Form 1380 TCCC Casualty Card and attach it to the casualty."
+      }
+    ],
+    "citation": "Combat Medic/Corpsman TCCC, #TCCC-CMC-SC-14, 15 MAY 2025",
+    "sourceImage": "/__l5e/assets-v1/ce1d056e-c644-4fdb-9b8e-2212d9615f03/skill-improtq-page-1.jpg",
+    "sourcePages": [
+      "/__l5e/assets-v1/ce1d056e-c644-4fdb-9b8e-2212d9615f03/skill-improtq-page-1.jpg",
+      "/__l5e/assets-v1/bdf59c1c-63de-4fcd-a9d5-dbcf7e23c636/skill-improtq-page-2.jpg"
+    ]
+  }
+]
